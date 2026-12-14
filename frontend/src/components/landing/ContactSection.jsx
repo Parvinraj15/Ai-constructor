@@ -176,7 +176,7 @@ export default function ContactSection({ prefilledEnquiry }) {
       if (!response.ok || !payload?.sent) {
         throw new Error(
           payload?.error ||
-            'Email delivery service is not active yet. Flask SMTP integration is scheduled in Stage 3 & Stage 9.'
+            'Unable to reach the email delivery service right now. Please try again or dispatch via WhatsApp.'
         );
       }
 

@@ -23,7 +23,16 @@ def create_app(config_object=BaseConfig) -> Flask:
     mail.init_app(app)
     cors.init_app(
         app,
-        resources={r'/api/*': {'origins': [app.config['FRONTEND_URL'], 'http://localhost:5173', 'http://127.0.0.1:5173']}},
+        resources={
+            r'/api/*': {
+                'origins': [
+                    app.config['FRONTEND_URL'],
+                    'https://sb-builders-ai.vercel.app',
+                    'http://localhost:5173',
+                    'http://127.0.0.1:5173',
+                ]
+            }
+        },
         supports_credentials=True,
     )
 
