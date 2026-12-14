@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+backend/venv/
+backend/.venv/
+*.egg-info/
+
+# Environment & Secrets
+.env
+*.env.local
+backend/.env
+frontend/.env
+
+# Trained models & generated artifacts
+*.pkl
+*.joblib
+*.log
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

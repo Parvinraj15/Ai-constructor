@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme {
+  /* Builders Theme Palette: Architectural Charcoal, Concrete Stone & Safety Amber-Gold */
+  --color-navy: #1E1B18;
+  --color-navy-light: #2B2622;
+  --color-navy-dark: #13110F;
+  --color-orange: #E59A1A;
+  --color-orange-hover: #C8800C;
+  --color-surface: #F5F2EC;
+  --color-ink: #292524;
+  --color-ink-muted: #57534E;
+
+  /* Builders Typography across full site */
+  --font-display: "Barlow", "Work Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Work Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #FFFFFF;
+    scroll-padding-top: 5.25rem;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    margin: 0;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    line-height: 1.12;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :where(a:any-link, button, input, textarea, select, [tabindex]:not([tabindex="-1"])):focus-visible {
+    outline: 3px solid var(--color-orange);
+    outline-offset: 2px;
+  }
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Fluid display headings adhering to WCAG 1.4.4 (max <= 2.5 * min) */
+.hero-heading {
+  font-size: clamp(2.25rem, 1.45rem + 2.9vw, 4.5rem);
+  letter-spacing: -0.02em;
+}
+
+.section-heading {
+  font-size: clamp(1.8rem, 1.4rem + 1.5vw, 2.85rem);
+  letter-spacing: -0.015em;
+}
+
+/* GPU-composited animated underline on navbar links */
+.nav-underline {
+  position: relative;
+}
+
+.nav-underline::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: -0.25rem;
+  block-size: 2px;
+  background-color: var(--color-orange);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-underline:hover::after,
+.nav-underline:focus-visible::after,
+.nav-underline[aria-current="true"]::after,
+.nav-underline.is-active::after {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-underline::after {
+    transition: none;
+  }
+}
+
+/* Non-intrusive form validation styling only after interaction */
+.form-control:user-invalid {
+  border-color: #DC2626;
+}
+
+.form-control:user-valid {
+  border-color: #0F766E;
+}
+
+/* Native modal dialog backdrop and entrance */
+dialog.feature-dialog {
+  margin: auto;
+  max-inline-size: min(44rem, calc(100dvw - 2rem));
+  max-block-size: calc(100dvh - 3rem);
+  border: 1px solid rgb(30 27 24 / 0.16);
+  border-radius: 1rem;
+  padding: 0;
+  background: #FFFFFF;
+  color: var(--color-ink);
+  box-shadow: 0 24px 64px -12px rgb(19 17 15 / 0.42);
+}
+
+dialog.feature-dialog::backdrop {
+  background: rgb(19 17 15 / 0.74);
+  backdrop-filter: blur(4px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.feature-dialog[open] {
+    animation: dialog-fade-in 200ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+@keyframes dialog-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Warm builders drafting grid patterns */
+.blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgb(30 27 24 / 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(30 27 24 / 0.05) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.blueprint-grid-dark {
+  background-image:
+    linear-gradient(to right, rgb(229 154 26 / 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(229 154 26 / 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}

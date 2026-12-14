@@ -1,0 +1,27 @@
+{
+  "task": "cost_estimation_regression",
+  "dataset_rows": 1600,
+  "train_rows": 1280,
+  "test_rows": 320,
+  "primary_model": "Linear Regression",
+  "metrics": {
+    "Linear Regression": {
+      "MAE": 5697130.4,
+      "RMSE": 8968203.11,
+      "MAPE": 8.37,
+      "R2": 0.9926
+    },
+    "Random Forest Regressor": {
+      "MAE": 6223959.28,
+      "RMSE": 11442460.5,
+      "MAPE": 5.43,
+      "R2": 0.9879
+    },
+    "XGBoost Regressor": {
+      "MAE": 5368616.5,
+      "RMSE": 9402283.0,
+      "MAPE": 5.25,
+      "R2": 0.9918
+    }
+  }
+}

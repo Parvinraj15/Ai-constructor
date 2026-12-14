@@ -1,0 +1,1601 @@
+project_type,project_size,project_duration,num_workers,weather_conditions,material_availability,labour_availability,completed_work_pct,planned_progress_pct,current_status,previous_delay_info,delay_risk_label,additional_delay_days
+Mixed-Use,24864.0,356,54,Favorable,Low,Moderate,53.3,47.2,In Progress,Minor (<15 days),0,3.0
+Industrial,28071.0,368,45,Favorable,Moderate,High,30.6,35.8,In Progress,Major (15+ days),1,30.2
+Residential,78121.0,812,114,Favorable,High,Moderate,39.8,49.5,In Progress,None,0,1.4
+Commercial,33173.0,718,79,Adverse,High,Low,56.9,68.4,In Progress,None,1,30.7
+Residential,43274.0,787,69,Favorable,Moderate,Moderate,56.8,63.2,In Progress,None,0,1.8
+Residential,44915.0,615,71,Favorable,High,High,64.0,71.9,On Hold,Minor (<15 days),1,18.3
+Commercial,69718.0,781,125,Adverse,High,High,71.8,70.9,Planned,None,0,1.2
+Mixed-Use,69517.0,681,137,Moderate,High,Moderate,48.8,47.6,Planned,None,0,1.2
+Commercial,68767.0,666,158,Adverse,Moderate,Moderate,39.7,55.5,In Progress,Minor (<15 days),1,41.8
+Industrial,13846.0,225,17,Favorable,Moderate,Moderate,88.9,77.6,Planned,Minor (<15 days),0,3.2
+Commercial,34263.0,485,51,Moderate,High,Moderate,25.5,28.9,On Hold,Minor (<15 days),1,18.8
+Industrial,62138.0,796,101,Moderate,Moderate,High,56.6,43.7,Delayed,None,1,20.6
+Commercial,78405.0,1300,89,Favorable,High,Moderate,49.0,52.7,Planned,None,0,0.5
+Residential,24435.0,318,34,Adverse,High,Moderate,100.0,91.1,In Progress,None,0,0.4
+Infrastructure,38751.0,538,71,Adverse,Moderate,High,52.0,54.0,Delayed,None,1,19.2
+Residential,59687.0,702,85,Favorable,Low,High,76.7,77.8,On Hold,None,1,18.3
+Commercial,49065.0,663,62,Moderate,Low,Moderate,36.8,52.5,In Progress,Minor (<15 days),2,54.7
+Residential,26916.0,489,35,Favorable,Moderate,High,52.5,57.5,In Progress,Major (15+ days),1,30.1
+Industrial,53994.0,568,86,Moderate,High,Moderate,82.9,86.6,Planned,Minor (<15 days),1,21.8
+Mixed-Use,32957.0,566,57,Adverse,High,Moderate,80.6,61.3,In Progress,None,1,16.1
+Residential,66780.0,723,81,Favorable,High,Moderate,39.8,51.8,In Progress,Minor (<15 days),1,32.0
+Industrial,46770.0,764,54,Moderate,Low,High,22.7,28.9,On Hold,None,1,26.4
+Residential,65050.0,879,79,Favorable,High,Moderate,56.5,64.6,In Progress,None,0,1.0
+Infrastructure,15824.0,325,22,Adverse,High,Low,38.5,50.9,Planned,Major (15+ days),2,42.4
+Commercial,37255.0,429,77,Moderate,Moderate,High,7.3,21.7,On Hold,None,1,30.8
+Mixed-Use,70374.0,849,104,Favorable,High,Moderate,89.9,70.5,On Hold,None,0,0.0
+Industrial,56566.0,665,91,Favorable,High,High,82.7,94.2,In Progress,None,0,2.0
+Mixed-Use,22986.0,450,27,Favorable,High,High,97.0,81.4,In Progress,None,0,0.0
+Commercial,23640.0,305,37,Adverse,Moderate,Moderate,17.9,25.6,Delayed,None,2,40.5
+Residential,49036.0,714,59,Moderate,High,Moderate,50.9,41.9,In Progress,None,0,0.0
+Mixed-Use,34557.0,458,71,Adverse,High,Low,86.5,90.6,In Progress,None,1,32.5
+Commercial,52273.0,666,87,Moderate,High,Moderate,26.8,27.6,In Progress,None,0,1.1
+Commercial,35580.0,385,43,Favorable,Moderate,High,44.0,35.9,In Progress,None,0,0.0
+Residential,44133.0,561,65,Favorable,High,High,19.7,30.8,In Progress,Minor (<15 days),0,4.1
+Residential,63215.0,1175,131,Favorable,Moderate,Low,26.8,22.4,Planned,Minor (<15 days),1,14.3
+Commercial,69850.0,974,145,Moderate,High,High,24.9,32.2,In Progress,Minor (<15 days),0,1.6
+Infrastructure,30485.0,655,49,Moderate,High,High,56.4,62.1,In Progress,None,0,1.4
+Infrastructure,2765.0,133,10,Favorable,Moderate,Moderate,87.5,93.3,In Progress,None,1,14.2
+Commercial,71771.0,1063,126,Moderate,High,Low,37.4,48.4,On Hold,Minor (<15 days),2,49.8
+Residential,72897.0,1283,124,Favorable,High,High,83.5,91.7,In Progress,Major (15+ days),1,24.4
+Residential,39851.0,536,88,Adverse,High,High,5.3,22.9,Planned,None,1,35.6
+Industrial,72247.0,920,130,Adverse,Moderate,High,75.6,74.0,In Progress,Major (15+ days),1,20.1
+Residential,19154.0,294,33,Adverse,Moderate,Moderate,30.5,41.1,In Progress,None,1,30.9
+Commercial,35770.0,495,52,Moderate,Moderate,Moderate,57.0,59.1,Delayed,None,1,21.1
+Commercial,20390.0,402,35,Moderate,Low,High,32.7,35.2,Planned,None,0,1.4
+Industrial,74813.0,1216,91,Moderate,High,Low,77.8,70.8,In Progress,Minor (<15 days),1,22.0
+Residential,49170.0,618,108,Adverse,High,Moderate,42.0,55.3,In Progress,None,1,42.2
+Infrastructure,41719.0,422,83,Favorable,High,Moderate,18.5,34.2,Planned,Minor (<15 days),0,4.2
+Infrastructure,75361.0,1400,111,Moderate,Low,Moderate,48.9,57.1,Delayed,Major (15+ days),2,59.1
+Residential,63096.0,848,104,Moderate,High,Moderate,17.0,19.3,Delayed,Major (15+ days),1,24.0
+Infrastructure,56438.0,1016,125,Adverse,Low,High,27.6,20.1,In Progress,Minor (<15 days),1,18.1
+Commercial,55632.0,624,132,Favorable,Moderate,Low,100.0,93.3,In Progress,None,0,2.9
+Residential,4345.0,186,10,Favorable,High,High,15.6,15.6,In Progress,Major (15+ days),0,1.8
+Mixed-Use,76811.0,860,96,Moderate,Moderate,High,49.3,38.6,In Progress,Major (15+ days),1,12.1
+Industrial,71273.0,725,96,Favorable,Low,Moderate,27.1,33.5,Delayed,Minor (<15 days),1,31.2
+Residential,79835.0,1049,102,Favorable,High,High,49.9,59.4,Planned,Minor (<15 days),0,4.2
+Residential,35926.0,435,70,Favorable,Moderate,Low,64.1,62.3,Delayed,Major (15+ days),2,39.1
+Commercial,67863.0,825,84,Adverse,High,High,77.3,76.2,In Progress,None,0,0.2
+Residential,6335.0,99,10,Favorable,Moderate,Low,66.8,82.4,In Progress,None,2,39.6
+Industrial,59599.0,918,130,Moderate,High,Moderate,15.4,35.3,In Progress,None,1,32.0
+Industrial,57139.0,763,91,Adverse,Moderate,Moderate,61.6,60.2,In Progress,None,1,19.5
+Industrial,7673.0,175,12,Favorable,High,High,17.7,28.7,Delayed,None,0,3.6
+Commercial,65055.0,733,139,Favorable,Moderate,Moderate,12.8,19.6,Planned,None,0,1.6
+Commercial,54320.0,754,103,Favorable,High,Moderate,71.0,88.2,In Progress,Minor (<15 days),1,28.3
+Commercial,64480.0,604,144,Moderate,Moderate,Low,54.3,48.2,Planned,None,0,1.9
+Residential,32741.0,498,68,Moderate,High,High,60.8,77.4,In Progress,None,0,4.7
+Residential,19831.0,300,31,Moderate,High,Moderate,85.0,83.5,On Hold,Minor (<15 days),1,19.1
+Commercial,9386.0,206,18,Favorable,High,High,55.7,74.1,Planned,Major (15+ days),1,34.9
+Residential,53112.0,656,73,Moderate,High,Moderate,65.8,52.9,In Progress,None,0,0.9
+Commercial,75414.0,911,96,Favorable,High,High,37.5,53.8,In Progress,None,0,4.6
+Commercial,36754.0,443,44,Favorable,High,Low,23.6,15.4,In Progress,None,0,0.0
+Mixed-Use,38281.0,398,61,Favorable,High,High,93.0,94.1,In Progress,None,0,0.0
+Infrastructure,56096.0,828,78,Favorable,High,High,67.4,54.4,Delayed,None,0,0.0
+Industrial,33799.0,426,47,Adverse,Low,High,67.8,72.2,Planned,None,1,26.4
+Commercial,11574.0,252,20,Moderate,Moderate,Moderate,56.4,67.9,In Progress,None,1,34.9
+Residential,11558.0,165,18,Adverse,High,Low,73.7,91.9,Planned,Minor (<15 days),2,65.7
+Commercial,29953.0,329,68,Favorable,High,Low,81.3,59.7,In Progress,None,0,2.2
+Residential,61579.0,701,129,Favorable,Moderate,High,15.5,16.0,Planned,None,0,1.2
+Residential,56964.0,634,69,Favorable,Moderate,High,34.6,30.9,In Progress,None,0,0.0
+Industrial,39514.0,536,50,Favorable,Moderate,Moderate,46.0,41.6,Planned,Minor (<15 days),1,21.6
+Commercial,3030.0,90,10,Favorable,High,Moderate,48.8,54.0,In Progress,Minor (<15 days),0,3.1
+Infrastructure,2453.0,156,10,Favorable,High,Low,68.7,62.8,On Hold,None,1,24.6
+Residential,78348.0,1356,123,Moderate,High,Low,70.1,68.3,On Hold,None,1,12.4
+Industrial,62493.0,732,79,Adverse,Low,High,82.8,65.6,In Progress,Minor (<15 days),1,20.1
+Industrial,74454.0,1021,116,Moderate,Low,Moderate,72.1,76.7,In Progress,Minor (<15 days),2,41.9
+Industrial,61479.0,894,71,Favorable,Moderate,High,44.7,56.5,In Progress,None,0,3.8
+Infrastructure,30330.0,387,37,Adverse,Moderate,High,49.5,63.2,Planned,Minor (<15 days),1,34.0
+Infrastructure,5809.0,155,10,Favorable,High,High,27.5,21.7,Delayed,Minor (<15 days),1,11.5
+Commercial,32212.0,384,64,Favorable,Moderate,Moderate,41.1,59.1,In Progress,Minor (<15 days),1,34.5
+Residential,5666.0,195,10,Favorable,High,Low,26.0,30.6,In Progress,Minor (<15 days),0,3.1
+Industrial,73938.0,889,89,Moderate,High,Moderate,0.0,18.1,In Progress,Minor (<15 days),1,44.5
+Industrial,53393.0,976,64,Favorable,High,Moderate,70.8,63.6,In Progress,None,0,0.0
+Commercial,60302.0,1180,135,Favorable,Moderate,High,47.1,38.0,In Progress,Minor (<15 days),0,0.4
+Industrial,26705.0,340,47,Adverse,Moderate,Moderate,71.5,77.8,In Progress,None,1,27.2
+Residential,27998.0,349,47,Moderate,High,Moderate,7.2,19.9,In Progress,None,1,37.4
+Commercial,13607.0,281,24,Moderate,High,High,91.7,82.6,In Progress,Minor (<15 days),0,0.8
+Commercial,52625.0,673,64,Moderate,High,High,45.4,49.4,Delayed,None,1,28.3
+Industrial,2914.0,139,10,Favorable,Low,High,1.3,17.6,In Progress,Minor (<15 days),1,45.0
+Mixed-Use,80256.0,1161,138,Moderate,Moderate,Moderate,24.4,21.7,Planned,None,0,2.2
+Mixed-Use,7962.0,231,10,Favorable,High,High,80.8,74.6,Delayed,None,0,3.0
+Residential,79436.0,1408,100,Favorable,High,Moderate,100.0,71.1,In Progress,Minor (<15 days),0,0.0
+Commercial,70068.0,938,82,Favorable,High,Moderate,36.7,46.5,On Hold,Minor (<15 days),1,33.2
+Industrial,4840.0,182,10,Moderate,High,Moderate,86.0,83.9,In Progress,Minor (<15 days),0,0.0
+Infrastructure,78169.0,791,184,Moderate,High,High,39.1,30.6,In Progress,None,0,0.5
+Mixed-Use,69683.0,1294,161,Favorable,Moderate,High,35.8,46.6,Delayed,None,0,4.8
+Industrial,52262.0,897,66,Favorable,High,Moderate,29.3,40.1,In Progress,None,0,2.9
+Mixed-Use,24811.0,342,55,Favorable,Moderate,Moderate,13.9,16.3,Delayed,Minor (<15 days),1,17.4
+Residential,79085.0,1194,148,Favorable,High,High,69.1,74.9,In Progress,None,0,0.4
+Commercial,70034.0,754,89,Favorable,High,High,73.8,79.1,Planned,Minor (<15 days),0,0.2
+Residential,65442.0,722,132,Favorable,Low,Moderate,15.4,27.4,Delayed,Minor (<15 days),2,43.4
+Industrial,83192.0,1252,113,Moderate,High,Low,61.2,43.3,In Progress,None,1,12.4
+Commercial,81626.0,1314,120,Favorable,High,High,24.4,17.8,Delayed,None,0,1.1
+Residential,28858.0,420,41,Moderate,Moderate,High,89.2,74.2,In Progress,None,0,0.0
+Industrial,80190.0,1530,112,Favorable,Moderate,Moderate,100.0,81.9,In Progress,Major (15+ days),1,13.7
+Commercial,6692.0,140,11,Adverse,Low,High,79.6,69.3,Delayed,None,1,34.8
+Commercial,14575.0,281,33,Moderate,High,Low,42.3,44.8,In Progress,Major (15+ days),1,21.8
+Industrial,24700.0,518,34,Moderate,Low,Moderate,100.0,89.9,Delayed,None,1,36.9
+Residential,24354.0,374,47,Favorable,Low,Low,87.2,93.1,In Progress,None,1,39.9
+Industrial,67049.0,1036,108,Adverse,Low,High,48.3,61.3,Delayed,None,2,54.9
+Mixed-Use,57762.0,760,78,Adverse,High,High,66.4,63.9,In Progress,None,0,1.8
+Infrastructure,31793.0,656,47,Favorable,Moderate,High,68.6,84.5,In Progress,None,0,3.7
+Residential,3915.0,143,10,Favorable,High,Low,89.0,79.3,In Progress,None,0,1.4
+Residential,25315.0,324,53,Favorable,High,High,30.2,31.6,In Progress,None,0,1.1
+Commercial,53099.0,791,82,Favorable,High,High,69.8,60.7,In Progress,Minor (<15 days),0,0.0
+Residential,68353.0,998,85,Favorable,Moderate,High,52.2,73.8,Planned,None,1,34.0
+Industrial,69005.0,1068,127,Moderate,High,Low,0.0,21.1,On Hold,None,2,45.6
+Mixed-Use,38365.0,608,82,Adverse,High,High,86.2,90.9,Planned,None,0,2.5
+Commercial,22885.0,374,33,Moderate,Moderate,High,84.9,67.2,Delayed,Major (15+ days),2,38.4
+Commercial,42885.0,590,82,Moderate,High,Moderate,91.4,84.4,In Progress,None,0,0.6
+Mixed-Use,42318.0,834,72,Moderate,Low,High,38.9,35.6,On Hold,None,1,17.5
+Infrastructure,18426.0,290,25,Moderate,Moderate,Moderate,52.4,51.7,Planned,None,0,0.0
+Mixed-Use,34080.0,398,81,Moderate,High,Low,95.6,76.7,In Progress,None,1,8.1
+Commercial,48432.0,680,99,Moderate,High,High,15.5,19.1,Delayed,Minor (<15 days),1,17.0
+Residential,59787.0,593,123,Favorable,Moderate,Moderate,67.8,66.0,On Hold,Minor (<15 days),1,14.3
+Residential,9135.0,187,13,Adverse,High,High,58.6,44.5,Planned,Minor (<15 days),1,15.2
+Residential,33852.0,415,40,Favorable,High,Moderate,44.6,59.7,In Progress,Major (15+ days),1,37.3
+Commercial,35348.0,646,52,Favorable,High,High,82.9,93.2,In Progress,Major (15+ days),1,22.3
+Mixed-Use,24423.0,393,51,Adverse,High,Moderate,79.4,83.8,Planned,None,1,18.5
+Residential,8846.0,181,16,Adverse,High,Low,14.9,37.6,In Progress,Minor (<15 days),2,84.4
+Infrastructure,56278.0,723,107,Favorable,High,High,20.1,18.4,On Hold,None,0,0.0
+Residential,16673.0,347,29,Favorable,High,Moderate,30.1,39.5,Delayed,Minor (<15 days),1,33.0
+Residential,63850.0,800,112,Favorable,High,High,96.2,74.8,Planned,Major (15+ days),0,1.6
+Commercial,52347.0,664,104,Favorable,Low,High,72.1,75.8,On Hold,Major (15+ days),2,40.1
+Commercial,72093.0,982,87,Adverse,Moderate,High,30.6,33.9,On Hold,None,1,29.7
+Residential,83844.0,1275,173,Favorable,Moderate,Moderate,29.7,48.7,On Hold,Minor (<15 days),2,38.6
+Commercial,13832.0,357,18,Adverse,Low,Low,21.5,37.1,In Progress,None,2,60.4
+Commercial,11717.0,212,14,Adverse,Moderate,High,60.7,69.1,Planned,Major (15+ days),2,37.0
+Industrial,19257.0,287,41,Moderate,High,Low,84.7,88.6,Delayed,None,1,36.2
+Industrial,44219.0,450,64,Moderate,High,High,65.3,72.3,In Progress,None,0,1.5
+Infrastructure,11469.0,214,18,Moderate,Moderate,Moderate,39.1,51.1,Planned,None,1,21.0
+Infrastructure,32981.0,553,57,Moderate,Moderate,Moderate,95.0,87.2,In Progress,None,0,0.0
+Commercial,18586.0,242,29,Moderate,High,High,48.0,65.0,On Hold,None,1,33.8
+Infrastructure,44879.0,689,86,Favorable,Moderate,Moderate,32.3,24.6,In Progress,None,0,1.5
+Residential,8421.0,253,10,Favorable,High,Moderate,20.4,25.2,In Progress,None,0,0.0
+Infrastructure,69201.0,1261,100,Moderate,Moderate,Moderate,68.8,58.3,In Progress,None,1,15.0
+Commercial,73754.0,1229,110,Moderate,Moderate,High,50.2,52.2,In Progress,None,0,2.7
+Residential,52906.0,683,72,Adverse,Low,High,77.9,85.3,In Progress,Major (15+ days),2,44.5
+Commercial,75988.0,992,103,Moderate,Moderate,Moderate,48.0,48.5,Planned,Major (15+ days),1,33.7
+Commercial,43872.0,476,60,Moderate,Moderate,High,85.0,84.7,Planned,Major (15+ days),1,19.8
+Infrastructure,77377.0,987,106,Favorable,Low,Moderate,41.0,65.9,Delayed,Minor (<15 days),2,79.7
+Residential,39293.0,471,58,Adverse,High,High,70.2,85.3,Delayed,None,1,21.9
+Commercial,31588.0,407,60,Moderate,Moderate,Moderate,16.9,36.0,Planned,None,1,27.0
+Residential,61710.0,1059,82,Favorable,High,High,95.8,93.5,Delayed,Major (15+ days),1,29.7
+Infrastructure,71525.0,1261,137,Favorable,Low,Moderate,67.3,76.8,Delayed,None,1,40.4
+Residential,82919.0,1028,124,Moderate,High,High,58.4,75.0,Delayed,None,1,33.0
+Industrial,82659.0,1086,109,Adverse,High,High,14.7,34.4,In Progress,None,1,29.5
+Mixed-Use,30952.0,357,38,Favorable,High,Moderate,56.8,44.0,In Progress,Minor (<15 days),0,0.6
+Mixed-Use,58443.0,943,127,Moderate,Moderate,High,2.8,22.6,Delayed,None,1,29.9
+Commercial,25898.0,379,40,Favorable,High,Low,12.0,15.6,On Hold,None,0,2.9
+Mixed-Use,7904.0,166,17,Favorable,Moderate,Low,86.9,74.0,In Progress,Major (15+ days),1,25.9
+Industrial,69506.0,1073,86,Favorable,High,Low,65.1,66.5,In Progress,None,1,18.7
+Industrial,37688.0,495,44,Moderate,Low,High,19.8,20.2,In Progress,Major (15+ days),1,25.6
+Residential,58362.0,1010,73,Moderate,Low,Low,26.8,36.7,Delayed,None,2,42.9
+Industrial,28134.0,407,42,Moderate,Moderate,Low,35.8,66.6,In Progress,None,2,80.5
+Commercial,23811.0,349,28,Favorable,Moderate,Moderate,0.0,19.0,On Hold,Minor (<15 days),1,50.5
+Industrial,36146.0,596,58,Favorable,High,High,78.9,67.9,On Hold,Major (15+ days),1,21.3
+Residential,8992.0,208,12,Moderate,Moderate,High,24.1,26.6,Delayed,Minor (<15 days),1,28.7
+Infrastructure,58242.0,927,74,Moderate,High,High,89.7,78.5,On Hold,Minor (<15 days),1,13.8
+Commercial,21540.0,354,36,Moderate,Low,Moderate,60.8,38.7,Planned,None,1,29.6
+Residential,60045.0,879,126,Favorable,High,Low,69.4,86.0,In Progress,None,1,23.3
+Residential,22260.0,349,41,Favorable,Moderate,High,41.5,31.7,Planned,None,0,0.0
+Infrastructure,62456.0,1164,75,Favorable,Low,Moderate,51.8,57.9,On Hold,None,1,35.7
+Mixed-Use,25135.0,367,29,Favorable,Moderate,High,96.7,92.7,Delayed,None,0,1.3
+Commercial,76922.0,1062,175,Adverse,High,Low,51.9,41.5,In Progress,None,0,2.2
+Residential,53144.0,589,110,Moderate,High,High,64.2,78.6,In Progress,Minor (<15 days),1,21.4
+Industrial,63467.0,1018,90,Favorable,High,Moderate,31.2,26.4,In Progress,None,0,1.3
+Industrial,62724.0,1146,119,Adverse,Moderate,Moderate,80.2,94.3,In Progress,None,1,38.7
+Mixed-Use,14862.0,301,26,Favorable,Moderate,Moderate,37.0,40.4,In Progress,Major (15+ days),1,21.2
+Mixed-Use,26435.0,385,57,Favorable,Moderate,High,54.5,46.4,In Progress,None,0,0.0
+Residential,3559.0,112,10,Adverse,Low,Low,75.1,71.0,In Progress,Minor (<15 days),2,34.7
+Commercial,84811.0,954,107,Favorable,High,Moderate,84.7,81.5,In Progress,Minor (<15 days),0,0.0
+Commercial,16351.0,349,26,Moderate,Moderate,Low,72.6,92.6,In Progress,None,2,39.6
+Commercial,11601.0,248,24,Moderate,High,High,86.8,88.3,Delayed,Minor (<15 days),1,25.6
+Commercial,53064.0,858,83,Favorable,Low,Moderate,34.5,18.9,In Progress,None,0,1.4
+Commercial,20434.0,401,29,Adverse,Moderate,Low,76.8,71.7,Planned,None,0,2.7
+Commercial,54096.0,793,79,Moderate,Low,Moderate,59.9,53.3,In Progress,Major (15+ days),1,25.8
+Residential,75513.0,1361,145,Favorable,Moderate,Moderate,32.7,44.3,On Hold,None,1,26.2
+Infrastructure,65776.0,776,129,Adverse,Moderate,Moderate,79.2,82.3,In Progress,Minor (<15 days),1,27.8
+Industrial,31374.0,478,38,Moderate,Moderate,Moderate,58.1,58.8,In Progress,Minor (<15 days),1,21.9
+Residential,33649.0,376,67,Moderate,High,High,96.4,91.5,Planned,Major (15+ days),0,1.5
+Residential,17518.0,258,36,Adverse,Low,Low,73.2,64.1,In Progress,None,1,17.5
+Industrial,74925.0,1096,168,Moderate,Moderate,High,50.2,62.4,In Progress,Major (15+ days),1,45.9
+Residential,11248.0,248,18,Favorable,High,High,80.4,74.7,In Progress,None,0,0.0
+Infrastructure,54664.0,553,104,Adverse,Moderate,High,77.3,91.2,In Progress,Minor (<15 days),1,46.3
+Industrial,79392.0,1508,180,Favorable,Moderate,High,71.1,78.0,In Progress,Minor (<15 days),1,17.2
+Residential,45613.0,516,79,Moderate,High,High,2.9,15.2,Planned,Major (15+ days),1,41.4
+Residential,39171.0,577,46,Adverse,High,Low,92.0,76.9,Delayed,Minor (<15 days),2,35.5
+Infrastructure,27961.0,426,39,Favorable,High,High,15.4,45.1,In Progress,None,1,56.9
+Mixed-Use,24194.0,410,32,Favorable,High,Moderate,26.7,26.9,On Hold,None,1,10.6
+Commercial,25621.0,303,40,Favorable,Low,High,33.4,42.3,Delayed,Major (15+ days),2,37.9
+Residential,18994.0,271,42,Moderate,Low,Moderate,51.1,64.4,In Progress,None,1,26.3
+Residential,79630.0,1265,94,Adverse,High,Moderate,4.4,41.3,Planned,Minor (<15 days),2,70.9
+Commercial,61507.0,835,76,Favorable,High,Low,50.9,58.1,On Hold,None,1,23.7
+Commercial,83562.0,916,137,Moderate,Moderate,Moderate,22.9,34.6,In Progress,Minor (<15 days),1,30.4
+Commercial,64148.0,786,150,Favorable,Low,Moderate,10.1,15.1,In Progress,Minor (<15 days),1,35.3
+Industrial,73438.0,947,129,Adverse,High,Low,61.7,69.3,In Progress,Minor (<15 days),1,31.5
+Residential,23263.0,374,51,Moderate,Moderate,Low,100.0,93.9,In Progress,None,0,2.4
+Infrastructure,53542.0,568,67,Favorable,Low,Moderate,72.4,65.4,In Progress,Major (15+ days),2,37.3
+Mixed-Use,53743.0,954,67,Favorable,High,Low,21.1,34.5,In Progress,Minor (<15 days),1,29.4
+Industrial,31065.0,567,38,Favorable,High,Low,75.1,63.2,In Progress,Major (15+ days),1,23.9
+Commercial,13966.0,203,17,Favorable,Moderate,Moderate,76.0,73.8,In Progress,Major (15+ days),1,16.8
+Residential,79632.0,1499,144,Favorable,Low,Moderate,85.7,87.6,In Progress,None,1,19.8
+Commercial,75385.0,1207,104,Moderate,High,Low,44.6,38.3,In Progress,None,0,1.0
+Residential,13153.0,236,28,Adverse,Moderate,High,44.8,40.1,Planned,None,1,13.8
+Infrastructure,41587.0,548,57,Adverse,High,High,32.8,49.1,Planned,Major (15+ days),2,56.4
+Residential,41885.0,509,88,Moderate,Low,Moderate,48.5,45.3,In Progress,Minor (<15 days),1,30.8
+Mixed-Use,78518.0,1044,172,Moderate,Moderate,High,37.0,29.1,In Progress,None,0,0.0
+Industrial,77226.0,723,104,Moderate,High,High,56.0,70.0,In Progress,Minor (<15 days),1,25.5
+Industrial,63425.0,737,77,Moderate,Moderate,Moderate,88.5,83.6,Delayed,Major (15+ days),1,29.4
+Mixed-Use,41151.0,472,79,Moderate,Moderate,Moderate,58.0,73.7,In Progress,None,1,27.5
+Commercial,16960.0,219,26,Adverse,Moderate,High,45.2,54.7,In Progress,Minor (<15 days),0,4.2
+Residential,33728.0,486,72,Adverse,High,High,19.1,25.6,Planned,None,0,2.9
+Residential,53624.0,644,62,Favorable,Low,Low,94.4,93.9,In Progress,None,1,18.7
+Industrial,29853.0,419,50,Moderate,Low,Low,34.8,39.8,Delayed,Minor (<15 days),2,46.6
+Residential,6793.0,124,10,Favorable,Low,Moderate,64.9,67.7,In Progress,Major (15+ days),1,28.5
+Residential,56372.0,707,98,Adverse,Low,High,57.7,72.9,In Progress,Minor (<15 days),2,40.7
+Commercial,16688.0,259,20,Favorable,Moderate,Low,50.0,56.4,On Hold,Minor (<15 days),1,28.0
+Residential,84917.0,828,113,Favorable,Low,Low,57.4,70.7,In Progress,Minor (<15 days),2,36.2
+Industrial,62627.0,740,94,Moderate,High,High,37.7,46.2,Planned,None,0,0.4
+Infrastructure,51794.0,544,109,Moderate,High,Moderate,25.2,35.3,In Progress,None,1,20.2
+Mixed-Use,84797.0,1272,165,Favorable,Low,High,21.0,23.6,Delayed,None,1,19.0
+Commercial,16969.0,313,40,Moderate,Moderate,Moderate,34.8,46.2,In Progress,None,1,29.6
+Commercial,2253.0,154,10,Favorable,Moderate,High,28.1,38.9,Planned,Major (15+ days),1,26.5
+Mixed-Use,62268.0,974,120,Moderate,High,High,77.6,67.0,Delayed,None,0,2.0
+Residential,2927.0,112,10,Moderate,Moderate,High,92.8,90.0,In Progress,None,0,1.4
+Residential,20429.0,319,36,Adverse,Low,Low,1.6,24.2,In Progress,None,2,89.2
+Commercial,61978.0,745,112,Moderate,High,Moderate,45.4,52.5,On Hold,None,1,23.7
+Mixed-Use,59573.0,697,121,Moderate,High,Low,49.3,48.5,Delayed,None,1,14.4
+Commercial,39259.0,524,65,Adverse,Low,Low,37.6,52.8,In Progress,Minor (<15 days),2,61.8
+Mixed-Use,24274.0,308,33,Moderate,Moderate,High,18.8,35.9,Delayed,None,2,37.8
+Infrastructure,63837.0,1152,143,Adverse,High,Low,54.6,48.4,In Progress,Minor (<15 days),2,29.4
+Commercial,44738.0,712,74,Moderate,Moderate,Low,87.0,67.3,Planned,None,1,11.9
+Industrial,3462.0,90,10,Favorable,Moderate,High,30.6,44.4,In Progress,Minor (<15 days),1,27.9
+Residential,50478.0,678,71,Favorable,Moderate,High,94.8,90.7,On Hold,Minor (<15 days),1,23.0
+Commercial,47319.0,512,76,Moderate,Low,High,43.5,49.5,In Progress,Major (15+ days),2,41.9
+Commercial,11469.0,208,20,Favorable,Moderate,High,61.5,57.6,In Progress,None,0,1.0
+Commercial,72271.0,1318,150,Moderate,High,Moderate,47.5,46.3,In Progress,Minor (<15 days),0,1.8
+Commercial,51580.0,494,121,Adverse,Moderate,Moderate,48.9,45.7,In Progress,None,1,11.3
+Commercial,19261.0,302,34,Adverse,High,High,59.8,76.3,In Progress,Minor (<15 days),1,31.5
+Residential,43490.0,543,79,Moderate,High,Low,60.5,90.0,In Progress,None,2,63.7
+Residential,48712.0,591,88,Favorable,High,High,53.4,51.2,Planned,None,0,0.5
+Industrial,72397.0,785,100,Moderate,High,Moderate,14.5,30.4,In Progress,Minor (<15 days),1,33.3
+Mixed-Use,70043.0,816,116,Moderate,Low,High,47.1,42.2,Delayed,Major (15+ days),1,38.1
+Industrial,8212.0,238,11,Adverse,Low,Low,75.7,76.8,In Progress,None,1,26.7
+Mixed-Use,46391.0,577,93,Favorable,High,High,34.8,27.2,Delayed,Major (15+ days),1,16.5
+Infrastructure,39704.0,585,59,Adverse,High,High,62.1,59.1,In Progress,None,0,2.0
+Residential,5590.0,137,10,Favorable,Moderate,Low,54.1,58.0,In Progress,Minor (<15 days),1,36.6
+Mixed-Use,65981.0,1108,121,Moderate,Moderate,Moderate,77.2,93.8,Planned,None,1,39.6
+Industrial,70188.0,699,122,Favorable,Low,Moderate,43.1,45.5,Planned,Minor (<15 days),1,14.9
+Residential,17282.0,324,27,Favorable,Moderate,Low,30.8,30.8,Delayed,None,1,19.1
+Commercial,78749.0,1272,96,Favorable,High,High,29.3,29.4,Delayed,None,0,1.1
+Mixed-Use,34515.0,358,80,Favorable,Low,Moderate,73.7,79.0,Planned,None,0,4.3
+Residential,35578.0,651,45,Favorable,High,Moderate,61.1,73.2,In Progress,None,1,23.2
+Infrastructure,37728.0,399,83,Favorable,Low,Moderate,62.9,73.4,Planned,None,1,23.9
+Mixed-Use,67037.0,875,114,Favorable,Moderate,Moderate,44.4,29.5,Delayed,None,0,0.4
+Commercial,36368.0,700,44,Favorable,Low,High,73.8,90.8,On Hold,Major (15+ days),2,62.9
+Residential,73629.0,959,102,Favorable,Low,Low,0.0,15.7,Planned,None,1,30.3
+Infrastructure,19558.0,410,26,Favorable,Moderate,Low,21.9,18.9,In Progress,None,0,1.3
+Residential,61916.0,984,92,Favorable,Moderate,Low,55.5,35.8,Planned,Major (15+ days),1,27.9
+Commercial,50233.0,872,93,Favorable,High,High,63.0,54.2,In Progress,None,0,0.1
+Residential,41201.0,570,55,Favorable,High,Moderate,25.3,29.4,In Progress,None,0,0.0
+Infrastructure,42846.0,636,69,Adverse,High,High,79.5,91.3,On Hold,None,1,27.9
+Infrastructure,22706.0,403,40,Adverse,Moderate,Moderate,26.8,39.3,In Progress,None,1,20.0
+Industrial,60712.0,1083,103,Adverse,High,Moderate,86.5,80.7,In Progress,None,0,0.0
+Commercial,36957.0,629,81,Adverse,Moderate,Moderate,18.7,22.4,In Progress,None,1,19.8
+Mixed-Use,19847.0,353,25,Favorable,Moderate,Moderate,21.9,44.6,On Hold,Minor (<15 days),2,46.5
+Residential,12032.0,237,25,Moderate,Moderate,Low,33.9,33.2,In Progress,None,1,15.2
+Commercial,60441.0,915,124,Adverse,Low,High,20.9,32.7,In Progress,Minor (<15 days),2,65.2
+Commercial,80280.0,1217,107,Favorable,Moderate,Moderate,67.9,51.1,Delayed,None,0,0.5
+Residential,36962.0,548,45,Favorable,Moderate,High,89.9,66.4,Planned,None,0,0.0
+Commercial,47356.0,884,98,Favorable,High,High,61.0,80.8,In Progress,None,0,3.3
+Mixed-Use,21991.0,327,31,Moderate,Low,Moderate,25.7,35.5,In Progress,Major (15+ days),2,52.5
+Mixed-Use,15944.0,319,24,Favorable,Moderate,Moderate,95.6,87.0,In Progress,Minor (<15 days),0,1.0
+Mixed-Use,82839.0,851,149,Favorable,Moderate,High,76.3,73.0,In Progress,Minor (<15 days),0,1.0
+Industrial,35756.0,629,78,Favorable,High,Low,60.4,44.4,In Progress,None,0,2.7
+Commercial,6357.0,205,10,Favorable,Moderate,High,91.3,92.1,On Hold,None,0,1.1
+Mixed-Use,55374.0,799,118,Favorable,High,Moderate,100.0,91.8,Planned,Major (15+ days),0,0.4
+Industrial,18341.0,382,30,Adverse,High,High,61.0,87.9,In Progress,Major (15+ days),2,58.8
+Mixed-Use,81620.0,1062,151,Favorable,Low,Moderate,58.4,60.8,Planned,None,1,21.2
+Industrial,73188.0,895,113,Favorable,Moderate,Moderate,64.8,71.0,Planned,None,0,2.6
+Residential,64839.0,662,132,Adverse,High,High,25.1,31.7,In Progress,None,0,2.2
+Infrastructure,71828.0,916,86,Moderate,Moderate,High,48.4,48.5,On Hold,Major (15+ days),1,25.0
+Commercial,49887.0,547,86,Adverse,Low,Moderate,100.0,94.1,Delayed,None,2,41.3
+Commercial,76507.0,1253,119,Moderate,Moderate,Moderate,57.1,77.0,Planned,Minor (<15 days),2,56.1
+Infrastructure,29375.0,576,44,Moderate,Moderate,Low,14.4,32.9,Delayed,None,2,51.9
+Commercial,7829.0,205,11,Favorable,Low,High,45.0,33.0,Delayed,Minor (<15 days),1,18.6
+Commercial,37805.0,553,83,Favorable,Moderate,Low,13.9,24.6,In Progress,Major (15+ days),1,39.0
+Commercial,6773.0,201,11,Favorable,Low,Moderate,32.3,32.2,In Progress,None,1,18.8
+Commercial,34605.0,551,40,Adverse,High,Low,43.1,46.3,In Progress,Minor (<15 days),2,42.9
+Mixed-Use,15195.0,292,24,Favorable,Moderate,Low,46.5,59.8,Delayed,Major (15+ days),2,47.4
+Residential,38789.0,477,68,Adverse,Moderate,High,46.4,47.0,In Progress,None,0,1.6
+Residential,83955.0,1113,95,Favorable,High,Moderate,66.2,80.6,In Progress,Major (15+ days),1,37.3
+Commercial,68351.0,702,92,Moderate,Low,Moderate,5.3,28.3,Delayed,None,2,59.3
+Infrastructure,30795.0,341,40,Moderate,High,Moderate,0.0,15.3,Delayed,Minor (<15 days),1,41.8
+Industrial,6753.0,162,15,Favorable,Low,High,51.5,35.9,Delayed,None,0,1.7
+Commercial,19351.0,284,25,Moderate,High,Moderate,43.5,52.4,Delayed,Minor (<15 days),1,33.5
+Mixed-Use,35155.0,692,62,Moderate,Moderate,Low,26.8,16.5,In Progress,None,1,19.8
+Mixed-Use,23626.0,336,31,Favorable,Moderate,High,58.5,53.5,In Progress,Major (15+ days),1,17.3
+Infrastructure,18169.0,310,29,Moderate,High,Moderate,50.1,52.5,Planned,None,0,2.5
+Industrial,51732.0,786,83,Adverse,Moderate,Moderate,34.6,38.4,Planned,None,1,20.3
+Residential,19188.0,316,36,Moderate,High,Moderate,54.7,63.0,Planned,Minor (<15 days),1,27.0
+Commercial,76935.0,877,95,Favorable,Moderate,High,23.1,29.7,Planned,None,0,1.7
+Industrial,70247.0,1249,164,Adverse,High,High,43.5,43.6,Delayed,None,1,14.2
+Residential,3379.0,90,10,Favorable,High,High,57.9,45.0,In Progress,None,0,0.7
+Residential,26003.0,349,36,Moderate,High,Moderate,64.6,57.9,In Progress,None,0,3.9
+Residential,84123.0,1309,106,Favorable,Moderate,High,83.9,83.2,Planned,None,0,0.2
+Residential,70147.0,796,121,Favorable,High,Low,56.6,90.2,In Progress,None,2,55.3
+Commercial,51055.0,743,74,Adverse,Moderate,Moderate,66.8,66.6,Planned,Major (15+ days),1,31.1
+Commercial,47255.0,915,63,Moderate,High,Moderate,60.6,81.2,Planned,Minor (<15 days),1,42.4
+Infrastructure,77326.0,921,153,Favorable,High,High,53.2,69.4,In Progress,None,0,4.7
+Mixed-Use,74264.0,790,86,Favorable,Moderate,Low,70.6,70.9,In Progress,None,1,20.0
+Mixed-Use,13664.0,285,31,Adverse,Moderate,Moderate,74.6,89.3,Delayed,None,2,49.4
+Mixed-Use,39408.0,441,55,Adverse,High,Moderate,81.6,87.5,Delayed,None,1,32.3
+Mixed-Use,15792.0,233,20,Favorable,Low,Moderate,67.7,71.5,Delayed,None,1,28.1
+Commercial,76402.0,828,110,Adverse,High,Moderate,36.9,50.0,Delayed,None,1,43.3
+Commercial,46242.0,574,60,Adverse,Moderate,Low,79.0,54.6,In Progress,Minor (<15 days),1,39.6
+Commercial,49453.0,834,60,Moderate,High,High,27.8,25.2,Delayed,None,1,12.0
+Residential,14498.0,321,20,Favorable,Moderate,Moderate,25.8,56.3,Planned,Minor (<15 days),1,45.5
+Commercial,41349.0,439,51,Adverse,Moderate,High,44.0,61.1,In Progress,Major (15+ days),2,57.2
+Mixed-Use,57364.0,717,93,Favorable,High,High,53.3,70.5,Delayed,Major (15+ days),1,35.2
+Commercial,8034.0,185,12,Favorable,High,Moderate,86.8,89.9,Delayed,Major (15+ days),1,21.6
+Commercial,68317.0,1277,88,Moderate,High,Moderate,34.6,42.5,Planned,None,0,4.1
+Industrial,42481.0,811,64,Favorable,Moderate,High,40.3,27.4,In Progress,None,0,0.3
+Mixed-Use,54467.0,795,86,Favorable,Moderate,High,100.0,90.5,In Progress,None,0,0.0
+Mixed-Use,9001.0,119,14,Favorable,High,Low,61.1,62.0,Planned,None,0,3.7
+Mixed-Use,74401.0,1117,167,Moderate,High,Low,37.8,60.5,In Progress,Minor (<15 days),1,52.3
+Industrial,62336.0,1036,131,Adverse,Moderate,High,37.4,34.7,In Progress,Minor (<15 days),1,26.6
+Commercial,31470.0,371,36,Favorable,High,High,52.9,52.3,In Progress,None,0,0.0
+Mixed-Use,77623.0,895,139,Favorable,High,Low,57.9,45.6,On Hold,Minor (<15 days),1,22.1
+Industrial,70777.0,886,129,Adverse,High,High,83.8,68.0,In Progress,None,0,0.7
+Infrastructure,38640.0,574,67,Favorable,Low,High,30.1,45.5,Delayed,Minor (<15 days),1,39.5
+Residential,5299.0,121,10,Moderate,High,High,71.6,90.1,In Progress,None,1,29.8
+Residential,67071.0,987,105,Moderate,Low,Moderate,30.2,36.6,Planned,None,1,13.3
+Industrial,12651.0,178,23,Favorable,Moderate,Moderate,0.0,29.3,In Progress,Minor (<15 days),2,52.0
+Residential,62395.0,630,81,Moderate,High,Moderate,55.3,61.2,In Progress,None,1,14.5
+Mixed-Use,24794.0,446,32,Favorable,High,High,37.0,41.0,Planned,Minor (<15 days),0,0.6
+Commercial,67537.0,921,103,Favorable,Moderate,Moderate,78.1,93.9,Delayed,None,1,33.3
+Industrial,79549.0,1329,91,Moderate,High,High,10.1,27.7,Planned,None,1,20.8
+Commercial,9199.0,176,18,Moderate,Moderate,High,76.3,78.3,Delayed,Minor (<15 days),1,18.2
+Commercial,31933.0,422,64,Adverse,Moderate,Moderate,30.9,46.1,In Progress,Minor (<15 days),2,52.5
+Mixed-Use,29197.0,405,47,Moderate,High,High,100.0,86.9,In Progress,Minor (<15 days),0,1.3
+Mixed-Use,66659.0,1038,104,Favorable,High,Moderate,57.1,71.2,Planned,None,0,3.9
+Industrial,24619.0,369,36,Favorable,High,High,3.6,16.2,In Progress,None,0,2.0
+Commercial,76110.0,792,92,Favorable,High,Moderate,17.2,35.6,On Hold,None,1,45.2
+Mixed-Use,53678.0,583,85,Adverse,High,Moderate,70.2,62.7,Planned,Major (15+ days),1,23.1
+Residential,22818.0,319,33,Moderate,Moderate,Moderate,57.0,66.3,In Progress,Major (15+ days),1,37.0
+Mixed-Use,54238.0,668,86,Favorable,Moderate,Moderate,17.7,16.5,In Progress,Minor (<15 days),1,19.6
+Mixed-Use,15435.0,287,18,Moderate,High,Moderate,81.7,84.5,Planned,Major (15+ days),1,30.6
+Residential,84785.0,1346,103,Moderate,Moderate,Moderate,37.9,40.0,Planned,None,0,0.2
+Commercial,41215.0,528,52,Favorable,High,High,38.5,36.6,In Progress,Major (15+ days),1,13.4
+Industrial,19969.0,300,35,Adverse,Moderate,Moderate,44.8,45.5,Delayed,Major (15+ days),2,43.1
+Residential,62876.0,688,112,Favorable,Moderate,Moderate,0.0,18.5,On Hold,None,1,36.3
+Infrastructure,33862.0,667,42,Favorable,Moderate,High,34.0,29.7,In Progress,Major (15+ days),1,15.3
+Residential,42856.0,674,64,Adverse,Moderate,Low,35.3,31.2,On Hold,Major (15+ days),2,33.0
+Industrial,79571.0,1490,103,Moderate,High,High,48.6,39.1,In Progress,Major (15+ days),1,16.5
+Residential,49977.0,534,61,Favorable,Moderate,High,2.5,20.7,Planned,None,0,3.7
+Residential,37611.0,488,89,Adverse,Moderate,Low,36.7,47.4,In Progress,Major (15+ days),2,52.9
+Residential,21125.0,269,39,Favorable,Moderate,Moderate,68.7,85.0,In Progress,Minor (<15 days),1,27.4
+Commercial,52496.0,703,101,Favorable,High,Moderate,81.6,71.9,Delayed,Major (15+ days),1,11.3
+Commercial,73326.0,832,141,Favorable,Low,Moderate,83.3,78.4,Planned,None,0,2.5
+Industrial,74159.0,820,87,Moderate,High,Low,15.3,24.5,In Progress,None,1,24.5
+Mixed-Use,2553.0,158,10,Moderate,Moderate,High,49.6,40.3,In Progress,None,0,0.0
+Commercial,80654.0,1550,146,Favorable,High,High,38.4,37.7,On Hold,None,0,0.3
+Residential,55047.0,706,80,Moderate,Moderate,Moderate,59.1,48.7,On Hold,Minor (<15 days),1,24.5
+Residential,50536.0,594,58,Moderate,Low,High,98.1,94.4,In Progress,Minor (<15 days),1,21.3
+Residential,27252.0,491,37,Favorable,Moderate,Moderate,71.0,76.4,Delayed,None,1,23.2
+Residential,49826.0,726,90,Favorable,High,Low,50.3,56.9,Delayed,None,1,25.7
+Mixed-Use,24036.0,484,55,Moderate,High,High,82.4,88.0,In Progress,Major (15+ days),1,25.9
+Infrastructure,68305.0,840,95,Adverse,High,Low,71.6,90.7,Planned,Major (15+ days),2,73.5
+Residential,19143.0,225,35,Favorable,Moderate,Moderate,19.8,45.5,In Progress,Minor (<15 days),2,46.5
+Industrial,67941.0,891,124,Moderate,Moderate,High,59.5,55.6,In Progress,Minor (<15 days),0,3.0
+Industrial,18948.0,328,25,Moderate,High,High,21.1,36.7,In Progress,Minor (<15 days),0,3.9
+Residential,8320.0,196,10,Moderate,High,High,91.3,81.7,In Progress,Major (15+ days),0,3.5
+Commercial,17880.0,263,37,Moderate,Moderate,Moderate,58.8,55.3,In Progress,None,0,0.6
+Mixed-Use,49527.0,653,71,Favorable,Low,Low,53.8,55.6,Planned,Minor (<15 days),1,17.4
+Mixed-Use,83738.0,852,132,Favorable,Low,Moderate,48.6,66.3,In Progress,Minor (<15 days),1,38.4
+Industrial,57135.0,559,91,Moderate,Low,High,81.4,74.0,In Progress,None,1,6.0
+Commercial,18801.0,290,40,Adverse,Moderate,High,28.4,26.8,Planned,None,0,1.2
+Commercial,61463.0,958,101,Favorable,High,High,78.0,86.7,In Progress,Minor (<15 days),0,2.4
+Residential,73496.0,779,94,Adverse,High,High,89.3,83.7,In Progress,None,0,1.5
+Residential,60244.0,770,105,Moderate,Moderate,Moderate,83.1,77.6,In Progress,None,1,12.6
+Commercial,57432.0,744,101,Adverse,High,Low,42.8,68.1,In Progress,None,2,53.3
+Infrastructure,65710.0,1007,91,Adverse,Moderate,High,71.1,72.4,In Progress,None,0,2.4
+Mixed-Use,26394.0,359,30,Adverse,Moderate,Low,8.2,23.1,In Progress,None,2,49.8
+Industrial,68370.0,804,115,Favorable,High,Low,79.6,77.3,Delayed,Major (15+ days),1,25.7
+Residential,5053.0,203,11,Adverse,Low,Moderate,32.1,37.4,Delayed,None,2,51.7
+Residential,75965.0,828,113,Favorable,Low,High,13.5,30.8,Delayed,Major (15+ days),2,65.5
+Industrial,46745.0,560,76,Moderate,Moderate,Moderate,13.6,31.9,In Progress,None,1,46.8
+Residential,13826.0,295,17,Moderate,Moderate,High,65.4,71.1,Delayed,Major (15+ days),2,36.7
+Commercial,72539.0,867,84,Moderate,Moderate,Moderate,40.0,42.0,In Progress,Minor (<15 days),1,21.6
+Commercial,14361.0,279,34,Favorable,High,Moderate,74.6,85.5,On Hold,Minor (<15 days),1,22.5
+Industrial,4409.0,185,10,Moderate,Moderate,Moderate,18.5,23.9,On Hold,Minor (<15 days),1,21.2
+Residential,82809.0,1268,98,Moderate,Moderate,High,10.0,23.3,In Progress,Minor (<15 days),1,16.8
+Mixed-Use,17249.0,296,29,Moderate,Moderate,Moderate,98.6,90.8,In Progress,None,0,1.5
+Residential,83083.0,856,96,Favorable,High,Moderate,33.2,29.1,In Progress,Major (15+ days),1,14.3
+Residential,4497.0,140,10,Favorable,Moderate,Moderate,85.7,72.6,Planned,Major (15+ days),1,18.2
+Residential,27369.0,473,52,Moderate,Low,High,90.4,90.4,In Progress,Major (15+ days),1,26.0
+Industrial,84592.0,879,135,Favorable,Low,Moderate,23.5,40.9,In Progress,Minor (<15 days),1,40.3
+Residential,4569.0,182,10,Favorable,Moderate,High,31.8,23.3,Planned,None,0,1.9
+Residential,77239.0,933,102,Moderate,Moderate,Low,38.4,32.1,On Hold,None,1,21.1
+Mixed-Use,50230.0,922,112,Moderate,High,High,66.1,88.2,In Progress,Minor (<15 days),2,50.1
+Commercial,7583.0,221,11,Favorable,Moderate,Moderate,14.2,22.8,On Hold,Minor (<15 days),1,38.2
+Commercial,66855.0,715,119,Moderate,Moderate,High,73.1,80.3,In Progress,None,0,1.5
+Mixed-Use,17277.0,242,28,Favorable,Moderate,Moderate,18.2,16.0,In Progress,None,0,1.4
+Mixed-Use,4033.0,144,10,Favorable,High,High,49.5,67.6,In Progress,None,0,5.8
+Commercial,59129.0,713,101,Favorable,Moderate,High,83.6,81.5,On Hold,Minor (<15 days),0,0.4
+Residential,43012.0,585,51,Favorable,Moderate,High,25.8,39.1,Delayed,None,1,30.6
+Residential,8804.0,224,14,Adverse,High,High,32.8,22.5,Delayed,None,1,16.0
+Mixed-Use,55828.0,619,68,Favorable,High,Moderate,78.4,80.5,On Hold,None,0,2.8
+Residential,53392.0,842,88,Favorable,Moderate,High,25.2,16.6,Delayed,None,0,2.3
+Commercial,75079.0,722,145,Moderate,High,Moderate,56.2,57.5,Delayed,None,1,21.1
+Commercial,30665.0,366,39,Favorable,Low,High,40.8,50.1,In Progress,None,1,18.5
+Industrial,4887.0,97,10,Moderate,High,Moderate,52.2,68.9,Delayed,Major (15+ days),2,69.2
+Residential,83609.0,899,116,Moderate,High,Low,67.5,78.8,On Hold,Minor (<15 days),2,43.0
+Commercial,66981.0,1076,108,Moderate,Moderate,High,85.3,84.9,In Progress,Minor (<15 days),1,13.3
+Commercial,29748.0,487,41,Moderate,High,Low,56.6,56.5,In Progress,None,0,0.9
+Industrial,20797.0,400,27,Moderate,Low,High,36.4,32.2,In Progress,Minor (<15 days),1,21.3
+Industrial,67949.0,1128,116,Favorable,Moderate,High,65.1,56.3,In Progress,Major (15+ days),0,0.7
+Mixed-Use,56676.0,782,107,Moderate,Low,Moderate,16.1,25.0,Delayed,Major (15+ days),2,58.8
+Industrial,68940.0,1184,154,Moderate,High,High,80.3,78.8,Delayed,Major (15+ days),1,23.2
+Mixed-Use,60271.0,756,84,Adverse,Low,High,49.9,38.2,In Progress,Minor (<15 days),2,40.1
+Commercial,76213.0,1171,144,Favorable,Moderate,High,75.5,79.1,Planned,None,0,0.5
+Residential,55629.0,724,65,Moderate,High,Moderate,79.4,85.2,In Progress,Minor (<15 days),1,25.3
+Industrial,47172.0,791,57,Moderate,High,Low,26.9,38.5,In Progress,Major (15+ days),2,41.4
+Residential,16771.0,286,20,Adverse,Moderate,Moderate,35.8,28.6,In Progress,None,1,24.8
+Commercial,57426.0,690,83,Moderate,High,Moderate,25.5,22.1,In Progress,None,0,0.4
+Residential,36426.0,665,47,Favorable,Low,Low,51.4,63.5,In Progress,Major (15+ days),2,46.2
+Infrastructure,64571.0,719,103,Moderate,Moderate,Low,97.4,88.8,Delayed,Major (15+ days),2,36.5
+Infrastructure,11530.0,284,16,Moderate,High,Moderate,65.6,61.3,Planned,Minor (<15 days),0,0.2
+Commercial,77465.0,869,173,Adverse,High,High,46.9,50.6,In Progress,Major (15+ days),1,31.8
+Commercial,58607.0,736,73,Moderate,High,Low,23.0,31.8,Planned,None,1,32.6
+Commercial,66795.0,1139,77,Favorable,High,High,39.3,33.4,On Hold,None,0,0.0
+Commercial,60669.0,692,72,Favorable,Moderate,Moderate,98.3,87.5,In Progress,None,0,3.6
+Residential,80871.0,923,121,Moderate,High,Moderate,33.5,35.4,In Progress,None,0,1.5
+Residential,37632.0,480,65,Moderate,High,Moderate,74.5,88.1,In Progress,Minor (<15 days),1,29.4
+Mixed-Use,52748.0,596,65,Adverse,High,High,40.8,50.5,Delayed,Minor (<15 days),1,40.5
+Commercial,80808.0,1304,164,Favorable,High,Low,41.3,53.2,In Progress,Minor (<15 days),1,28.2
+Industrial,10167.0,183,17,Favorable,High,Low,75.4,89.6,In Progress,None,1,27.8
+Mixed-Use,81979.0,1029,100,Favorable,High,High,62.7,82.6,Delayed,Minor (<15 days),2,47.0
+Industrial,13373.0,169,31,Moderate,Low,Low,20.0,37.3,Delayed,Major (15+ days),2,69.9
+Industrial,80887.0,1039,139,Moderate,Low,High,68.0,75.0,Planned,None,1,26.3
+Mixed-Use,81018.0,1115,110,Moderate,Moderate,High,61.3,55.8,In Progress,Major (15+ days),1,22.5
+Infrastructure,2514.0,122,10,Moderate,Low,High,98.7,90.0,Delayed,None,1,13.2
+Residential,24089.0,326,47,Adverse,Moderate,High,33.0,46.5,In Progress,Minor (<15 days),1,34.8
+Industrial,71685.0,782,135,Favorable,Moderate,High,29.0,44.1,In Progress,Major (15+ days),2,46.9
+Mixed-Use,45264.0,636,65,Moderate,Low,High,29.8,26.4,Planned,None,0,0.5
+Residential,80214.0,1003,130,Favorable,Moderate,High,38.7,42.9,In Progress,None,0,1.5
+Industrial,49409.0,534,70,Moderate,High,High,68.8,69.5,In Progress,None,0,0.0
+Infrastructure,35605.0,672,44,Favorable,Moderate,Low,24.3,38.4,In Progress,Minor (<15 days),1,39.6
+Commercial,36248.0,432,68,Favorable,Moderate,High,100.0,88.9,Planned,Major (15+ days),1,14.7
+Residential,23854.0,304,44,Moderate,Moderate,High,75.5,68.7,Delayed,None,1,19.9
+Commercial,67177.0,723,112,Favorable,High,Moderate,44.9,31.0,In Progress,None,0,0.1
+Industrial,42718.0,758,49,Favorable,Moderate,Moderate,45.1,40.2,Planned,None,0,1.1
+Commercial,56732.0,864,70,Favorable,Moderate,High,24.7,37.0,In Progress,None,1,25.9
+Residential,4014.0,90,10,Favorable,Low,High,42.8,55.5,On Hold,None,1,27.3
+Residential,20284.0,224,34,Favorable,High,High,30.1,34.9,In Progress,None,0,1.2
+Residential,43596.0,646,101,Favorable,High,Moderate,57.8,62.7,In Progress,Minor (<15 days),1,15.7
+Residential,30109.0,475,43,Favorable,Low,Moderate,63.6,78.9,In Progress,None,2,36.8
+Commercial,29242.0,478,37,Moderate,High,Low,61.1,59.8,In Progress,None,0,0.8
+Residential,66693.0,987,91,Moderate,High,Low,55.5,49.9,In Progress,None,1,23.5
+Mixed-Use,59653.0,1124,111,Favorable,High,Moderate,31.1,29.4,Planned,None,0,0.0
+Industrial,54655.0,861,73,Favorable,Moderate,High,73.2,73.1,In Progress,None,0,0.0
+Commercial,44852.0,714,78,Favorable,Moderate,Moderate,18.6,22.1,Planned,Major (15+ days),1,18.1
+Residential,52214.0,799,112,Adverse,Moderate,High,76.3,78.6,In Progress,Major (15+ days),1,28.4
+Residential,72333.0,1093,122,Moderate,Moderate,Low,42.7,34.4,In Progress,None,1,14.6
+Infrastructure,50053.0,521,67,Favorable,High,Low,100.0,94.5,In Progress,None,0,0.0
+Residential,5499.0,158,10,Moderate,Low,Moderate,45.8,68.8,Planned,None,2,47.6
+Commercial,41197.0,597,63,Moderate,High,Low,49.0,31.1,In Progress,Major (15+ days),1,28.1
+Commercial,69971.0,1102,104,Adverse,Low,High,53.2,50.3,Planned,Major (15+ days),2,48.3
+Mixed-Use,29877.0,353,35,Adverse,Low,High,52.4,69.6,In Progress,None,2,55.7
+Infrastructure,57060.0,721,74,Adverse,High,Low,66.5,76.9,Planned,None,1,29.4
+Residential,15719.0,322,28,Favorable,High,Moderate,39.5,46.2,Planned,Minor (<15 days),0,0.7
+Industrial,13339.0,198,19,Favorable,High,High,35.3,31.9,Delayed,None,0,0.1
+Infrastructure,71692.0,1160,106,Favorable,Low,Moderate,48.7,58.9,Planned,None,1,18.1
+Mixed-Use,24128.0,342,39,Favorable,High,Moderate,26.9,23.0,In Progress,Minor (<15 days),0,0.5
+Commercial,75083.0,1061,117,Favorable,Low,Moderate,68.2,80.2,Delayed,None,1,38.2
+Residential,40630.0,496,76,Favorable,Moderate,Moderate,97.7,88.6,In Progress,None,0,1.1
+Residential,59663.0,636,127,Moderate,Low,Low,29.2,25.5,Planned,None,1,23.1
+Commercial,19747.0,307,30,Favorable,High,Moderate,100.0,87.5,Planned,Major (15+ days),0,1.2
+Mixed-Use,36783.0,488,43,Adverse,High,Moderate,66.8,66.7,In Progress,None,1,26.6
+Commercial,83677.0,965,112,Favorable,Moderate,High,27.5,36.5,On Hold,None,0,1.9
+Residential,27163.0,338,52,Moderate,High,Low,14.2,31.6,On Hold,None,2,50.1
+Residential,81715.0,1081,117,Favorable,Low,High,47.0,49.9,Delayed,None,1,23.1
+Infrastructure,20160.0,418,34,Adverse,Moderate,Moderate,57.0,47.8,In Progress,None,1,17.9
+Residential,69790.0,871,153,Favorable,Moderate,High,23.5,21.8,In Progress,Major (15+ days),1,11.9
+Residential,72423.0,784,137,Moderate,High,Moderate,40.0,37.1,In Progress,Major (15+ days),1,22.3
+Industrial,47563.0,592,89,Adverse,High,Low,70.2,80.0,In Progress,None,1,33.0
+Infrastructure,12551.0,224,26,Moderate,Moderate,Moderate,67.6,85.3,In Progress,Major (15+ days),2,63.0
+Industrial,37446.0,457,53,Moderate,Low,Moderate,78.4,91.5,Delayed,Minor (<15 days),2,48.8
+Mixed-Use,41270.0,860,80,Moderate,Moderate,High,89.7,80.0,In Progress,None,0,0.1
+Residential,50809.0,827,60,Favorable,Moderate,Low,53.0,58.8,Delayed,Minor (<15 days),2,35.2
+Industrial,68499.0,1294,80,Favorable,High,Moderate,0.0,18.6,Delayed,Minor (<15 days),1,47.0
+Industrial,54392.0,560,70,Adverse,Low,Low,44.1,40.2,In Progress,Minor (<15 days),2,48.8
+Residential,60870.0,903,76,Favorable,Moderate,Moderate,64.1,66.0,In Progress,None,0,0.1
+Residential,79952.0,1074,119,Moderate,Low,High,40.8,54.2,Planned,None,1,36.6
+Industrial,8727.0,147,15,Favorable,Moderate,Moderate,24.2,24.8,Planned,Minor (<15 days),0,0.3
+Industrial,74813.0,981,126,Favorable,High,Low,22.4,44.4,On Hold,Major (15+ days),2,69.5
+Residential,62372.0,806,111,Favorable,High,High,55.4,69.1,In Progress,Major (15+ days),1,32.8
+Mixed-Use,2205.0,174,10,Adverse,Moderate,High,100.0,92.9,In Progress,None,1,17.8
+Commercial,7141.0,179,11,Favorable,High,High,73.5,78.7,In Progress,Minor (<15 days),0,1.9
+Industrial,78419.0,1128,95,Favorable,Low,Moderate,92.8,93.2,On Hold,Major (15+ days),1,27.1
+Commercial,32687.0,422,44,Moderate,Moderate,Low,44.4,47.7,Delayed,None,1,28.8
+Residential,71673.0,964,98,Adverse,Moderate,Moderate,58.3,88.9,Delayed,Minor (<15 days),2,71.9
+Commercial,63133.0,807,109,Favorable,High,High,71.2,82.1,Delayed,None,0,3.7
+Residential,28635.0,401,41,Favorable,Moderate,High,84.7,85.1,In Progress,None,0,1.2
+Residential,47075.0,625,79,Favorable,Moderate,High,35.4,31.0,In Progress,None,0,0.0
+Mixed-Use,80014.0,1295,117,Adverse,High,Moderate,57.7,66.9,In Progress,None,0,3.3
+Commercial,75382.0,819,104,Moderate,High,High,45.6,43.1,In Progress,Major (15+ days),1,21.8
+Infrastructure,8788.0,150,15,Moderate,High,Low,83.8,91.8,In Progress,None,1,25.3
+Industrial,66278.0,966,97,Favorable,High,Moderate,91.2,76.3,In Progress,Minor (<15 days),0,0.0
+Infrastructure,12752.0,164,19,Moderate,High,Low,30.7,33.6,In Progress,Minor (<15 days),1,14.9
+Mixed-Use,62821.0,730,144,Moderate,High,Moderate,40.9,22.5,In Progress,Minor (<15 days),1,13.8
+Industrial,65995.0,764,154,Moderate,Low,High,82.3,83.0,On Hold,None,1,22.9
+Commercial,62820.0,697,125,Moderate,High,Low,46.3,46.1,In Progress,None,0,1.4
+Mixed-Use,64063.0,704,75,Moderate,Moderate,High,48.7,50.6,In Progress,None,0,0.4
+Infrastructure,18701.0,437,24,Adverse,Low,Moderate,0.0,19.5,In Progress,None,2,62.7
+Industrial,55330.0,831,99,Adverse,High,Moderate,20.2,35.3,In Progress,Minor (<15 days),1,35.3
+Commercial,37388.0,462,47,Adverse,Low,Low,36.7,47.7,In Progress,None,2,56.2
+Industrial,26624.0,267,53,Adverse,Moderate,High,16.7,29.8,In Progress,Minor (<15 days),1,35.9
+Residential,13666.0,223,29,Favorable,High,High,69.8,62.8,In Progress,None,0,0.1
+Mixed-Use,8621.0,242,11,Favorable,Low,High,66.5,70.1,Planned,Minor (<15 days),1,30.6
+Industrial,55672.0,739,108,Moderate,Moderate,High,34.1,44.8,In Progress,Major (15+ days),2,31.4
+Industrial,60017.0,807,72,Adverse,High,Moderate,88.2,88.6,On Hold,None,1,28.4
+Commercial,17902.0,350,22,Favorable,Moderate,High,60.1,57.3,On Hold,None,0,3.6
+Industrial,72507.0,1255,141,Moderate,High,High,32.6,41.8,In Progress,None,0,3.4
+Commercial,80425.0,855,148,Moderate,High,Moderate,74.8,59.7,In Progress,None,0,2.0
+Commercial,37686.0,414,68,Favorable,High,High,6.1,43.4,In Progress,None,1,42.9
+Residential,7567.0,184,13,Adverse,High,High,100.0,81.9,In Progress,None,0,2.9
+Mixed-Use,67291.0,1105,85,Adverse,Moderate,Moderate,29.6,30.2,In Progress,None,1,29.7
+Commercial,16780.0,221,36,Favorable,High,Low,0.0,20.5,In Progress,None,1,35.2
+Commercial,48213.0,712,55,Favorable,High,Low,24.9,23.2,Delayed,Minor (<15 days),1,18.3
+Infrastructure,5468.0,144,10,Favorable,High,High,63.6,58.7,In Progress,Minor (<15 days),0,0.3
+Commercial,21467.0,284,28,Favorable,Moderate,Low,77.9,83.8,In Progress,Major (15+ days),1,39.3
+Commercial,5563.0,117,12,Moderate,Moderate,High,16.5,38.7,In Progress,None,1,34.8
+Industrial,3053.0,90,10,Adverse,High,Moderate,71.4,76.2,Delayed,Minor (<15 days),1,39.7
+Commercial,50331.0,559,90,Favorable,High,Low,69.7,85.0,In Progress,None,1,19.4
+Commercial,31461.0,613,56,Favorable,Low,Low,39.1,52.7,In Progress,None,1,30.7
+Industrial,27901.0,364,35,Adverse,Low,Low,63.0,77.3,Planned,Minor (<15 days),2,58.0
+Residential,48295.0,657,105,Moderate,Low,High,81.0,75.4,In Progress,None,0,0.3
+Residential,30950.0,548,52,Adverse,High,High,69.4,69.0,In Progress,None,0,1.0
+Commercial,44408.0,609,94,Moderate,High,Low,44.0,52.7,On Hold,Major (15+ days),2,44.1
+Commercial,11836.0,246,26,Favorable,Moderate,Moderate,74.2,91.1,In Progress,None,1,25.1
+Residential,14427.0,260,22,Favorable,High,High,78.5,81.4,Delayed,Major (15+ days),1,24.1
+Residential,16910.0,342,30,Moderate,Moderate,High,74.6,77.9,Planned,None,0,1.9
+Industrial,57740.0,849,87,Favorable,Moderate,Moderate,32.3,40.4,In Progress,None,1,23.7
+Industrial,11793.0,261,17,Moderate,High,Low,34.7,20.9,Planned,None,1,15.2
+Industrial,39622.0,437,55,Favorable,High,Moderate,66.1,46.3,Delayed,None,0,0.7
+Residential,80552.0,1206,175,Moderate,Moderate,High,30.6,20.2,Planned,None,0,0.2
+Residential,77405.0,834,100,Moderate,High,High,70.2,57.0,In Progress,Major (15+ days),0,1.2
+Residential,68395.0,805,136,Moderate,Moderate,Low,31.7,39.0,In Progress,Major (15+ days),2,48.4
+Residential,70644.0,851,167,Moderate,High,High,38.3,33.1,In Progress,Major (15+ days),0,0.0
+Infrastructure,13396.0,161,28,Favorable,High,High,72.7,84.9,On Hold,Minor (<15 days),1,19.7
+Industrial,28009.0,520,51,Moderate,High,Moderate,34.9,34.7,In Progress,None,0,1.7
+Industrial,80700.0,814,99,Favorable,Moderate,Low,76.9,87.8,In Progress,None,1,27.0
+Industrial,25129.0,528,45,Adverse,Moderate,High,84.8,82.1,In Progress,None,0,2.5
+Commercial,16301.0,279,21,Adverse,Low,Moderate,99.7,85.5,In Progress,Major (15+ days),2,48.6
+Residential,4119.0,198,10,Moderate,Low,Moderate,70.1,84.0,In Progress,None,1,41.2
+Infrastructure,9078.0,269,11,Favorable,Moderate,Moderate,75.7,57.9,On Hold,Minor (<15 days),1,20.8
+Commercial,80447.0,1478,120,Adverse,Low,Moderate,57.4,82.5,In Progress,None,2,59.3
+Commercial,79012.0,802,102,Favorable,Moderate,Moderate,46.7,50.9,On Hold,Major (15+ days),2,32.7
+Residential,33918.0,613,80,Moderate,High,Moderate,32.9,70.5,Planned,Major (15+ days),2,66.0
+Mixed-Use,67945.0,849,132,Moderate,High,High,24.8,23.7,In Progress,Minor (<15 days),0,0.4
+Commercial,14782.0,301,21,Favorable,High,High,78.6,77.6,In Progress,Major (15+ days),0,2.8
+Residential,33201.0,667,49,Moderate,Low,High,34.5,39.0,In Progress,Major (15+ days),1,39.2
+Commercial,37717.0,724,49,Moderate,Moderate,Moderate,40.9,46.9,Delayed,None,1,19.8
+Infrastructure,25393.0,326,36,Moderate,Moderate,High,23.5,34.9,In Progress,None,1,20.0
+Residential,46596.0,786,104,Favorable,High,High,49.4,34.5,In Progress,None,0,0.8
+Infrastructure,66786.0,977,105,Favorable,Moderate,Moderate,67.2,50.0,Planned,Minor (<15 days),0,1.7
+Residential,60098.0,658,77,Favorable,Moderate,Moderate,63.5,69.5,Delayed,None,2,40.4
+Commercial,64071.0,961,117,Favorable,Moderate,High,76.5,74.4,On Hold,None,0,0.7
+Residential,20813.0,392,25,Adverse,High,High,80.4,84.6,In Progress,Minor (<15 days),0,2.4
+Residential,23911.0,331,47,Favorable,Low,High,89.7,85.6,In Progress,None,0,2.7
+Commercial,60996.0,793,89,Favorable,Low,Moderate,67.4,72.9,Delayed,None,1,27.6
+Residential,24624.0,336,33,Favorable,Moderate,Moderate,48.3,39.2,In Progress,None,0,0.3
+Residential,79810.0,1057,115,Moderate,High,Low,13.5,20.7,Delayed,None,2,33.6
+Mixed-Use,80673.0,936,155,Adverse,High,Low,46.6,54.0,In Progress,None,1,35.2
+Industrial,29071.0,445,55,Adverse,Low,High,19.2,21.4,In Progress,Minor (<15 days),1,30.4
+Commercial,9358.0,139,19,Adverse,Low,Moderate,49.7,50.3,In Progress,Minor (<15 days),2,29.9
+Residential,32497.0,351,46,Favorable,Low,High,78.9,65.2,Planned,Minor (<15 days),0,3.6
+Commercial,84018.0,1010,113,Moderate,High,Moderate,77.2,75.4,In Progress,Minor (<15 days),1,15.1
+Industrial,54198.0,863,76,Favorable,High,Moderate,38.2,40.2,Delayed,None,0,0.4
+Commercial,62409.0,1115,95,Moderate,High,High,49.8,46.5,Delayed,Minor (<15 days),0,2.7
+Residential,44339.0,688,72,Moderate,High,High,86.6,83.0,In Progress,None,0,1.4
+Commercial,66195.0,742,117,Favorable,High,Moderate,58.5,37.5,In Progress,Minor (<15 days),0,0.0
+Residential,81096.0,1154,173,Favorable,Low,High,77.5,86.1,On Hold,Major (15+ days),2,42.0
+Residential,28670.0,337,34,Moderate,Moderate,Low,15.3,25.7,In Progress,Major (15+ days),2,55.9
+Residential,45413.0,589,58,Moderate,Low,High,67.9,84.1,In Progress,None,1,33.3
+Residential,45733.0,638,63,Favorable,High,High,16.5,16.3,Planned,Minor (<15 days),0,0.0
+Residential,20126.0,435,35,Moderate,Moderate,Moderate,28.3,37.5,In Progress,None,1,17.1
+Residential,18236.0,341,34,Moderate,High,Moderate,34.4,50.0,In Progress,Major (15+ days),2,60.7
+Residential,36172.0,449,82,Adverse,Moderate,Moderate,57.0,65.7,In Progress,None,1,39.6
+Industrial,23451.0,271,53,Adverse,High,High,82.4,78.3,Planned,Major (15+ days),1,16.9
+Industrial,72148.0,1138,145,Favorable,High,Low,67.9,64.0,In Progress,None,0,2.5
+Industrial,62298.0,862,84,Moderate,Low,Low,36.6,43.9,Planned,Minor (<15 days),2,43.4
+Mixed-Use,16478.0,266,22,Favorable,Low,Moderate,99.2,89.0,In Progress,None,1,14.1
+Mixed-Use,78006.0,1046,115,Moderate,Low,High,45.7,71.6,Planned,None,1,41.0
+Industrial,84824.0,1255,143,Favorable,High,Low,30.0,35.3,Planned,Major (15+ days),1,17.8
+Mixed-Use,68808.0,1010,118,Moderate,Low,Low,83.3,74.7,In Progress,None,1,12.7
+Commercial,37188.0,394,60,Favorable,Moderate,Moderate,79.2,85.6,On Hold,Major (15+ days),2,41.1
+Industrial,46015.0,841,60,Favorable,Moderate,High,12.9,25.2,In Progress,Major (15+ days),1,28.6
+Commercial,16610.0,234,33,Favorable,High,Low,59.5,62.8,In Progress,None,0,2.7
+Industrial,55919.0,806,102,Moderate,Low,Moderate,47.9,67.6,Planned,Minor (<15 days),2,50.3
+Mixed-Use,65067.0,1104,92,Adverse,Moderate,Moderate,51.1,55.2,In Progress,None,1,26.5
+Industrial,32335.0,567,42,Adverse,High,High,91.8,83.3,In Progress,Major (15+ days),1,16.6
+Residential,51471.0,600,76,Adverse,Low,Low,76.9,60.9,On Hold,Minor (<15 days),2,50.7
+Mixed-Use,76242.0,998,102,Moderate,Moderate,Moderate,67.3,75.1,Planned,None,1,23.8
+Residential,81283.0,1107,113,Adverse,Moderate,Moderate,78.7,90.4,In Progress,None,2,36.6
+Mixed-Use,53008.0,828,70,Favorable,Moderate,High,44.2,37.0,In Progress,Minor (<15 days),0,2.4
+Mixed-Use,51871.0,718,120,Moderate,High,Low,48.5,60.9,In Progress,None,1,24.6
+Mixed-Use,63966.0,1221,76,Favorable,Moderate,Moderate,52.0,57.2,In Progress,None,0,0.9
+Residential,10678.0,233,16,Moderate,Moderate,High,33.4,45.6,Planned,None,0,3.6
+Residential,80597.0,1124,126,Favorable,Moderate,High,96.3,88.4,On Hold,Minor (<15 days),0,0.7
+Mixed-Use,23292.0,349,33,Moderate,High,Moderate,68.5,91.1,In Progress,Minor (<15 days),2,48.7
+Industrial,38479.0,605,81,Moderate,High,High,17.8,20.9,In Progress,None,0,1.7
+Commercial,77607.0,864,90,Favorable,Moderate,Low,11.1,36.2,On Hold,Minor (<15 days),2,74.9
+Infrastructure,57193.0,585,103,Favorable,Low,Moderate,59.4,67.6,In Progress,Minor (<15 days),1,32.4
+Mixed-Use,60981.0,750,89,Moderate,High,High,0.7,30.1,Planned,Major (15+ days),2,57.8
+Commercial,27834.0,398,62,Moderate,High,High,61.7,89.0,Planned,Major (15+ days),2,53.9
+Residential,49942.0,650,69,Favorable,Low,Moderate,32.0,41.3,Delayed,None,1,32.7
+Commercial,57555.0,1072,109,Moderate,High,Moderate,56.3,51.5,Planned,Major (15+ days),0,1.5
+Mixed-Use,76740.0,1305,105,Adverse,High,High,73.6,70.3,Delayed,None,1,21.4
+Residential,23216.0,330,33,Moderate,High,High,16.8,16.2,On Hold,None,0,0.0
+Commercial,28442.0,589,53,Adverse,High,Low,30.0,20.9,In Progress,None,1,18.1
+Commercial,57263.0,674,96,Favorable,High,High,29.8,23.4,In Progress,Minor (<15 days),0,0.5
+Residential,21684.0,390,35,Favorable,Moderate,High,54.8,60.0,In Progress,Major (15+ days),1,12.9
+Commercial,13666.0,201,25,Favorable,High,Moderate,93.8,91.4,Delayed,Major (15+ days),1,23.7
+Commercial,45304.0,599,80,Favorable,Low,High,78.6,88.5,On Hold,None,1,27.2
+Residential,57283.0,768,66,Favorable,Low,Moderate,7.9,39.5,Delayed,Major (15+ days),2,96.0
+Industrial,62166.0,1057,89,Moderate,Low,High,33.6,59.2,Planned,None,2,46.9
+Residential,60270.0,670,80,Favorable,Moderate,Moderate,100.0,88.0,Planned,Minor (<15 days),0,0.7
+Commercial,2877.0,100,10,Moderate,High,Moderate,83.4,64.9,Delayed,None,0,0.6
+Industrial,57605.0,772,68,Favorable,High,Moderate,19.9,39.8,Delayed,Major (15+ days),2,41.7
+Industrial,51369.0,542,66,Moderate,High,High,21.2,39.1,Delayed,None,1,29.1
+Infrastructure,62747.0,670,96,Moderate,Low,Moderate,75.3,78.7,In Progress,None,0,1.9
+Mixed-Use,4629.0,113,10,Moderate,Low,High,31.8,46.4,In Progress,None,1,21.6
+Commercial,31557.0,406,46,Adverse,High,High,52.5,59.0,Planned,Major (15+ days),1,25.0
+Industrial,14719.0,186,19,Favorable,Moderate,Low,10.1,27.3,Planned,None,1,36.4
+Commercial,38480.0,724,84,Adverse,High,High,48.9,50.0,In Progress,Major (15+ days),1,31.5
+Mixed-Use,51196.0,1013,101,Adverse,High,High,39.9,22.5,Planned,Minor (<15 days),0,2.9
+Residential,49864.0,513,88,Moderate,High,High,37.6,58.4,In Progress,Minor (<15 days),1,41.9
+Infrastructure,78696.0,1304,164,Moderate,High,High,93.1,88.3,In Progress,None,0,1.2
+Mixed-Use,3724.0,147,10,Adverse,High,Moderate,25.8,46.1,In Progress,None,2,40.1
+Industrial,64029.0,806,105,Moderate,Moderate,High,82.4,81.4,In Progress,None,0,0.0
+Mixed-Use,24937.0,416,35,Favorable,Low,Low,100.0,94.6,In Progress,Major (15+ days),2,41.1
+Mixed-Use,80703.0,836,114,Favorable,High,High,6.2,15.8,Planned,None,0,0.8
+Residential,84761.0,994,169,Moderate,High,Moderate,17.4,29.4,In Progress,Minor (<15 days),1,32.7
+Commercial,24402.0,354,49,Moderate,Moderate,High,36.3,28.5,Delayed,None,0,2.1
+Commercial,20079.0,243,32,Favorable,Moderate,High,73.1,80.6,In Progress,Minor (<15 days),0,2.8
+Residential,18437.0,375,27,Favorable,High,Low,20.5,42.3,In Progress,None,1,34.4
+Mixed-Use,60009.0,921,73,Moderate,Moderate,High,16.1,29.8,In Progress,Minor (<15 days),1,35.9
+Infrastructure,77546.0,755,149,Moderate,High,High,60.8,47.6,In Progress,Minor (<15 days),0,0.0
+Residential,52217.0,639,110,Favorable,Low,High,65.0,63.4,Planned,None,0,0.2
+Residential,35988.0,753,65,Adverse,Low,Moderate,18.3,29.0,In Progress,Minor (<15 days),2,53.1
+Residential,82048.0,1382,150,Moderate,Moderate,Low,52.9,32.0,Delayed,Major (15+ days),2,44.3
+Commercial,83587.0,916,96,Favorable,High,High,31.8,32.9,Delayed,Minor (<15 days),0,1.4
+Residential,70903.0,702,113,Moderate,Low,High,36.7,34.4,Planned,None,0,1.6
+Commercial,35972.0,635,51,Moderate,Moderate,Low,19.6,20.6,In Progress,Major (15+ days),1,44.0
+Commercial,41529.0,599,54,Adverse,Low,High,36.2,53.2,In Progress,Minor (<15 days),2,52.5
+Mixed-Use,61238.0,623,72,Adverse,High,Low,40.1,29.2,In Progress,None,1,32.3
+Mixed-Use,10660.0,261,16,Favorable,Low,High,15.5,22.0,In Progress,Major (15+ days),1,23.8
+Residential,83687.0,1216,99,Favorable,Low,High,48.5,39.4,In Progress,Minor (<15 days),1,17.4
+Residential,17139.0,220,23,Moderate,High,Moderate,95.2,79.4,Delayed,None,1,20.9
+Mixed-Use,32147.0,501,75,Adverse,High,Moderate,30.6,36.7,In Progress,None,1,17.3
+Mixed-Use,58891.0,797,69,Moderate,High,Low,16.3,21.2,In Progress,Major (15+ days),2,37.5
+Mixed-Use,21556.0,334,41,Favorable,Low,High,70.9,83.3,In Progress,None,0,2.3
+Industrial,49076.0,563,90,Favorable,High,Moderate,39.6,43.1,In Progress,None,0,0.8
+Commercial,43955.0,541,60,Favorable,High,High,40.3,55.2,In Progress,Minor (<15 days),1,19.8
+Commercial,41592.0,457,65,Moderate,Moderate,Low,9.1,17.7,In Progress,Major (15+ days),2,42.0
+Industrial,75064.0,914,105,Adverse,Low,High,42.3,45.1,Delayed,Major (15+ days),2,56.5
+Residential,79478.0,1345,131,Moderate,Moderate,Low,85.1,90.4,Delayed,Minor (<15 days),2,40.6
+Commercial,41301.0,696,57,Favorable,High,Moderate,42.3,56.2,In Progress,None,1,27.4
+Commercial,48656.0,575,60,Adverse,Low,High,56.3,63.0,Delayed,Minor (<15 days),2,54.9
+Residential,9035.0,133,10,Favorable,High,High,57.2,73.5,Delayed,Minor (<15 days),1,35.8
+Commercial,33003.0,382,53,Moderate,Low,Moderate,27.5,35.7,In Progress,None,1,29.5
+Residential,30289.0,322,48,Adverse,High,High,19.8,28.2,On Hold,Minor (<15 days),1,26.6
+Infrastructure,60958.0,827,73,Moderate,High,Low,58.5,42.7,Planned,Minor (<15 days),1,14.2
+Commercial,15234.0,269,31,Moderate,High,High,89.6,88.7,Delayed,Minor (<15 days),0,2.8
+Residential,60163.0,893,88,Moderate,Low,Moderate,95.7,91.5,On Hold,None,2,38.7
+Mixed-Use,48265.0,803,57,Moderate,Low,High,4.8,18.3,Planned,Minor (<15 days),1,34.6
+Infrastructure,23158.0,382,44,Moderate,High,Moderate,44.9,30.5,In Progress,None,0,1.3
+Residential,35462.0,419,55,Adverse,High,Low,29.0,28.8,Planned,None,1,10.3
+Commercial,79589.0,1404,162,Moderate,Low,Moderate,35.5,66.8,In Progress,None,2,68.4
+Commercial,8576.0,196,16,Moderate,Moderate,High,64.0,73.6,Delayed,None,1,23.7
+Residential,69193.0,1109,80,Favorable,Low,Low,28.3,36.2,Delayed,None,2,43.0
+Residential,74393.0,799,102,Adverse,Moderate,Moderate,31.4,35.3,Delayed,Major (15+ days),2,38.2
+Mixed-Use,81414.0,1342,102,Moderate,High,High,66.8,61.5,In Progress,None,0,0.0
+Residential,84878.0,1394,108,Moderate,High,Moderate,55.8,51.6,Delayed,Minor (<15 days),1,15.2
+Industrial,49788.0,806,68,Favorable,High,High,60.0,80.3,In Progress,None,0,4.0
+Infrastructure,58235.0,741,94,Favorable,Low,Moderate,90.6,84.6,In Progress,None,0,3.5
+Residential,23119.0,311,28,Favorable,Moderate,Moderate,68.0,84.5,Planned,Minor (<15 days),1,38.2
+Infrastructure,57106.0,795,73,Favorable,High,Moderate,96.8,89.1,Delayed,Major (15+ days),1,27.7
+Residential,33743.0,539,47,Moderate,Low,Moderate,73.2,92.9,In Progress,None,1,37.2
+Mixed-Use,45878.0,456,53,Moderate,High,Moderate,40.5,35.4,In Progress,None,0,0.8
+Commercial,47417.0,568,79,Moderate,High,High,51.8,51.9,On Hold,Major (15+ days),1,15.8
+Mixed-Use,79551.0,798,138,Moderate,Moderate,High,34.3,41.4,Planned,None,0,4.0
+Commercial,56304.0,879,133,Favorable,Moderate,Moderate,32.8,27.2,In Progress,None,0,0.0
+Mixed-Use,42860.0,615,97,Moderate,Low,High,0.6,33.0,In Progress,None,1,46.2
+Residential,29605.0,622,36,Favorable,Low,Moderate,68.8,85.3,In Progress,None,1,38.7
+Infrastructure,36107.0,474,43,Moderate,Low,High,39.5,46.7,In Progress,None,1,22.4
+Commercial,5156.0,133,10,Moderate,Low,High,92.2,81.9,Planned,Minor (<15 days),0,0.6
+Commercial,40083.0,711,50,Moderate,High,High,74.6,68.4,Planned,None,0,0.0
+Commercial,37594.0,511,83,Favorable,Low,High,83.8,83.1,Delayed,None,1,13.0
+Mixed-Use,8383.0,204,15,Moderate,Low,High,54.7,61.8,Delayed,None,1,39.0
+Commercial,5112.0,163,10,Favorable,Moderate,Low,43.3,54.0,In Progress,Minor (<15 days),1,28.8
+Commercial,4035.0,126,10,Moderate,High,Low,54.7,51.2,In Progress,Major (15+ days),1,25.7
+Infrastructure,60616.0,931,99,Favorable,High,High,81.5,94.2,Planned,Minor (<15 days),0,3.9
+Mixed-Use,13007.0,269,15,Moderate,High,High,36.2,42.3,In Progress,Major (15+ days),1,31.2
+Mixed-Use,29727.0,450,51,Moderate,Moderate,Moderate,98.9,76.9,In Progress,Minor (<15 days),0,1.4
+Mixed-Use,71466.0,1061,93,Moderate,High,Moderate,56.1,57.9,In Progress,None,0,0.7
+Commercial,29277.0,619,35,Favorable,Moderate,Moderate,24.1,23.2,Planned,Major (15+ days),0,2.0
+Residential,27997.0,335,34,Favorable,Moderate,High,44.8,39.0,Planned,None,0,0.0
+Commercial,46686.0,870,80,Favorable,Low,Moderate,36.9,55.3,On Hold,Major (15+ days),2,59.2
+Commercial,15224.0,259,25,Favorable,Low,High,36.2,57.4,In Progress,Minor (<15 days),1,37.0
+Commercial,11017.0,187,15,Moderate,Moderate,Low,28.0,48.5,In Progress,None,2,55.0
+Residential,15073.0,278,22,Favorable,High,High,98.4,88.1,In Progress,None,0,0.9
+Mixed-Use,24314.0,376,54,Favorable,High,Moderate,93.9,89.6,In Progress,None,0,1.4
+Industrial,67504.0,742,82,Adverse,High,Moderate,34.1,25.9,In Progress,Minor (<15 days),1,30.0
+Industrial,20401.0,362,37,Favorable,Moderate,High,47.4,29.0,Planned,Major (15+ days),0,2.6
+Commercial,32151.0,471,75,Favorable,High,High,79.7,70.3,In Progress,Major (15+ days),0,1.1
+Commercial,23664.0,376,43,Favorable,Moderate,Low,81.8,82.7,Planned,Minor (<15 days),1,20.0
+Commercial,36539.0,529,67,Favorable,High,Low,92.8,84.3,In Progress,Minor (<15 days),1,10.6
+Commercial,33119.0,395,53,Favorable,Moderate,Moderate,33.0,53.2,In Progress,None,1,34.9
+Commercial,61679.0,853,125,Favorable,Low,High,29.9,25.1,In Progress,Major (15+ days),1,25.6
+Infrastructure,67862.0,1245,79,Favorable,Moderate,Moderate,32.4,27.2,In Progress,None,0,1.4
+Residential,31844.0,411,38,Favorable,Low,Moderate,36.5,53.6,In Progress,Minor (<15 days),2,43.4
+Residential,16440.0,270,32,Favorable,Moderate,Low,61.4,70.0,Delayed,Minor (<15 days),2,36.4
+Industrial,25262.0,331,45,Favorable,High,Moderate,41.8,36.6,Delayed,None,0,0.0
+Commercial,39098.0,483,45,Moderate,Moderate,Moderate,43.8,46.5,Planned,Minor (<15 days),1,19.2
+Infrastructure,18965.0,385,31,Favorable,High,Moderate,34.6,27.4,In Progress,None,0,0.2
+Residential,20549.0,341,38,Moderate,High,Low,17.0,16.1,In Progress,Minor (<15 days),0,4.1
+Commercial,27336.0,301,32,Moderate,High,Moderate,56.1,60.4,In Progress,None,0,3.1
+Industrial,12241.0,294,21,Favorable,Low,Low,61.6,62.8,In Progress,Major (15+ days),1,39.5
+Residential,7015.0,141,10,Adverse,Low,High,53.9,51.4,In Progress,None,1,17.7
+Residential,53771.0,907,69,Favorable,High,High,23.0,23.1,On Hold,Major (15+ days),0,0.0
+Mixed-Use,56586.0,1103,73,Favorable,High,Moderate,57.9,62.4,Planned,Major (15+ days),1,23.5
+Residential,74940.0,896,87,Favorable,High,High,54.2,70.2,Delayed,None,0,5.2
+Mixed-Use,7707.0,135,10,Moderate,Low,High,46.7,51.4,Delayed,None,1,29.6
+Mixed-Use,82128.0,1279,145,Moderate,Moderate,Moderate,21.9,24.9,In Progress,None,1,15.5
+Mixed-Use,21888.0,499,27,Favorable,Low,High,67.0,83.1,In Progress,Major (15+ days),2,60.6
+Industrial,11055.0,198,14,Moderate,High,Low,68.3,81.0,In Progress,Minor (<15 days),2,50.3
+Industrial,57180.0,931,90,Moderate,High,High,76.8,75.0,Delayed,None,0,1.2
+Mixed-Use,49531.0,957,56,Adverse,Low,High,87.1,94.8,On Hold,None,2,49.7
+Mixed-Use,81413.0,821,110,Favorable,Low,High,56.0,43.7,Delayed,None,1,19.0
+Residential,77196.0,1045,128,Moderate,Moderate,High,7.3,27.3,Planned,Major (15+ days),1,50.9
+Industrial,58050.0,773,97,Favorable,High,Moderate,0.0,17.9,In Progress,Minor (<15 days),1,23.6
+Industrial,36022.0,493,71,Moderate,High,High,20.5,20.2,On Hold,None,0,3.0
+Industrial,5490.0,103,12,Moderate,High,High,58.7,62.1,Planned,Major (15+ days),0,2.3
+Mixed-Use,44289.0,514,72,Adverse,High,Low,75.1,93.6,Delayed,None,2,52.4
+Residential,38105.0,560,56,Adverse,Low,High,90.2,72.6,In Progress,Major (15+ days),2,45.4
+Industrial,31370.0,356,39,Moderate,Moderate,Moderate,35.7,43.5,Delayed,Minor (<15 days),2,45.6
+Commercial,56061.0,786,79,Favorable,High,High,52.5,68.9,Planned,None,0,2.7
+Residential,56334.0,658,79,Favorable,Moderate,Moderate,0.1,16.7,In Progress,None,1,23.8
+Residential,62835.0,1017,73,Adverse,Low,Low,78.7,91.5,Delayed,None,2,67.3
+Industrial,26616.0,409,41,Adverse,Low,Moderate,65.3,73.9,In Progress,Minor (<15 days),2,54.8
+Commercial,75792.0,1225,174,Favorable,High,Moderate,44.9,35.3,In Progress,Major (15+ days),1,25.0
+Residential,51068.0,738,82,Moderate,High,High,41.9,42.7,In Progress,None,0,0.1
+Residential,50399.0,741,87,Moderate,High,High,14.8,38.1,Planned,Minor (<15 days),1,45.8
+Residential,81420.0,1103,107,Moderate,High,Moderate,77.2,67.1,In Progress,None,0,1.2
+Industrial,44505.0,878,78,Moderate,High,High,25.5,37.5,Planned,Major (15+ days),1,28.3
+Residential,79847.0,878,103,Favorable,High,High,19.0,28.2,Delayed,Minor (<15 days),1,34.2
+Commercial,24947.0,397,29,Moderate,Moderate,High,0.0,18.6,In Progress,Minor (<15 days),2,55.9
+Mixed-Use,17201.0,381,31,Adverse,Moderate,Moderate,15.3,27.7,In Progress,Major (15+ days),2,47.0
+Industrial,83773.0,1590,177,Adverse,High,High,20.5,37.5,Planned,Major (15+ days),2,41.5
+Industrial,74780.0,997,109,Moderate,High,Moderate,43.1,46.8,In Progress,None,0,2.0
+Residential,14037.0,223,33,Moderate,Moderate,Moderate,97.7,88.6,In Progress,Major (15+ days),1,22.2
+Residential,2718.0,97,10,Favorable,High,High,51.4,48.2,In Progress,None,0,0.6
+Residential,11818.0,210,18,Favorable,Moderate,Moderate,59.0,74.5,In Progress,None,1,33.7
+Commercial,81605.0,1045,129,Moderate,Moderate,High,70.7,55.5,Delayed,None,1,9.2
+Mixed-Use,12684.0,272,26,Favorable,High,Moderate,46.4,49.3,In Progress,None,0,0.1
+Infrastructure,10078.0,177,22,Moderate,Low,High,9.0,18.8,In Progress,Minor (<15 days),1,44.9
+Residential,39147.0,717,87,Moderate,Moderate,High,45.7,65.1,In Progress,None,1,33.1
+Residential,5012.0,117,10,Moderate,Low,High,72.4,79.9,In Progress,None,1,20.5
+Commercial,50508.0,614,105,Favorable,High,High,17.1,23.9,Delayed,Minor (<15 days),0,2.3
+Mixed-Use,75079.0,755,157,Moderate,Low,High,100.0,93.7,Planned,None,0,2.4
+Residential,19034.0,287,22,Favorable,Low,Moderate,64.5,55.8,In Progress,None,1,13.0
+Infrastructure,62413.0,876,79,Moderate,Moderate,High,68.6,93.3,In Progress,Major (15+ days),2,70.0
+Residential,41309.0,645,73,Adverse,High,Moderate,43.9,64.5,In Progress,Minor (<15 days),1,44.2
+Residential,37173.0,532,50,Adverse,Low,High,63.5,56.3,Delayed,None,1,28.4
+Commercial,43972.0,460,65,Adverse,Moderate,Low,74.2,87.1,Delayed,Minor (<15 days),2,74.1
+Infrastructure,73964.0,932,151,Adverse,Moderate,High,44.3,35.9,In Progress,None,0,1.8
+Industrial,63973.0,713,73,Favorable,Moderate,High,60.6,53.0,Delayed,None,0,2.5
+Mixed-Use,63039.0,769,128,Favorable,Low,High,80.7,72.6,Planned,None,0,0.0
+Infrastructure,2576.0,163,10,Adverse,Low,High,32.6,25.2,Planned,None,1,25.7
+Mixed-Use,81125.0,1518,152,Moderate,Moderate,Moderate,98.7,94.9,In Progress,None,0,1.1
+Residential,79952.0,1306,157,Moderate,Moderate,High,83.5,89.6,In Progress,Minor (<15 days),1,18.2
+Commercial,49835.0,542,66,Favorable,High,Moderate,58.3,63.6,On Hold,None,0,2.3
+Mixed-Use,7852.0,132,10,Favorable,Moderate,High,42.8,56.7,In Progress,Minor (<15 days),1,30.0
+Infrastructure,11614.0,221,15,Moderate,High,Low,25.1,26.3,On Hold,None,1,25.9
+Residential,51089.0,621,101,Favorable,Moderate,High,48.6,52.8,Delayed,None,1,16.3
+Infrastructure,4597.0,171,10,Adverse,Moderate,Moderate,51.5,52.2,Planned,None,1,17.1
+Commercial,62139.0,1099,86,Favorable,Moderate,Moderate,24.9,29.2,Delayed,Minor (<15 days),1,22.3
+Industrial,70643.0,1220,84,Adverse,High,High,100.0,89.2,In Progress,Minor (<15 days),1,20.3
+Commercial,40429.0,595,56,Adverse,High,Moderate,84.1,60.1,On Hold,Minor (<15 days),1,16.9
+Industrial,27546.0,560,55,Moderate,High,Moderate,47.2,31.3,Delayed,Minor (<15 days),1,28.1
+Residential,64739.0,1120,120,Favorable,Moderate,Moderate,92.9,92.6,In Progress,None,0,0.9
+Commercial,37953.0,767,43,Favorable,Low,High,84.4,81.0,Planned,None,0,0.2
+Commercial,26603.0,356,39,Favorable,Moderate,Moderate,72.2,72.9,Delayed,Minor (<15 days),1,26.7
+Residential,4969.0,90,10,Favorable,Moderate,Moderate,48.4,37.5,In Progress,Minor (<15 days),0,0.9
+Residential,56176.0,828,101,Moderate,Low,High,78.4,79.2,Planned,Minor (<15 days),1,15.3
+Industrial,32557.0,508,39,Moderate,High,Low,62.2,45.3,Delayed,Minor (<15 days),1,24.4
+Industrial,70554.0,900,84,Moderate,High,Moderate,76.4,77.9,In Progress,Major (15+ days),1,21.1
+Residential,73039.0,1159,135,Favorable,Moderate,Moderate,42.5,46.9,Planned,None,1,15.5
+Commercial,15586.0,241,18,Favorable,Moderate,Low,11.2,19.8,Delayed,None,1,37.6
+Infrastructure,51513.0,797,121,Adverse,Low,High,14.2,23.9,In Progress,Major (15+ days),2,37.1
+Industrial,28985.0,324,60,Moderate,Moderate,Moderate,55.9,34.8,In Progress,Major (15+ days),1,31.5
+Industrial,22368.0,278,27,Moderate,Moderate,High,27.6,35.1,On Hold,None,1,17.2
+Industrial,32509.0,354,48,Favorable,Moderate,Moderate,9.3,21.8,In Progress,None,1,15.9
+Commercial,66006.0,968,82,Favorable,Low,High,42.8,50.1,In Progress,None,0,1.5
+Commercial,48954.0,744,57,Favorable,High,Low,61.8,72.5,In Progress,None,0,2.7
+Infrastructure,12450.0,265,28,Adverse,Low,Moderate,41.7,32.3,In Progress,None,1,15.8
+Mixed-Use,38290.0,528,88,Moderate,Low,High,6.1,18.2,On Hold,None,1,29.3
+Commercial,64323.0,615,95,Favorable,High,Moderate,27.0,41.5,In Progress,Minor (<15 days),1,36.9
+Mixed-Use,67135.0,1253,153,Adverse,High,High,61.9,83.6,Delayed,None,1,41.1
+Industrial,8412.0,210,11,Adverse,Moderate,Low,64.9,44.6,Planned,None,1,31.1
+Residential,44680.0,749,64,Moderate,High,High,58.7,62.2,In Progress,Major (15+ days),1,16.4
+Residential,24885.0,329,37,Adverse,Low,Low,35.2,31.0,Planned,Minor (<15 days),2,42.6
+Industrial,7791.0,194,11,Favorable,Moderate,Moderate,31.7,35.1,In Progress,Minor (<15 days),0,0.0
+Commercial,36653.0,405,79,Favorable,Moderate,Moderate,46.8,52.9,In Progress,Minor (<15 days),1,29.5
+Commercial,14578.0,275,26,Moderate,High,High,29.0,25.2,On Hold,None,0,1.5
+Industrial,20273.0,408,28,Favorable,High,High,35.6,29.6,In Progress,None,0,0.0
+Residential,18407.0,433,27,Favorable,Moderate,High,27.6,26.3,In Progress,Major (15+ days),1,18.4
+Residential,57822.0,1011,92,Adverse,High,High,67.2,69.2,Delayed,Minor (<15 days),1,21.3
+Infrastructure,47930.0,494,55,Moderate,Moderate,High,88.6,92.6,In Progress,Major (15+ days),1,27.1
+Industrial,50752.0,582,108,Moderate,Low,Moderate,26.2,36.4,Delayed,None,2,38.5
+Residential,21634.0,420,26,Favorable,High,High,72.3,80.6,On Hold,None,0,4.6
+Residential,72175.0,1100,83,Favorable,High,Moderate,48.7,46.2,In Progress,None,0,0.4
+Commercial,12528.0,220,21,Moderate,Moderate,High,25.6,25.8,Planned,None,0,0.0
+Industrial,30521.0,500,43,Moderate,High,High,71.7,90.9,Planned,None,0,5.0
+Residential,78404.0,1050,143,Favorable,Low,High,30.5,39.9,In Progress,None,1,14.4
+Mixed-Use,51343.0,919,67,Adverse,High,Moderate,63.2,64.4,In Progress,Minor (<15 days),1,27.2
+Industrial,4673.0,202,10,Moderate,High,Moderate,46.7,51.8,In Progress,Minor (<15 days),0,1.1
+Residential,28474.0,528,37,Moderate,Low,Low,18.5,17.5,In Progress,None,1,24.1
+Residential,63891.0,752,100,Moderate,High,Moderate,68.7,58.5,Planned,None,0,0.0
+Mixed-Use,31813.0,414,74,Favorable,High,Low,22.8,35.9,On Hold,None,1,33.8
+Commercial,38118.0,484,64,Favorable,Moderate,High,24.6,39.7,In Progress,None,1,28.2
+Industrial,55416.0,745,66,Favorable,High,Moderate,43.4,63.6,Planned,None,0,4.3
+Commercial,58323.0,753,90,Moderate,Moderate,Moderate,42.8,49.8,On Hold,None,1,33.3
+Mixed-Use,56629.0,860,118,Moderate,Moderate,High,87.3,81.9,In Progress,None,1,9.0
+Infrastructure,3760.0,94,10,Favorable,Moderate,High,84.3,74.2,Planned,Minor (<15 days),0,0.3
+Industrial,28415.0,383,34,Favorable,Moderate,High,21.0,26.0,Delayed,None,1,22.4
+Commercial,81996.0,1176,96,Favorable,Moderate,High,60.9,67.6,On Hold,None,0,0.5
+Residential,68614.0,671,111,Moderate,High,Low,100.0,93.8,In Progress,Minor (<15 days),1,20.8
+Residential,15706.0,266,26,Favorable,Moderate,Low,87.9,92.2,On Hold,None,1,24.4
+Commercial,34710.0,369,44,Moderate,High,Moderate,81.1,75.7,In Progress,None,0,0.2
+Infrastructure,70958.0,799,85,Favorable,High,High,81.5,69.8,Planned,Minor (<15 days),0,0.9
+Residential,27706.0,515,60,Moderate,Moderate,High,72.9,75.4,Delayed,None,0,1.2
+Mixed-Use,72077.0,1059,127,Moderate,Moderate,High,97.1,87.4,In Progress,None,0,1.1
+Commercial,11191.0,314,19,Moderate,Low,Moderate,46.9,47.7,Delayed,None,1,26.1
+Commercial,71554.0,1371,93,Adverse,Low,Moderate,35.6,36.3,Planned,None,1,17.4
+Residential,20568.0,375,38,Adverse,High,High,96.2,81.8,In Progress,None,0,1.0
+Residential,40175.0,752,89,Favorable,High,Moderate,51.6,50.7,Planned,Major (15+ days),0,0.6
+Residential,49877.0,781,95,Adverse,High,High,20.7,20.8,In Progress,None,0,0.0
+Residential,83930.0,1558,193,Favorable,High,High,53.7,54.1,On Hold,None,0,0.0
+Commercial,31613.0,409,48,Favorable,Low,High,6.1,15.9,In Progress,Minor (<15 days),1,21.2
+Mixed-Use,32041.0,399,46,Moderate,Moderate,Moderate,74.1,80.8,In Progress,None,1,16.8
+Industrial,45456.0,531,67,Favorable,Low,Moderate,17.9,18.0,Delayed,None,1,19.3
+Residential,81392.0,846,157,Adverse,Low,High,26.2,35.9,In Progress,None,2,44.2
+Mixed-Use,60378.0,685,121,Moderate,Low,High,37.4,46.6,Delayed,None,1,35.7
+Industrial,55590.0,605,124,Moderate,Moderate,High,57.1,60.6,Planned,Minor (<15 days),0,2.5
+Residential,5052.0,187,10,Adverse,High,High,91.8,85.8,In Progress,Minor (<15 days),0,4.0
+Commercial,9926.0,173,19,Moderate,Low,High,16.0,23.6,In Progress,None,1,25.0
+Industrial,6693.0,141,10,Moderate,Low,Moderate,11.5,16.5,On Hold,None,1,25.2
+Commercial,69720.0,739,98,Moderate,Low,High,64.7,59.6,In Progress,Major (15+ days),1,31.1
+Industrial,12808.0,329,22,Favorable,High,High,88.2,76.7,In Progress,None,0,0.0
+Industrial,10370.0,190,20,Favorable,High,Moderate,88.7,90.3,In Progress,None,0,4.2
+Residential,18527.0,238,22,Adverse,High,Low,58.0,67.9,Delayed,None,2,38.3
+Infrastructure,67034.0,746,157,Moderate,Low,Moderate,41.4,42.9,Delayed,Major (15+ days),2,39.6
+Commercial,42866.0,484,67,Moderate,High,Low,51.7,65.0,On Hold,None,2,43.2
+Residential,45201.0,656,52,Favorable,High,High,74.8,76.1,In Progress,None,0,0.1
+Residential,3251.0,166,10,Moderate,Moderate,High,0.0,15.4,Delayed,Minor (<15 days),2,52.7
+Infrastructure,22311.0,292,43,Adverse,High,Moderate,77.9,88.0,Delayed,None,1,41.9
+Residential,10217.0,244,13,Favorable,Moderate,Low,7.4,24.4,In Progress,None,1,28.7
+Residential,22685.0,420,30,Moderate,Moderate,Low,28.1,38.2,Planned,None,1,35.7
+Mixed-Use,82625.0,856,147,Moderate,High,High,64.8,79.9,In Progress,Minor (<15 days),1,29.6
+Residential,53909.0,592,105,Adverse,High,High,89.8,93.8,In Progress,Major (15+ days),1,32.7
+Infrastructure,24594.0,382,29,Adverse,Low,Low,96.5,89.1,Delayed,None,2,48.7
+Residential,53814.0,624,78,Moderate,Moderate,High,37.1,38.9,In Progress,Minor (<15 days),0,1.5
+Residential,54141.0,945,65,Moderate,Moderate,High,56.6,66.4,In Progress,None,1,17.8
+Commercial,51008.0,580,100,Moderate,Moderate,High,47.8,61.1,Delayed,None,1,36.1
+Industrial,15520.0,275,30,Moderate,Moderate,Moderate,60.5,46.5,In Progress,None,0,0.7
+Infrastructure,44930.0,590,91,Adverse,High,Moderate,82.9,84.0,In Progress,Minor (<15 days),1,21.0
+Residential,81979.0,922,96,Moderate,High,Moderate,30.4,48.6,In Progress,None,1,32.1
+Commercial,62105.0,794,100,Moderate,High,Moderate,13.1,25.9,Delayed,None,1,36.1
+Industrial,71955.0,784,139,Favorable,High,High,19.0,19.5,In Progress,None,0,0.0
+Mixed-Use,59626.0,787,91,Favorable,High,High,71.6,92.5,In Progress,None,0,4.1
+Infrastructure,83077.0,1013,96,Favorable,Moderate,High,42.9,48.8,In Progress,Major (15+ days),1,20.0
+Commercial,54808.0,1056,121,Adverse,High,High,51.3,64.3,In Progress,Minor (<15 days),1,46.2
+Industrial,71344.0,846,114,Moderate,High,Low,35.9,48.6,Delayed,Major (15+ days),2,40.6
+Commercial,20071.0,358,33,Moderate,Moderate,High,29.8,34.5,Delayed,Minor (<15 days),1,29.4
+Mixed-Use,48620.0,833,91,Moderate,High,Low,25.0,47.6,In Progress,None,1,44.9
+Commercial,33419.0,668,51,Moderate,High,High,77.2,94.0,Delayed,Major (15+ days),2,47.8
+Industrial,15781.0,309,29,Favorable,High,Moderate,50.9,40.4,In Progress,Major (15+ days),0,1.8
+Residential,71648.0,894,102,Favorable,High,High,33.8,33.9,Planned,Minor (<15 days),0,0.0
+Commercial,54112.0,653,103,Favorable,Low,High,60.2,66.2,On Hold,None,1,24.6
+Commercial,2848.0,156,10,Moderate,High,High,73.9,72.5,On Hold,None,1,9.8
+Residential,3584.0,134,10,Moderate,Moderate,Moderate,3.2,20.1,In Progress,Minor (<15 days),2,45.5
+Residential,18423.0,256,32,Favorable,Moderate,High,56.9,59.4,Planned,Major (15+ days),1,13.2
+Residential,23672.0,509,51,Moderate,Moderate,Moderate,12.2,32.4,On Hold,None,2,51.1
+Residential,45905.0,530,66,Moderate,High,Moderate,28.6,30.8,Delayed,None,1,15.7
+Commercial,43758.0,611,58,Favorable,High,Moderate,61.4,59.6,On Hold,None,0,1.4
+Industrial,69646.0,1221,110,Moderate,High,Moderate,61.3,48.5,Planned,None,0,0.0
+Mixed-Use,10056.0,211,13,Favorable,High,High,74.2,85.6,In Progress,Minor (<15 days),0,3.9
+Commercial,31340.0,423,39,Moderate,High,Moderate,70.6,82.8,Delayed,None,1,25.9
+Industrial,4972.0,90,11,Moderate,High,Low,76.9,85.3,In Progress,Major (15+ days),1,39.7
+Commercial,73864.0,748,155,Favorable,High,Moderate,39.2,60.2,In Progress,None,0,4.8
+Infrastructure,68061.0,850,86,Favorable,Moderate,Low,22.7,39.4,In Progress,None,1,32.7
+Commercial,26121.0,336,43,Moderate,High,Moderate,88.6,83.9,Planned,None,0,0.3
+Infrastructure,11068.0,296,13,Favorable,High,Moderate,42.8,52.6,In Progress,Minor (<15 days),1,26.3
+Industrial,17125.0,258,30,Moderate,High,Low,66.5,81.4,In Progress,Minor (<15 days),2,38.0
+Industrial,48747.0,662,86,Favorable,Moderate,High,23.4,39.7,In Progress,None,0,3.3
+Industrial,39170.0,826,45,Adverse,High,Low,35.7,56.9,In Progress,Major (15+ days),2,64.4
+Infrastructure,26765.0,342,42,Favorable,High,High,18.9,27.1,On Hold,None,0,2.2
+Commercial,36272.0,605,50,Favorable,High,Low,43.2,29.7,In Progress,None,0,0.0
+Residential,79296.0,1119,112,Favorable,Moderate,High,4.8,15.5,In Progress,Major (15+ days),1,31.7
+Residential,68674.0,952,89,Moderate,Moderate,High,57.8,62.1,In Progress,None,0,2.6
+Mixed-Use,12321.0,252,15,Favorable,Moderate,Low,14.0,23.3,Delayed,Minor (<15 days),2,41.8
+Mixed-Use,34193.0,500,49,Adverse,High,Moderate,20.7,20.5,Delayed,None,1,20.8
+Residential,77370.0,1219,95,Favorable,Low,High,76.0,81.5,In Progress,None,1,20.2
+Mixed-Use,84255.0,872,122,Moderate,High,High,45.9,43.9,In Progress,None,0,0.1
+Commercial,14826.0,233,31,Moderate,Moderate,High,17.2,22.1,Delayed,None,1,15.1
+Industrial,71320.0,780,87,Favorable,Moderate,High,0.0,16.4,Delayed,None,1,31.8
+Residential,82381.0,1016,97,Favorable,High,Moderate,17.3,38.9,Delayed,None,1,33.6
+Mixed-Use,6669.0,103,10,Moderate,Moderate,High,22.3,17.3,Planned,None,0,0.0
+Industrial,24356.0,425,57,Favorable,Moderate,Moderate,18.4,28.9,In Progress,None,0,3.2
+Mixed-Use,3644.0,130,10,Moderate,Low,High,51.3,54.5,In Progress,None,1,24.8
+Industrial,55369.0,954,86,Adverse,Moderate,High,47.2,36.8,In Progress,Minor (<15 days),0,2.4
+Industrial,27133.0,327,64,Moderate,Moderate,Moderate,19.5,26.1,In Progress,None,0,4.9
+Residential,16531.0,265,28,Adverse,High,Moderate,33.2,38.2,In Progress,None,1,24.3
+Industrial,10076.0,171,14,Favorable,High,High,33.8,49.1,Planned,None,0,3.1
+Commercial,45347.0,796,58,Adverse,Low,Moderate,80.7,89.3,Delayed,Major (15+ days),2,54.7
+Commercial,77441.0,1045,114,Moderate,High,Moderate,82.4,69.8,Planned,Minor (<15 days),0,0.8
+Commercial,32120.0,634,43,Adverse,Moderate,Moderate,47.7,35.7,Planned,Minor (<15 days),1,20.0
+Mixed-Use,52406.0,691,78,Favorable,Low,Moderate,50.6,54.8,In Progress,Minor (<15 days),1,25.3
+Infrastructure,42389.0,563,61,Moderate,Low,Moderate,88.2,85.6,In Progress,Major (15+ days),2,39.5
+Commercial,3657.0,122,10,Moderate,Low,Moderate,1.9,30.7,In Progress,None,2,57.1
+Commercial,29001.0,373,48,Moderate,Moderate,High,28.0,20.4,In Progress,Minor (<15 days),0,1.6
+Residential,78880.0,1327,117,Moderate,Low,Low,70.8,78.2,Delayed,Major (15+ days),2,58.6
+Infrastructure,41367.0,583,94,Favorable,Moderate,Low,71.8,85.9,On Hold,None,1,36.5
+Industrial,42870.0,601,53,Moderate,Low,High,54.7,58.2,Delayed,Major (15+ days),2,63.7
+Commercial,83227.0,1597,173,Adverse,High,Moderate,50.6,43.5,Delayed,None,1,23.8
+Industrial,51470.0,617,66,Moderate,Moderate,Moderate,65.3,65.8,In Progress,Minor (<15 days),1,14.6
+Mixed-Use,8268.0,192,16,Adverse,Moderate,Moderate,92.1,90.2,Planned,Major (15+ days),1,26.1
+Commercial,41483.0,514,77,Favorable,High,Moderate,69.5,56.9,Planned,None,0,0.5
+Industrial,45966.0,813,56,Adverse,High,High,34.5,51.2,In Progress,Minor (<15 days),2,47.4
+Residential,54308.0,635,70,Adverse,Moderate,Low,47.0,33.3,Planned,Major (15+ days),2,49.0
+Mixed-Use,63274.0,949,133,Favorable,High,Low,5.9,31.8,Delayed,None,1,43.0
+Residential,7145.0,106,14,Moderate,Moderate,Moderate,34.4,30.7,In Progress,Minor (<15 days),1,24.0
+Mixed-Use,61289.0,917,74,Favorable,Moderate,High,16.6,20.9,In Progress,Major (15+ days),0,4.8
+Mixed-Use,79017.0,965,118,Adverse,Moderate,Moderate,32.2,36.9,Delayed,None,1,34.7
+Commercial,37587.0,445,61,Moderate,High,High,11.3,31.3,Delayed,Minor (<15 days),1,44.0
+Mixed-Use,36973.0,555,45,Favorable,High,Low,0.0,15.9,In Progress,None,1,35.0
+Residential,42648.0,522,50,Adverse,High,Low,92.8,92.7,Planned,None,0,1.1
+Industrial,80251.0,1116,189,Favorable,High,Moderate,39.6,44.5,Planned,Minor (<15 days),0,3.0
+Residential,61834.0,626,142,Adverse,High,High,81.5,91.1,In Progress,None,0,3.2
+Infrastructure,45169.0,800,81,Favorable,Low,High,56.6,56.5,In Progress,Minor (<15 days),0,0.7
+Mixed-Use,10011.0,159,13,Favorable,High,Low,53.9,84.3,Planned,None,1,54.1
+Residential,42746.0,498,68,Moderate,Moderate,High,47.2,77.6,Planned,None,1,42.3
+Residential,71855.0,785,139,Moderate,High,Low,41.8,40.6,In Progress,Major (15+ days),1,24.9
+Industrial,22987.0,390,36,Moderate,Moderate,Moderate,60.4,73.7,In Progress,Major (15+ days),2,61.8
+Industrial,53892.0,572,95,Favorable,Moderate,Low,33.7,36.4,In Progress,None,0,2.5
+Commercial,6825.0,182,12,Favorable,Moderate,Moderate,85.3,80.1,Planned,None,0,0.0
+Industrial,55368.0,852,110,Moderate,Moderate,High,77.5,83.3,In Progress,Minor (<15 days),0,2.7
+Residential,6443.0,125,12,Moderate,High,High,8.4,46.8,In Progress,None,1,63.5
+Residential,70632.0,974,107,Favorable,Moderate,High,67.4,71.6,Planned,Major (15+ days),1,16.3
+Residential,22586.0,295,28,Moderate,High,High,40.0,63.4,Delayed,None,1,40.3
+Commercial,27302.0,388,65,Moderate,High,Moderate,22.6,21.6,In Progress,Major (15+ days),1,18.9
+Mixed-Use,6832.0,188,15,Adverse,High,High,40.6,42.5,Delayed,None,1,18.4
+Residential,83358.0,912,141,Moderate,Low,High,76.8,75.6,In Progress,Major (15+ days),2,36.7
+Mixed-Use,61560.0,1004,79,Favorable,High,Moderate,39.3,44.3,On Hold,None,1,13.2
+Residential,71670.0,734,129,Favorable,Low,Moderate,71.2,81.4,In Progress,Major (15+ days),2,48.7
+Industrial,23912.0,509,27,Moderate,Moderate,Moderate,24.3,27.7,In Progress,Major (15+ days),2,35.5
+Industrial,33501.0,565,59,Adverse,Moderate,Low,73.2,61.3,In Progress,None,1,31.7
+Commercial,27135.0,335,63,Adverse,Moderate,Moderate,21.3,45.4,Planned,Minor (<15 days),2,59.1
+Commercial,74904.0,1288,121,Adverse,Moderate,High,55.2,61.7,In Progress,Minor (<15 days),1,25.2
+Commercial,30100.0,412,38,Moderate,High,High,94.3,85.4,In Progress,Major (15+ days),0,2.2
+Mixed-Use,16914.0,311,26,Favorable,High,Low,15.7,16.8,In Progress,Major (15+ days),1,30.5
+Commercial,69096.0,974,149,Favorable,High,Moderate,59.9,74.0,In Progress,Minor (<15 days),1,20.4
+Mixed-Use,29279.0,403,44,Favorable,High,High,39.8,31.4,In Progress,Minor (<15 days),0,0.8
+Residential,11774.0,230,14,Moderate,High,Moderate,94.7,85.3,In Progress,None,0,1.5
+Infrastructure,6194.0,98,10,Favorable,Low,Moderate,100.0,94.2,Planned,None,0,0.7
+Residential,7236.0,141,10,Favorable,High,High,61.5,71.2,In Progress,None,0,1.6
+Mixed-Use,31168.0,476,69,Moderate,High,Moderate,41.2,53.2,Planned,None,1,27.4
+Commercial,34031.0,357,41,Adverse,Low,High,100.0,91.9,In Progress,Minor (<15 days),1,27.3
+Residential,82664.0,1100,183,Moderate,Moderate,Low,62.2,65.7,In Progress,Major (15+ days),2,45.6
+Residential,27466.0,321,65,Favorable,Moderate,Moderate,53.4,55.9,Delayed,None,1,20.5
+Residential,57851.0,741,137,Favorable,Moderate,Moderate,16.6,21.2,In Progress,None,0,2.4
+Commercial,38835.0,533,76,Favorable,Low,Low,56.0,51.5,Delayed,None,1,33.0
+Mixed-Use,63874.0,1140,106,Adverse,High,Moderate,0.0,27.3,In Progress,None,1,52.5
+Residential,80899.0,1021,113,Moderate,Moderate,High,25.7,21.8,Delayed,Minor (<15 days),1,21.7
+Residential,49036.0,504,78,Favorable,Low,Moderate,93.1,89.6,In Progress,Minor (<15 days),1,23.6
+Residential,8812.0,269,19,Favorable,Low,High,2.9,19.0,Planned,Minor (<15 days),1,29.5
+Residential,66726.0,981,151,Favorable,Moderate,High,62.0,84.1,In Progress,Minor (<15 days),1,39.6
+Industrial,58977.0,1159,72,Favorable,Moderate,Low,8.4,28.9,Planned,None,1,37.7
+Mixed-Use,83959.0,1065,113,Moderate,Moderate,High,16.3,16.6,Delayed,Major (15+ days),2,32.9
+Commercial,8745.0,186,19,Adverse,Low,High,62.1,79.6,In Progress,None,2,51.4
+Industrial,46574.0,569,57,Moderate,High,High,54.8,69.7,Delayed,Major (15+ days),2,58.6
+Industrial,41795.0,569,49,Moderate,Low,Moderate,77.8,76.9,In Progress,Major (15+ days),2,35.5
+Industrial,27139.0,388,48,Moderate,Moderate,High,28.4,19.2,In Progress,Major (15+ days),1,10.7
+Residential,72803.0,1008,113,Favorable,Moderate,Moderate,100.0,91.2,In Progress,None,0,1.1
+Residential,39886.0,541,70,Moderate,Low,Low,52.1,61.8,On Hold,Minor (<15 days),2,58.8
+Residential,37179.0,474,62,Favorable,High,Moderate,74.0,69.7,Delayed,None,1,23.7
+Mixed-Use,66228.0,881,120,Moderate,Moderate,Moderate,84.8,91.2,Planned,None,1,17.1
+Residential,73954.0,920,119,Favorable,High,Low,84.7,79.6,In Progress,None,0,1.1
+Mixed-Use,64427.0,822,95,Moderate,High,High,37.5,27.6,In Progress,None,0,0.5
+Commercial,67060.0,713,83,Favorable,Low,Moderate,38.7,43.7,In Progress,None,1,24.8
+Residential,84049.0,954,114,Moderate,Low,High,64.5,70.6,Delayed,None,1,30.9
+Residential,31596.0,554,64,Adverse,High,High,53.1,52.6,In Progress,Minor (<15 days),1,12.3
+Residential,81231.0,825,113,Moderate,Moderate,Low,19.5,26.7,In Progress,Major (15+ days),2,47.1
+Commercial,3687.0,169,10,Favorable,Moderate,High,83.4,77.9,In Progress,Minor (<15 days),0,2.0
+Residential,12069.0,249,28,Moderate,High,High,20.9,27.3,Planned,Major (15+ days),1,22.7
+Infrastructure,66533.0,687,120,Moderate,High,Moderate,29.0,20.9,In Progress,None,0,0.3
+Industrial,76186.0,792,130,Moderate,High,High,67.2,81.6,Delayed,None,1,31.9
+Commercial,76868.0,1454,148,Moderate,High,High,76.8,81.9,In Progress,Minor (<15 days),0,1.5
+Mixed-Use,65558.0,716,116,Favorable,Moderate,High,54.5,74.7,Planned,Minor (<15 days),1,35.1
+Residential,4360.0,170,10,Favorable,Low,High,68.8,72.6,In Progress,Minor (<15 days),0,1.3
+Infrastructure,74052.0,1109,117,Adverse,Moderate,High,6.5,16.3,Delayed,Minor (<15 days),2,30.1
+Commercial,35152.0,443,48,Adverse,High,High,41.5,43.3,Delayed,None,1,21.8
+Mixed-Use,41307.0,568,53,Moderate,Moderate,Moderate,63.1,64.1,In Progress,None,1,12.8
+Residential,55602.0,909,88,Favorable,High,Moderate,2.5,22.8,Planned,Major (15+ days),1,42.9
+Infrastructure,57445.0,815,89,Favorable,Moderate,High,55.1,54.8,Delayed,None,1,16.2
+Commercial,45111.0,474,58,Favorable,Low,Moderate,23.1,22.9,On Hold,None,1,17.4
+Residential,81357.0,1215,137,Moderate,Moderate,High,60.2,75.4,In Progress,Minor (<15 days),1,29.2
+Commercial,60038.0,1090,83,Moderate,High,Moderate,62.1,78.1,In Progress,None,1,25.1
+Commercial,18079.0,226,23,Favorable,High,High,19.2,32.3,Delayed,None,1,26.5
+Residential,51991.0,636,112,Adverse,Low,High,40.9,54.5,In Progress,Major (15+ days),2,45.4
+Residential,55395.0,590,83,Favorable,High,High,31.0,27.7,Planned,Major (15+ days),1,11.9
+Industrial,84800.0,1365,124,Moderate,Moderate,Moderate,20.5,34.5,On Hold,None,1,31.9
+Industrial,21329.0,306,36,Favorable,Moderate,Low,84.9,83.4,Delayed,None,1,17.8
+Industrial,53902.0,641,73,Favorable,High,High,52.9,53.9,Planned,None,0,0.0
+Residential,25467.0,399,30,Adverse,Low,Moderate,85.4,91.8,In Progress,None,1,40.4
+Infrastructure,12293.0,332,24,Favorable,Low,Moderate,44.7,41.8,Delayed,None,1,20.8
+Commercial,50618.0,863,78,Adverse,Moderate,High,49.5,35.8,Planned,None,0,2.3
+Industrial,20149.0,375,39,Favorable,Moderate,Moderate,60.1,76.8,Planned,Major (15+ days),1,27.4
+Commercial,75718.0,797,134,Favorable,High,Low,25.5,27.9,Delayed,None,1,29.1
+Residential,71781.0,738,90,Favorable,High,High,70.5,72.7,In Progress,None,0,0.6
+Residential,80202.0,1043,153,Favorable,Low,High,30.3,28.8,On Hold,Major (15+ days),1,32.2
+Mixed-Use,56043.0,1068,69,Favorable,Moderate,Moderate,100.0,89.3,In Progress,Minor (<15 days),1,18.1
+Mixed-Use,75947.0,964,150,Favorable,High,High,0.0,18.4,In Progress,None,0,3.1
+Residential,54211.0,985,65,Moderate,High,Moderate,50.5,70.4,In Progress,None,1,28.3
+Residential,64031.0,873,137,Favorable,Moderate,Low,50.1,38.4,Delayed,None,1,23.5
+Commercial,71935.0,1408,88,Favorable,Moderate,Low,31.3,39.7,Planned,Major (15+ days),1,31.0
+Commercial,57590.0,1109,118,Adverse,High,Moderate,42.6,37.0,In Progress,Major (15+ days),1,18.7
+Infrastructure,7858.0,214,10,Favorable,Moderate,High,16.8,27.0,In Progress,None,0,3.1
+Residential,56269.0,1002,68,Favorable,Moderate,High,14.7,22.7,In Progress,Major (15+ days),1,32.3
+Commercial,61741.0,1039,129,Moderate,Moderate,Moderate,49.7,74.2,In Progress,Minor (<15 days),1,58.0
+Residential,4363.0,160,10,Favorable,Moderate,Moderate,79.6,71.0,In Progress,None,0,1.0
+Commercial,36428.0,447,60,Moderate,High,High,83.7,80.1,In Progress,Major (15+ days),0,0.6
+Commercial,63595.0,1202,86,Moderate,Moderate,High,39.5,41.5,Planned,None,0,0.8
+Commercial,27694.0,522,57,Favorable,High,High,58.3,72.8,In Progress,Major (15+ days),1,31.6
+Industrial,70661.0,681,92,Favorable,High,Moderate,100.0,94.3,In Progress,None,0,0.0
+Industrial,41207.0,670,62,Favorable,Moderate,Low,56.6,67.1,Delayed,Minor (<15 days),1,39.3
+Commercial,22187.0,372,40,Favorable,Low,Moderate,62.3,58.3,In Progress,Minor (<15 days),1,24.1
+Industrial,12142.0,173,24,Moderate,Low,Moderate,88.9,88.8,In Progress,Minor (<15 days),1,34.6
+Commercial,43617.0,547,51,Favorable,High,Low,56.9,63.1,In Progress,Major (15+ days),1,33.5
+Industrial,63500.0,799,138,Favorable,High,Low,44.1,42.1,Delayed,Minor (<15 days),1,30.3
+Industrial,77372.0,1135,151,Favorable,High,High,76.2,69.8,Delayed,Minor (<15 days),0,1.0
+Industrial,14953.0,319,20,Moderate,Moderate,High,61.5,57.1,In Progress,None,0,1.1
+Commercial,17448.0,320,20,Favorable,High,High,0.3,18.3,In Progress,Minor (<15 days),1,28.5
+Industrial,49708.0,655,65,Adverse,High,Moderate,51.3,60.9,On Hold,None,1,34.5
+Industrial,81213.0,1047,98,Favorable,Low,Low,80.4,86.6,Delayed,None,1,29.3
+Infrastructure,41946.0,669,55,Favorable,High,High,59.4,69.7,Planned,None,0,2.3
+Commercial,75387.0,740,177,Adverse,High,High,33.3,39.8,On Hold,None,1,20.3
+Commercial,54616.0,915,109,Adverse,Low,High,80.8,88.8,On Hold,None,1,45.8
+Residential,25700.0,537,59,Moderate,Low,High,23.8,24.6,In Progress,Minor (<15 days),1,29.1
+Residential,37222.0,787,45,Favorable,Moderate,High,100.0,92.2,On Hold,None,1,12.9
+Infrastructure,19346.0,295,43,Favorable,High,Moderate,54.6,50.7,In Progress,None,0,0.4
+Commercial,78538.0,1306,98,Moderate,Moderate,High,34.4,28.6,In Progress,None,0,0.0
+Residential,66779.0,1062,111,Moderate,High,Moderate,22.8,30.5,In Progress,None,1,23.8
+Mixed-Use,6313.0,161,10,Moderate,Moderate,High,44.9,38.0,Planned,Minor (<15 days),0,2.3
+Industrial,24443.0,310,51,Favorable,High,High,27.7,38.6,In Progress,None,0,2.6
+Infrastructure,64722.0,945,83,Favorable,High,Low,12.4,40.1,Planned,Major (15+ days),2,63.4
+Residential,84044.0,852,133,Favorable,Moderate,Low,99.2,91.7,In Progress,Major (15+ days),1,33.8
+Infrastructure,8789.0,188,17,Adverse,Moderate,High,43.6,47.6,In Progress,None,1,14.5
+Industrial,56886.0,674,116,Favorable,High,High,84.7,85.9,In Progress,Minor (<15 days),0,0.0
+Residential,13190.0,215,25,Moderate,High,High,0.0,19.5,In Progress,None,1,24.7
+Mixed-Use,13616.0,250,17,Favorable,High,Moderate,35.5,40.9,In Progress,None,0,1.9
+Residential,52262.0,783,82,Moderate,Low,Moderate,95.9,84.2,In Progress,Minor (<15 days),1,23.0
+Infrastructure,10416.0,218,15,Favorable,High,High,56.6,69.6,Delayed,Minor (<15 days),1,24.1
+Industrial,23152.0,467,28,Favorable,High,Moderate,20.2,30.6,In Progress,None,0,3.5
+Industrial,58418.0,1072,102,Favorable,High,High,21.0,15.6,In Progress,Minor (<15 days),0,0.3
+Residential,44974.0,842,89,Favorable,Moderate,High,56.1,56.1,In Progress,None,0,0.0
+Infrastructure,39562.0,440,55,Moderate,Moderate,High,58.6,85.0,Planned,None,1,31.0
+Residential,80961.0,1299,139,Favorable,High,High,76.3,90.1,Delayed,None,0,4.3
+Mixed-Use,41403.0,580,52,Moderate,Moderate,High,57.5,65.1,In Progress,None,0,1.8
+Infrastructure,64860.0,811,121,Moderate,Moderate,Moderate,19.2,23.2,Delayed,Major (15+ days),1,38.1
+Residential,53072.0,818,99,Adverse,Moderate,High,11.6,21.3,Delayed,None,1,44.5
+Residential,49055.0,612,60,Adverse,High,Moderate,56.3,85.3,Delayed,None,2,64.4
+Infrastructure,39819.0,570,62,Favorable,Moderate,Low,64.1,60.4,Planned,Minor (<15 days),0,2.3
+Residential,48819.0,601,88,Favorable,High,High,100.0,92.9,Planned,None,0,0.3
+Commercial,37839.0,729,79,Favorable,Low,High,67.8,58.5,In Progress,Major (15+ days),1,23.5
+Infrastructure,71074.0,664,90,Favorable,Low,Low,62.7,51.9,Planned,Major (15+ days),2,39.8
+Mixed-Use,30077.0,360,36,Favorable,High,High,55.1,53.0,In Progress,Major (15+ days),0,2.7
+Residential,48636.0,583,65,Favorable,High,Moderate,42.3,54.8,In Progress,None,0,2.6
+Commercial,76396.0,1007,120,Favorable,High,High,57.0,79.2,In Progress,None,0,5.9
+Mixed-Use,25575.0,459,50,Adverse,High,Low,4.1,21.5,In Progress,Major (15+ days),2,63.7
+Residential,34662.0,534,58,Adverse,Low,Moderate,56.3,45.6,Planned,None,1,36.2
+Residential,64956.0,927,110,Favorable,Low,Moderate,96.3,84.8,Planned,Minor (<15 days),0,3.5
+Mixed-Use,46512.0,778,58,Adverse,Low,High,82.7,82.0,In Progress,Major (15+ days),2,38.0
+Industrial,39419.0,792,89,Favorable,Moderate,High,17.0,51.5,In Progress,Major (15+ days),2,61.1
+Commercial,75701.0,886,91,Moderate,Moderate,Moderate,0.0,16.9,On Hold,None,2,35.8
+Residential,43370.0,767,102,Favorable,High,Moderate,0.0,16.2,In Progress,Major (15+ days),1,44.1
+Commercial,39367.0,466,81,Favorable,Low,Low,30.7,25.6,In Progress,Minor (<15 days),1,27.9
+Residential,71024.0,1264,85,Moderate,High,High,35.0,48.6,In Progress,Major (15+ days),1,38.8
+Residential,27053.0,356,33,Favorable,Moderate,Moderate,73.0,86.4,Delayed,None,1,30.8
+Residential,66566.0,729,130,Favorable,High,Moderate,48.4,60.9,In Progress,None,0,3.7
+Residential,57441.0,804,122,Moderate,Moderate,High,50.4,73.4,In Progress,None,1,40.4
+Mixed-Use,29156.0,414,50,Favorable,Moderate,High,100.0,89.4,In Progress,None,0,0.0
+Residential,69942.0,1361,115,Moderate,Moderate,Moderate,63.2,53.6,Delayed,None,1,26.3
+Infrastructure,80978.0,1212,124,Adverse,High,High,31.1,24.1,In Progress,Minor (<15 days),0,1.4
+Commercial,44311.0,490,75,Favorable,High,Moderate,61.0,65.6,In Progress,Minor (<15 days),0,2.8
+Residential,24423.0,314,31,Moderate,Moderate,High,81.2,71.7,Planned,None,0,2.0
+Commercial,46225.0,716,82,Favorable,High,High,94.3,94.0,In Progress,Minor (<15 days),0,0.7
+Infrastructure,11977.0,231,25,Moderate,High,High,31.1,42.4,Planned,Minor (<15 days),0,3.8
+Residential,74949.0,839,90,Moderate,Moderate,Low,100.0,91.5,On Hold,None,1,34.3
+Industrial,48867.0,546,89,Favorable,High,Low,78.4,90.5,In Progress,Minor (<15 days),1,29.6
+Mixed-Use,41953.0,793,81,Favorable,Moderate,High,55.8,78.4,In Progress,None,1,24.3
+Commercial,55485.0,793,82,Moderate,Moderate,Moderate,79.1,74.9,In Progress,None,0,1.8
+Commercial,20281.0,434,35,Favorable,Low,Moderate,46.6,66.5,In Progress,Minor (<15 days),1,54.4
+Residential,2932.0,162,10,Favorable,High,High,51.7,51.6,On Hold,None,0,0.0
+Mixed-Use,24999.0,364,33,Favorable,High,Low,26.1,31.1,Planned,Minor (<15 days),1,15.3
+Residential,38476.0,463,90,Favorable,High,High,36.8,24.3,Delayed,None,0,1.1
+Commercial,8921.0,241,13,Favorable,High,Moderate,65.5,80.6,Delayed,None,1,28.4
+Industrial,56626.0,779,123,Favorable,Low,High,49.0,59.5,In Progress,Major (15+ days),1,32.4
+Industrial,15257.0,240,19,Adverse,High,High,43.8,58.5,Planned,Minor (<15 days),1,34.4
+Industrial,42241.0,868,91,Adverse,Moderate,Low,74.3,86.6,In Progress,Major (15+ days),2,54.1
+Industrial,65785.0,684,154,Moderate,Moderate,Low,83.1,92.7,On Hold,Minor (<15 days),2,44.2
+Mixed-Use,74019.0,1041,101,Moderate,Low,Moderate,39.1,41.7,Planned,None,1,23.2
+Commercial,84726.0,838,152,Favorable,Low,High,38.6,40.3,In Progress,Major (15+ days),1,20.5
+Mixed-Use,77661.0,904,104,Favorable,Low,High,27.7,16.6,In Progress,None,0,0.5
+Commercial,49402.0,617,59,Favorable,Moderate,High,60.0,64.1,In Progress,Minor (<15 days),0,2.9
+Residential,17166.0,403,29,Favorable,Low,Low,29.2,31.1,Delayed,Minor (<15 days),2,38.0
+Residential,38583.0,625,50,Favorable,Moderate,High,56.8,43.9,On Hold,None,0,2.2
+Residential,15930.0,369,18,Moderate,High,High,37.4,54.3,On Hold,Major (15+ days),2,64.4
+Commercial,2633.0,158,10,Favorable,High,Low,53.6,57.2,On Hold,Minor (<15 days),1,26.5
+Industrial,15853.0,186,24,Favorable,High,Low,82.6,67.7,In Progress,None,0,0.3
+Industrial,58400.0,723,111,Favorable,Moderate,High,93.4,79.3,In Progress,None,0,0.7
+Residential,82629.0,814,141,Moderate,Moderate,High,84.5,85.9,Delayed,None,0,0.7
+Industrial,8472.0,256,10,Moderate,Moderate,High,28.6,36.2,Delayed,None,1,18.3
+Residential,22999.0,307,31,Moderate,High,High,44.3,55.4,On Hold,Minor (<15 days),1,27.5
+Residential,7006.0,239,10,Favorable,Low,Moderate,34.0,16.1,In Progress,None,1,8.8
+Commercial,37362.0,526,45,Favorable,High,Moderate,64.9,74.2,Delayed,Major (15+ days),2,43.3
+Commercial,22212.0,412,37,Adverse,High,High,75.6,85.7,In Progress,None,1,18.2
+Commercial,25817.0,481,49,Adverse,High,High,64.2,74.4,Delayed,None,1,28.0
+Commercial,56416.0,705,71,Adverse,Moderate,High,78.8,72.8,In Progress,None,1,16.2
+Residential,41344.0,630,76,Moderate,Moderate,Low,74.3,80.1,In Progress,None,1,21.5
+Mixed-Use,23107.0,289,30,Favorable,Low,Moderate,75.8,84.0,Planned,None,1,25.9
+Commercial,76001.0,818,115,Favorable,High,High,62.2,70.8,Planned,None,0,2.0
+Commercial,75616.0,795,160,Moderate,Moderate,Moderate,56.0,61.7,In Progress,None,0,4.0
+Industrial,14221.0,213,17,Moderate,High,Low,16.2,24.3,In Progress,Major (15+ days),2,60.1
+Residential,11658.0,242,15,Moderate,Moderate,Moderate,37.7,61.7,Delayed,None,2,75.9
+Residential,10054.0,204,13,Moderate,High,High,42.4,55.8,In Progress,None,0,5.6
+Commercial,76513.0,824,111,Adverse,High,Moderate,73.9,82.1,Planned,None,1,26.2
+Commercial,31495.0,411,42,Favorable,High,High,69.7,77.0,In Progress,None,0,1.6
+Commercial,80544.0,971,126,Moderate,High,High,96.6,93.0,Delayed,None,0,1.5
+Industrial,15167.0,326,23,Favorable,High,Low,33.3,45.3,In Progress,None,1,27.3
+Mixed-Use,43673.0,749,76,Favorable,Moderate,High,72.8,82.0,In Progress,None,0,3.1
+Industrial,12354.0,229,26,Favorable,Low,Low,74.9,91.5,In Progress,None,2,40.8
+Mixed-Use,69125.0,696,84,Moderate,Moderate,High,60.7,78.9,Planned,None,1,30.4
+Industrial,21414.0,368,29,Moderate,Moderate,High,81.5,72.8,In Progress,None,0,1.6
+Industrial,65172.0,958,81,Favorable,High,High,81.6,70.1,In Progress,Minor (<15 days),0,0.0
+Industrial,9114.0,166,12,Favorable,Moderate,High,39.0,55.0,In Progress,None,0,4.2
+Commercial,52009.0,909,104,Adverse,Moderate,High,62.2,66.7,In Progress,None,0,0.9
+Commercial,59429.0,904,105,Moderate,Low,High,49.4,43.7,On Hold,Minor (<15 days),1,16.0
+Residential,50515.0,529,59,Favorable,Moderate,High,28.0,15.7,In Progress,None,0,0.0
+Commercial,49181.0,604,81,Favorable,Moderate,Moderate,12.3,22.4,Planned,Minor (<15 days),1,21.0
+Commercial,44631.0,532,93,Favorable,High,High,56.9,59.2,In Progress,Minor (<15 days),0,0.5
+Residential,14875.0,362,21,Moderate,High,High,33.6,25.6,In Progress,Major (15+ days),1,9.6
+Residential,58446.0,650,91,Moderate,Moderate,High,10.6,31.3,In Progress,Minor (<15 days),2,35.1
+Commercial,77696.0,836,169,Favorable,Moderate,High,84.4,89.9,Delayed,Minor (<15 days),1,20.2
+Residential,43163.0,624,71,Favorable,High,Moderate,58.2,65.0,In Progress,None,0,3.6
+Residential,54428.0,723,71,Moderate,High,Moderate,22.6,41.0,In Progress,Minor (<15 days),2,52.5
+Industrial,48361.0,653,59,Adverse,Low,High,33.3,46.5,Delayed,None,2,49.8
+Commercial,16314.0,287,24,Adverse,High,High,28.2,32.0,In Progress,None,1,18.6
+Infrastructure,4040.0,90,10,Moderate,Moderate,Moderate,94.7,74.7,In Progress,Major (15+ days),1,19.7
+Commercial,21407.0,306,37,Adverse,Moderate,Moderate,0.0,18.6,On Hold,Minor (<15 days),2,61.4
+Industrial,68675.0,1146,92,Favorable,Moderate,High,55.8,43.1,In Progress,Minor (<15 days),0,0.0
+Residential,32893.0,611,38,Favorable,High,Moderate,62.6,63.7,Delayed,None,0,3.2
+Industrial,76319.0,1210,100,Moderate,Low,Moderate,47.8,41.9,On Hold,Minor (<15 days),1,29.0
+Industrial,20119.0,306,47,Favorable,Low,Moderate,41.8,59.5,In Progress,None,2,44.3
+Residential,63145.0,709,107,Favorable,Moderate,High,52.5,60.8,In Progress,Major (15+ days),1,36.7
+Industrial,52423.0,674,121,Moderate,High,High,77.0,83.1,Planned,None,0,1.5
+Mixed-Use,84694.0,1343,182,Favorable,High,Low,42.7,33.3,In Progress,Minor (<15 days),1,14.0
+Commercial,6838.0,150,10,Favorable,Moderate,High,63.1,59.0,Delayed,None,0,0.8
+Commercial,21591.0,290,32,Adverse,Moderate,High,64.6,81.9,In Progress,None,1,22.8
+Mixed-Use,43298.0,556,51,Adverse,Moderate,Moderate,89.2,92.9,Planned,Minor (<15 days),1,27.6
+Infrastructure,34743.0,417,65,Favorable,Moderate,High,24.6,23.8,Planned,None,0,0.0
+Industrial,69563.0,751,112,Favorable,High,Low,82.0,94.6,In Progress,Minor (<15 days),1,23.6
+Residential,68706.0,776,125,Moderate,High,High,57.8,67.1,Delayed,None,1,28.1
+Industrial,31881.0,463,51,Favorable,High,Moderate,72.1,72.4,Delayed,Minor (<15 days),1,20.9
+Residential,38617.0,467,69,Favorable,Low,Moderate,22.3,27.9,In Progress,None,0,3.3
+Industrial,44200.0,552,55,Favorable,High,High,30.8,61.1,Planned,None,1,34.3
+Residential,56567.0,784,74,Favorable,Moderate,Moderate,58.3,73.9,Planned,Minor (<15 days),1,26.2
+Mixed-Use,44714.0,655,72,Moderate,High,High,27.6,25.2,In Progress,None,0,0.7
+Infrastructure,79111.0,994,178,Adverse,Moderate,Moderate,58.8,71.1,On Hold,None,2,44.5
+Residential,34724.0,649,59,Favorable,High,High,82.3,85.6,In Progress,None,0,1.1
+Residential,67723.0,887,101,Moderate,Moderate,High,55.7,49.3,In Progress,Minor (<15 days),1,11.7
+Residential,77745.0,948,89,Favorable,High,High,37.1,31.8,In Progress,None,0,0.4
+Commercial,58010.0,895,83,Adverse,Low,Moderate,100.0,91.6,In Progress,None,1,33.9
+Commercial,38331.0,383,89,Favorable,Moderate,Moderate,0.0,16.6,In Progress,None,1,32.3
+Mixed-Use,39492.0,790,68,Adverse,Moderate,Moderate,78.1,92.1,Delayed,None,1,42.1
+Commercial,58398.0,767,122,Moderate,Moderate,Moderate,66.2,68.1,Delayed,Minor (<15 days),1,31.0
+Residential,11676.0,316,15,Favorable,Moderate,Low,72.2,88.2,In Progress,None,1,28.6
+Industrial,61388.0,879,102,Favorable,Low,Moderate,38.5,43.0,In Progress,None,1,14.7
+Residential,62202.0,1114,145,Moderate,High,High,14.2,27.9,Planned,None,1,22.5
+Mixed-Use,12200.0,192,21,Adverse,Low,Moderate,75.4,83.9,Delayed,Major (15+ days),2,75.0
+Industrial,19984.0,426,31,Moderate,High,Moderate,3.8,29.1,Planned,None,1,41.1
+Residential,43746.0,550,50,Favorable,High,High,87.3,77.9,Planned,Minor (<15 days),0,0.6
+Industrial,75550.0,747,112,Favorable,Low,High,74.9,65.4,Delayed,None,1,27.9
+Infrastructure,5381.0,188,10,Moderate,High,Low,86.5,87.8,Planned,None,0,2.1
+Industrial,64884.0,740,110,Favorable,Moderate,Moderate,100.0,94.9,In Progress,None,0,1.0
+Industrial,44059.0,535,54,Moderate,High,High,29.4,24.7,Delayed,Minor (<15 days),0,0.7
+Commercial,18822.0,311,30,Adverse,High,Moderate,58.4,43.9,Delayed,Minor (<15 days),1,31.0
+Mixed-Use,73900.0,1214,145,Favorable,Low,High,69.0,89.1,In Progress,Major (15+ days),2,46.5
+Commercial,11959.0,300,15,Favorable,Moderate,Low,67.8,49.9,In Progress,Major (15+ days),2,35.8
+Industrial,14535.0,276,20,Favorable,High,Moderate,24.5,21.3,In Progress,Major (15+ days),1,20.7
+Commercial,75128.0,785,88,Favorable,Low,High,22.1,43.2,In Progress,None,1,31.4
+Commercial,11064.0,204,25,Favorable,High,High,44.2,52.9,In Progress,None,0,1.2
+Residential,53014.0,979,73,Favorable,High,Moderate,62.0,48.9,In Progress,None,0,1.3
+Infrastructure,53777.0,628,70,Adverse,High,Moderate,52.0,56.6,Planned,Minor (<15 days),1,20.7
+Commercial,74337.0,1347,109,Favorable,Moderate,Moderate,78.5,68.6,In Progress,Major (15+ days),1,10.9
+Commercial,27533.0,459,48,Favorable,Low,Low,35.3,44.4,Delayed,Minor (<15 days),2,40.0
+Mixed-Use,35356.0,513,58,Favorable,Moderate,High,93.4,88.7,In Progress,Major (15+ days),0,0.0
+Commercial,46537.0,573,109,Favorable,Moderate,High,100.0,82.5,In Progress,None,0,0.0
+Residential,47475.0,573,81,Adverse,High,Moderate,67.6,77.5,Delayed,Minor (<15 days),2,49.1
+Residential,5211.0,183,10,Favorable,Moderate,High,51.9,50.5,In Progress,None,0,0.0
+Residential,21777.0,339,26,Moderate,Moderate,High,61.5,73.6,Planned,Minor (<15 days),1,21.6
+Residential,20054.0,440,33,Adverse,Moderate,Moderate,7.8,26.8,In Progress,None,2,64.2
+Industrial,2527.0,165,10,Moderate,Moderate,High,55.6,71.7,In Progress,None,1,31.9
+Industrial,36248.0,478,59,Favorable,High,Moderate,42.7,49.5,On Hold,Minor (<15 days),1,18.8
+Mixed-Use,84808.0,928,177,Adverse,High,High,18.3,40.5,In Progress,Major (15+ days),2,70.0
+Industrial,75058.0,962,91,Adverse,Low,High,46.9,60.3,In Progress,Minor (<15 days),2,63.2
+Mixed-Use,34539.0,648,51,Favorable,Moderate,Moderate,72.9,94.5,In Progress,None,1,36.5
+Industrial,66614.0,1048,131,Favorable,High,Moderate,16.0,27.0,Delayed,None,1,25.6
+Mixed-Use,10057.0,237,13,Favorable,High,High,23.8,33.9,Planned,None,0,3.2
+Residential,81222.0,869,155,Favorable,Low,High,27.3,32.8,Planned,None,0,4.3
+Residential,67202.0,724,78,Moderate,High,Moderate,71.5,69.9,In Progress,None,0,3.5
+Residential,11431.0,285,17,Favorable,Moderate,High,14.4,33.7,In Progress,Minor (<15 days),1,29.4
+Residential,78953.0,797,172,Moderate,High,High,44.2,46.2,Planned,None,0,0.0
+Mixed-Use,77357.0,1245,101,Moderate,Low,High,89.3,78.6,Planned,None,0,0.9
+Infrastructure,63273.0,847,92,Favorable,Moderate,High,96.7,91.3,Planned,None,0,0.7
+Residential,44743.0,590,69,Favorable,Moderate,Low,0.0,25.1,Delayed,Major (15+ days),2,94.8
+Commercial,67418.0,741,136,Favorable,Moderate,Moderate,69.2,87.5,Delayed,None,1,45.1
+Infrastructure,7575.0,180,10,Moderate,Moderate,Moderate,15.8,23.4,On Hold,Major (15+ days),2,48.4
+Infrastructure,23343.0,359,55,Moderate,High,High,62.0,84.3,In Progress,None,1,27.4
+Mixed-Use,73974.0,804,114,Favorable,Moderate,High,48.7,48.6,Planned,Minor (<15 days),0,1.0
+Commercial,56608.0,1103,107,Adverse,High,High,34.8,43.0,In Progress,Minor (<15 days),0,3.6
+Residential,14489.0,266,18,Favorable,High,Moderate,32.8,37.0,In Progress,Major (15+ days),1,22.0
+Commercial,58260.0,668,99,Moderate,Moderate,High,41.5,39.4,In Progress,None,0,0.5
+Mixed-Use,17727.0,291,24,Moderate,High,Moderate,65.0,72.1,In Progress,Minor (<15 days),1,31.7
+Mixed-Use,48378.0,564,95,Adverse,Moderate,Moderate,100.0,88.3,Planned,None,0,1.8
+Industrial,76734.0,769,115,Favorable,High,Moderate,56.6,48.7,In Progress,None,0,0.9
+Industrial,39662.0,559,77,Moderate,High,High,44.8,52.4,In Progress,Minor (<15 days),1,13.3
+Mixed-Use,16313.0,251,35,Favorable,High,Moderate,48.6,36.2,On Hold,None,0,0.3
+Residential,15852.0,314,22,Favorable,Moderate,High,67.8,39.7,In Progress,None,0,0.0
+Residential,73551.0,708,137,Moderate,Moderate,Low,70.1,73.4,Planned,None,1,23.8
+Commercial,5249.0,185,10,Moderate,High,Moderate,0.0,17.0,In Progress,None,1,23.3
+Residential,23499.0,354,28,Moderate,High,High,62.9,58.4,On Hold,Minor (<15 days),1,23.2
+Mixed-Use,47052.0,954,69,Moderate,Moderate,Moderate,38.3,51.9,In Progress,Minor (<15 days),1,42.9
+Commercial,37125.0,536,55,Adverse,Low,Low,35.2,35.2,In Progress,None,1,24.3
+Mixed-Use,14636.0,316,18,Favorable,High,Low,34.6,42.4,In Progress,None,1,16.3
+Commercial,70804.0,939,112,Moderate,Moderate,High,53.2,71.6,Planned,None,1,33.3
+Residential,38650.0,513,78,Favorable,High,Moderate,20.2,37.5,In Progress,None,0,4.7
+Industrial,64875.0,1140,102,Adverse,Moderate,Moderate,36.8,70.3,In Progress,Minor (<15 days),2,68.0
+Commercial,67807.0,654,134,Moderate,Moderate,High,68.1,77.2,Delayed,None,1,11.2
+Mixed-Use,6357.0,146,10,Favorable,High,High,47.0,65.7,On Hold,None,1,33.9
+Industrial,39758.0,412,87,Favorable,High,Low,56.6,49.0,In Progress,Major (15+ days),1,22.1
+Industrial,7358.0,221,10,Favorable,High,Moderate,64.4,40.0,Delayed,Major (15+ days),1,22.3
+Industrial,67308.0,708,85,Favorable,High,Moderate,56.2,41.5,Delayed,None,1,10.1
+Mixed-Use,12344.0,234,15,Adverse,High,High,26.3,28.1,Delayed,Major (15+ days),2,35.3
+Infrastructure,10692.0,263,24,Adverse,High,Moderate,25.8,40.8,In Progress,None,1,24.6
+Commercial,33924.0,483,42,Favorable,High,Low,72.1,54.4,Planned,Minor (<15 days),0,2.3
+Commercial,75652.0,1306,92,Favorable,Moderate,Moderate,25.8,33.2,In Progress,None,1,10.5
+Mixed-Use,9117.0,198,13,Moderate,Low,High,68.9,85.3,In Progress,None,1,30.8
+Commercial,54065.0,615,72,Adverse,High,High,57.2,39.2,In Progress,None,0,0.0
+Commercial,58505.0,1053,133,Moderate,High,Low,45.0,47.5,In Progress,None,1,17.7
+Infrastructure,54889.0,845,101,Adverse,Low,Moderate,22.3,30.7,Delayed,None,2,45.8
+Mixed-Use,28998.0,445,41,Favorable,Moderate,High,67.9,68.0,In Progress,Minor (<15 days),0,1.2
+Commercial,49025.0,486,69,Favorable,High,Moderate,11.0,23.7,In Progress,Minor (<15 days),1,23.6
+Commercial,42629.0,766,69,Moderate,High,Moderate,52.2,45.7,Planned,Minor (<15 days),1,12.6
+Commercial,10859.0,225,15,Adverse,Moderate,Moderate,62.8,50.6,In Progress,None,1,20.1
+Residential,74627.0,837,87,Favorable,Moderate,High,43.2,53.7,Delayed,None,1,23.8
+Infrastructure,71773.0,1001,106,Favorable,Moderate,High,22.2,27.7,Planned,Minor (<15 days),0,0.8
+Residential,39388.0,423,71,Favorable,High,High,51.6,46.1,On Hold,Major (15+ days),1,16.1
+Mixed-Use,40780.0,644,69,Moderate,Moderate,High,27.8,22.2,In Progress,Minor (<15 days),1,15.2
+Industrial,13939.0,204,21,Adverse,Moderate,Low,49.4,29.6,Delayed,Minor (<15 days),2,41.3
+Commercial,48189.0,925,86,Moderate,High,Low,79.1,71.3,In Progress,None,0,0.0
+Residential,55029.0,769,107,Moderate,Moderate,Moderate,89.2,83.6,Planned,None,0,0.0
+Commercial,17491.0,315,30,Moderate,Moderate,Low,87.9,93.1,On Hold,Minor (<15 days),2,50.9
+Residential,33825.0,357,61,Moderate,Moderate,Moderate,34.0,31.9,Delayed,Major (15+ days),1,40.3
+Residential,33655.0,430,55,Adverse,High,High,70.4,82.4,In Progress,None,1,24.8
+Commercial,7722.0,202,13,Adverse,High,High,94.4,93.7,Delayed,Minor (<15 days),1,28.6
+Residential,20016.0,352,39,Adverse,Low,High,34.9,35.9,In Progress,Minor (<15 days),2,46.7
+Residential,76815.0,1355,117,Favorable,High,High,95.5,93.1,In Progress,Minor (<15 days),0,0.8
+Residential,73589.0,1047,94,Moderate,High,Moderate,35.6,36.3,Planned,None,0,0.0
+Residential,20370.0,228,44,Favorable,High,Moderate,27.0,30.2,In Progress,None,0,1.4
+Mixed-Use,22128.0,385,37,Moderate,Low,Moderate,45.0,53.9,In Progress,None,0,3.3
+Mixed-Use,42795.0,559,66,Moderate,Moderate,Moderate,60.2,67.8,Delayed,Major (15+ days),2,54.5
+Residential,73344.0,1229,168,Moderate,High,Low,47.4,39.9,Delayed,None,1,25.8
+Industrial,3650.0,102,10,Moderate,High,High,42.1,48.1,In Progress,Minor (<15 days),0,2.0
+Commercial,62947.0,819,121,Favorable,Low,High,30.2,32.5,In Progress,Major (15+ days),1,33.6
+Mixed-Use,8920.0,228,18,Adverse,Low,Moderate,84.1,69.9,On Hold,Minor (<15 days),2,39.0
+Commercial,64277.0,703,107,Favorable,Moderate,Moderate,0.0,15.9,In Progress,None,1,21.3
+Residential,39968.0,493,91,Adverse,High,Low,26.0,39.1,Delayed,None,1,43.2
+Residential,74854.0,1006,87,Favorable,Low,High,41.3,45.7,In Progress,Minor (<15 days),1,20.7
+Residential,41739.0,505,59,Favorable,Low,High,31.5,58.7,In Progress,None,1,36.8
+Residential,20362.0,280,41,Adverse,Moderate,Low,46.9,71.9,Delayed,Minor (<15 days),2,87.9
+Mixed-Use,75392.0,1191,110,Favorable,High,High,64.2,70.5,Planned,None,0,0.6
+Industrial,72180.0,1012,104,Favorable,High,High,42.0,58.4,In Progress,Major (15+ days),1,26.9
+Commercial,51105.0,787,71,Favorable,Moderate,Low,0.0,18.7,Planned,Major (15+ days),2,49.1
+Residential,56008.0,894,96,Adverse,Moderate,Moderate,82.0,78.6,In Progress,None,1,15.1
+Industrial,20560.0,277,29,Favorable,Moderate,High,64.4,78.2,In Progress,None,1,18.1
+Residential,21140.0,258,25,Favorable,Moderate,Low,93.0,72.5,Delayed,None,1,30.5
+Residential,35492.0,436,65,Favorable,Moderate,High,12.2,15.5,In Progress,Minor (<15 days),0,1.6
+Industrial,70615.0,706,105,Favorable,High,High,78.2,72.2,In Progress,Major (15+ days),0,2.3
+Commercial,79214.0,1375,136,Moderate,Low,High,20.5,20.2,In Progress,None,1,14.3
+Infrastructure,56895.0,804,72,Moderate,Moderate,High,47.9,46.5,Delayed,Major (15+ days),1,24.3
+Mixed-Use,72312.0,1025,115,Adverse,Moderate,High,63.9,82.3,Planned,None,1,29.3
+Commercial,78028.0,1185,118,Favorable,High,High,100.0,92.7,Planned,Minor (<15 days),0,0.0
+Residential,38237.0,528,64,Moderate,High,High,90.1,72.4,In Progress,None,0,0.0
+Mixed-Use,71149.0,911,82,Favorable,Moderate,High,20.3,27.1,Planned,None,0,0.9
+Mixed-Use,19871.0,268,35,Adverse,High,Low,59.6,71.2,Delayed,None,2,48.1
+Residential,14656.0,208,25,Moderate,Moderate,High,53.6,51.7,Delayed,Major (15+ days),1,24.2
+Infrastructure,49222.0,808,56,Adverse,Low,High,27.2,32.4,In Progress,None,1,23.9
+Infrastructure,77181.0,1013,96,Adverse,Moderate,High,13.9,23.2,Delayed,Major (15+ days),2,71.0
+Commercial,58586.0,805,86,Moderate,High,Low,22.4,29.3,In Progress,Minor (<15 days),1,26.8
+Infrastructure,42591.0,755,67,Favorable,Moderate,Moderate,38.3,34.7,In Progress,Minor (<15 days),0,0.9
+Industrial,28370.0,381,53,Moderate,High,High,83.3,84.9,In Progress,Minor (<15 days),0,1.0
+Industrial,26795.0,378,39,Favorable,Moderate,Moderate,3.4,15.1,In Progress,None,1,24.3
+Industrial,54561.0,613,105,Favorable,High,Moderate,82.7,78.6,In Progress,None,0,0.0
+Mixed-Use,68548.0,754,113,Moderate,High,High,49.1,57.2,Planned,Minor (<15 days),0,4.3
+Mixed-Use,72157.0,846,83,Favorable,High,Moderate,12.2,43.4,In Progress,Major (15+ days),2,68.0
+Industrial,22705.0,463,46,Moderate,Moderate,High,41.0,29.0,In Progress,None,0,1.3
+Residential,6848.0,182,11,Moderate,High,High,11.0,16.0,Planned,Minor (<15 days),0,3.0
+Mixed-Use,71659.0,968,99,Moderate,High,Moderate,63.6,63.9,In Progress,None,0,2.8
+Residential,28222.0,387,34,Adverse,High,High,85.8,76.5,In Progress,Major (15+ days),1,31.9
+Industrial,67969.0,1032,94,Moderate,Moderate,Moderate,16.5,22.6,Planned,None,0,2.2
+Residential,63071.0,982,83,Moderate,High,Moderate,28.5,29.0,In Progress,Minor (<15 days),0,0.6
+Infrastructure,31448.0,316,45,Moderate,High,Moderate,34.3,51.0,In Progress,Minor (<15 days),1,28.2
+Industrial,2785.0,91,10,Favorable,Moderate,High,46.4,53.0,In Progress,None,0,0.9
+Residential,73506.0,1152,106,Adverse,Moderate,Low,36.3,43.1,Planned,None,1,35.3
+Infrastructure,7076.0,197,10,Moderate,High,High,17.9,22.2,In Progress,Major (15+ days),0,3.4
+Residential,55164.0,946,128,Moderate,Moderate,High,49.1,59.1,In Progress,None,1,20.5
+Residential,35415.0,422,56,Adverse,High,Moderate,22.0,20.1,Planned,None,1,17.5
+Residential,11272.0,203,14,Moderate,High,High,67.8,71.3,Planned,Major (15+ days),1,27.1
+Industrial,19778.0,333,43,Moderate,High,High,38.3,42.0,Planned,Minor (<15 days),0,1.8
+Commercial,20580.0,307,38,Adverse,Low,Moderate,69.0,94.6,On Hold,None,2,77.1
+Mixed-Use,21887.0,383,29,Favorable,Moderate,High,23.6,50.1,Planned,None,1,36.4
+Residential,37842.0,681,51,Adverse,Low,High,61.1,61.3,In Progress,None,1,18.1
+Residential,8786.0,208,13,Favorable,Moderate,High,21.9,32.0,In Progress,Major (15+ days),1,22.3
+Commercial,53276.0,1018,69,Favorable,Low,High,16.9,16.9,In Progress,Minor (<15 days),1,18.1
+Residential,80554.0,1072,164,Adverse,Moderate,High,27.3,20.3,Delayed,Minor (<15 days),1,30.9
+Industrial,83994.0,823,108,Moderate,Low,Moderate,66.1,69.7,On Hold,Major (15+ days),2,41.2
+Commercial,14173.0,218,23,Favorable,Moderate,High,26.1,16.2,Delayed,Minor (<15 days),1,16.3
+Industrial,28139.0,637,61,Favorable,High,Low,47.1,56.3,Planned,None,0,0.7
+Residential,48874.0,597,97,Moderate,High,High,100.0,86.9,In Progress,Major (15+ days),1,11.6
+Mixed-Use,48829.0,641,63,Moderate,Low,Moderate,44.5,36.3,Delayed,None,1,28.5
+Residential,41212.0,539,92,Adverse,Low,High,49.1,47.0,In Progress,None,1,18.3
+Commercial,8218.0,161,15,Adverse,High,Moderate,31.8,50.4,In Progress,Minor (<15 days),1,49.0
+Commercial,77979.0,1230,122,Moderate,Moderate,High,54.4,69.9,Delayed,Major (15+ days),2,52.4
+Industrial,64769.0,757,104,Adverse,Moderate,High,31.3,21.9,In Progress,Major (15+ days),1,24.5
+Commercial,5300.0,179,10,Moderate,High,High,43.0,49.0,In Progress,None,0,0.2
+Commercial,12380.0,188,15,Adverse,Moderate,Moderate,25.2,28.3,Delayed,None,1,39.6
+Commercial,5592.0,189,10,Adverse,Moderate,Moderate,9.8,16.8,Planned,None,1,21.5
+Commercial,12132.0,210,18,Favorable,High,Moderate,34.5,52.8,Delayed,None,1,36.6
+Industrial,16667.0,255,23,Moderate,High,Moderate,44.4,42.3,Planned,Minor (<15 days),0,3.7
+Commercial,8344.0,133,14,Moderate,Low,Moderate,10.5,17.0,Delayed,None,2,36.3
+Commercial,75184.0,994,87,Moderate,High,Moderate,46.2,60.2,Planned,Minor (<15 days),1,34.8
+Industrial,27816.0,564,50,Favorable,Moderate,Low,30.4,36.9,On Hold,Minor (<15 days),1,29.2
+Residential,31515.0,431,47,Favorable,High,High,58.8,61.3,Planned,Minor (<15 days),0,0.0
+Residential,50709.0,766,62,Moderate,Moderate,Moderate,56.7,82.3,In Progress,Major (15+ days),2,72.6
+Industrial,84889.0,1306,112,Favorable,Low,Moderate,88.1,79.6,In Progress,Major (15+ days),1,30.8
+Industrial,40615.0,469,56,Favorable,Moderate,Moderate,100.0,94.4,In Progress,Minor (<15 days),0,0.3
+Industrial,56933.0,706,82,Favorable,Moderate,Low,8.1,18.1,Delayed,Major (15+ days),2,53.3
+Residential,45206.0,698,62,Favorable,High,Moderate,98.9,84.8,Delayed,Major (15+ days),2,33.1
+Industrial,36399.0,732,52,Favorable,Moderate,Moderate,63.8,40.8,Planned,None,0,1.2
+Residential,46651.0,737,92,Adverse,High,High,62.6,57.1,In Progress,Minor (<15 days),0,2.3
+Residential,75664.0,932,176,Favorable,Moderate,High,26.3,27.6,In Progress,Major (15+ days),1,16.5
+Commercial,48095.0,567,64,Moderate,Low,Moderate,79.6,73.2,On Hold,None,2,24.7
+Industrial,8448.0,172,11,Moderate,Low,High,45.6,58.1,Planned,None,1,22.8
+Mixed-Use,11584.0,182,19,Moderate,Moderate,High,54.0,59.5,In Progress,None,1,21.7
+Industrial,19097.0,214,37,Favorable,Low,Moderate,49.6,57.6,In Progress,Minor (<15 days),1,29.3
+Mixed-Use,37222.0,533,51,Favorable,High,High,37.5,40.9,Delayed,Minor (<15 days),0,2.6
+Commercial,3456.0,90,10,Adverse,Moderate,High,72.6,79.7,In Progress,None,1,23.5
+Industrial,58717.0,625,80,Moderate,Moderate,High,66.5,59.2,Planned,Major (15+ days),1,18.0
+Commercial,77917.0,1359,141,Favorable,High,High,17.0,21.0,On Hold,Major (15+ days),1,13.4
+Residential,33017.0,374,40,Favorable,Low,High,38.2,41.0,Planned,None,1,18.3
+Mixed-Use,35909.0,448,75,Favorable,Moderate,Low,19.3,29.4,On Hold,Minor (<15 days),2,37.7
+Commercial,35592.0,631,59,Moderate,Moderate,Low,53.6,57.9,In Progress,None,1,26.0
+Mixed-Use,51457.0,794,80,Moderate,Moderate,Low,29.9,28.5,In Progress,None,0,2.7
+Mixed-Use,74573.0,804,93,Favorable,Moderate,Moderate,10.8,24.4,Delayed,None,1,38.0
+Residential,10761.0,223,24,Moderate,Moderate,Low,37.6,25.1,In Progress,None,1,16.9
+Commercial,82411.0,1376,101,Adverse,Moderate,Moderate,89.8,90.4,On Hold,None,1,30.4
+Residential,83102.0,1377,117,Moderate,High,High,73.0,85.8,Planned,Major (15+ days),1,26.9
+Commercial,27006.0,429,39,Moderate,High,Low,66.7,68.2,In Progress,Major (15+ days),1,19.2
+Residential,64245.0,729,147,Moderate,High,Moderate,51.4,61.2,In Progress,Minor (<15 days),1,24.8
+Infrastructure,59389.0,836,78,Favorable,Low,High,14.4,16.2,Delayed,None,1,15.8
+Commercial,42266.0,846,51,Favorable,Low,High,14.1,24.8,Planned,None,1,21.7
+Industrial,68718.0,850,119,Favorable,Moderate,High,53.1,42.2,In Progress,None,0,1.2
+Residential,63853.0,1194,142,Adverse,High,Moderate,91.7,94.7,In Progress,None,1,25.9
+Industrial,61287.0,901,79,Favorable,Low,High,18.3,34.1,In Progress,Major (15+ days),2,41.8
+Industrial,23349.0,322,29,Favorable,High,High,43.5,29.7,In Progress,Major (15+ days),1,10.1
+Mixed-Use,81446.0,865,99,Moderate,High,Low,67.3,88.4,Planned,None,1,50.9
+Mixed-Use,69875.0,1358,119,Moderate,High,High,51.1,74.9,In Progress,Minor (<15 days),1,34.4
+Industrial,67591.0,1110,106,Moderate,High,High,55.0,65.7,In Progress,None,0,3.3
+Residential,48493.0,752,64,Moderate,Moderate,Moderate,69.1,65.6,On Hold,Minor (<15 days),2,30.2
+Mixed-Use,33061.0,508,54,Moderate,High,High,29.9,42.0,In Progress,Major (15+ days),1,28.8
+Commercial,29393.0,489,59,Favorable,Moderate,High,27.2,38.3,In Progress,None,0,3.3
+Residential,11938.0,235,18,Moderate,Low,High,40.2,43.8,Planned,None,1,13.1
+Commercial,72085.0,762,124,Favorable,Moderate,Moderate,27.0,45.7,On Hold,Major (15+ days),2,54.2
+Mixed-Use,34125.0,508,45,Moderate,High,Moderate,45.2,45.8,In Progress,Minor (<15 days),0,2.8
+Mixed-Use,33689.0,455,54,Adverse,High,High,81.7,94.8,Planned,None,1,27.5
+Commercial,22282.0,286,45,Adverse,High,Moderate,26.2,29.6,Delayed,Major (15+ days),2,34.3
+Mixed-Use,40784.0,804,68,Adverse,High,Moderate,63.4,59.7,In Progress,Minor (<15 days),1,19.9
+Commercial,28025.0,389,44,Adverse,Moderate,Low,74.8,57.9,Planned,None,1,17.7
+Infrastructure,33904.0,360,61,Moderate,Moderate,High,77.0,87.3,Delayed,Minor (<15 days),1,36.8
+Industrial,52260.0,616,81,Moderate,Low,High,42.0,43.2,In Progress,None,1,10.8
+Commercial,72171.0,1110,89,Adverse,High,High,17.8,22.1,Delayed,None,1,15.3
+Commercial,68455.0,874,108,Favorable,Moderate,High,27.1,35.2,In Progress,None,0,3.0
+Mixed-Use,6463.0,102,10,Adverse,Low,Low,51.4,55.3,In Progress,None,2,55.5
+Commercial,26582.0,418,34,Moderate,High,Moderate,34.5,38.7,On Hold,Major (15+ days),2,45.0
+Mixed-Use,61915.0,731,87,Favorable,High,High,25.8,34.7,On Hold,Minor (<15 days),1,16.8
+Mixed-Use,24284.0,368,44,Moderate,High,Moderate,53.6,66.2,On Hold,None,1,31.1
+Commercial,76479.0,967,123,Favorable,Low,High,29.7,26.7,In Progress,None,0,0.0
+Industrial,69295.0,723,129,Adverse,Low,Moderate,65.8,60.9,On Hold,None,1,31.2
+Mixed-Use,29069.0,540,40,Favorable,Moderate,Low,68.8,69.0,In Progress,None,0,2.6
+Residential,24482.0,277,28,Favorable,High,High,37.0,16.1,In Progress,Minor (<15 days),0,0.5
+Commercial,13734.0,273,27,Favorable,High,Moderate,100.0,94.9,In Progress,None,0,1.3
+Commercial,67114.0,1242,92,Adverse,Moderate,High,66.5,54.4,In Progress,Major (15+ days),2,43.4
+Residential,82001.0,1313,116,Moderate,Moderate,High,25.1,34.7,In Progress,Major (15+ days),1,36.3
+Commercial,11009.0,213,14,Favorable,Moderate,High,89.3,76.7,Delayed,None,0,1.3
+Commercial,57371.0,716,79,Adverse,High,Moderate,57.4,57.3,In Progress,None,0,1.9
+Industrial,28498.0,523,33,Moderate,High,High,56.0,71.1,In Progress,Minor (<15 days),1,26.9
+Mixed-Use,3935.0,92,10,Adverse,High,Low,34.8,33.9,In Progress,None,1,18.9
+Residential,69440.0,952,97,Favorable,High,Moderate,81.8,86.0,Planned,Minor (<15 days),1,13.0
+Residential,30142.0,596,54,Adverse,High,Moderate,68.0,82.7,Planned,Major (15+ days),2,53.2
+Residential,72683.0,1141,100,Moderate,Moderate,Moderate,27.3,29.0,On Hold,Minor (<15 days),1,23.3
+Commercial,13334.0,242,16,Adverse,High,Moderate,96.7,84.8,Planned,None,1,13.3
+Commercial,65585.0,1204,86,Favorable,Moderate,High,20.4,16.9,Planned,None,0,0.0
+Commercial,60329.0,1119,103,Moderate,Moderate,High,37.5,43.0,Planned,None,0,2.5
+Residential,6758.0,153,13,Adverse,Moderate,Moderate,25.8,29.4,On Hold,Major (15+ days),2,51.0
+Mixed-Use,25456.0,352,35,Favorable,Moderate,High,36.5,46.9,In Progress,None,0,1.9
+Residential,60113.0,633,75,Favorable,Low,High,55.0,68.8,In Progress,None,1,30.8
+Commercial,8400.0,217,13,Adverse,Low,Low,64.7,65.2,Planned,Minor (<15 days),1,23.1
+Residential,49830.0,541,72,Moderate,Moderate,Moderate,78.6,74.0,Planned,Major (15+ days),2,39.7
+Commercial,84658.0,998,158,Favorable,Moderate,High,0.0,18.1,Delayed,Minor (<15 days),1,42.8
+Residential,35163.0,638,79,Moderate,Moderate,Moderate,49.2,45.9,In Progress,None,0,1.0
+Commercial,48538.0,631,70,Moderate,High,Moderate,39.2,62.4,Delayed,None,1,53.1
+Industrial,13860.0,244,30,Favorable,Moderate,High,59.5,74.8,Delayed,Major (15+ days),2,43.8
+Industrial,77061.0,872,94,Favorable,Moderate,Low,12.5,20.2,Planned,Major (15+ days),1,42.6
+Mixed-Use,82350.0,888,109,Favorable,Low,High,11.0,31.1,On Hold,None,1,36.6
+Residential,9142.0,190,11,Favorable,Moderate,Moderate,77.4,54.1,In Progress,Minor (<15 days),0,3.4
+Industrial,39848.0,634,65,Favorable,Moderate,Low,51.7,55.9,Delayed,None,1,41.8
+Residential,83828.0,894,110,Moderate,High,High,42.5,57.6,In Progress,Minor (<15 days),1,28.0
+Commercial,82480.0,888,98,Favorable,High,Moderate,40.7,25.1,In Progress,Minor (<15 days),0,1.7
+Mixed-Use,84615.0,1446,115,Favorable,Low,Moderate,93.9,92.6,Delayed,None,1,13.5
+Residential,69199.0,1182,112,Adverse,Moderate,Moderate,2.1,16.2,In Progress,None,1,40.2
+Mixed-Use,82773.0,1521,104,Moderate,Low,Low,22.2,17.4,In Progress,Minor (<15 days),1,31.4
+Infrastructure,8519.0,250,15,Moderate,High,Moderate,7.1,20.1,Delayed,None,1,27.5
+Residential,45494.0,604,96,Adverse,Moderate,Moderate,46.7,43.2,Planned,None,0,0.5
+Commercial,60539.0,787,75,Favorable,Low,High,15.8,21.0,Delayed,None,1,30.7
+Residential,33852.0,512,59,Moderate,High,High,68.4,73.3,On Hold,Major (15+ days),1,29.7
+Residential,19325.0,277,24,Moderate,Moderate,Moderate,66.3,81.6,Delayed,Minor (<15 days),2,50.1
+Residential,30102.0,485,35,Moderate,Low,High,43.2,48.5,On Hold,Minor (<15 days),1,38.3
+Infrastructure,20735.0,441,27,Favorable,Low,Low,52.5,60.1,In Progress,Minor (<15 days),2,48.4
+Industrial,77960.0,980,140,Favorable,Low,Moderate,21.2,19.0,In Progress,Major (15+ days),1,23.7
+Industrial,78383.0,1375,104,Moderate,Moderate,Low,100.0,78.8,On Hold,None,1,18.4
+Residential,70637.0,1062,137,Favorable,High,High,72.0,79.5,In Progress,None,0,1.3
+Residential,41408.0,470,49,Favorable,High,Moderate,72.3,86.0,In Progress,None,0,5.6
+Industrial,10451.0,270,12,Moderate,High,Moderate,100.0,85.5,In Progress,None,0,0.2
+Industrial,57117.0,545,65,Moderate,Moderate,High,97.2,89.9,Delayed,Minor (<15 days),1,25.6
+Industrial,50019.0,934,71,Moderate,Moderate,Moderate,48.8,59.8,In Progress,None,1,26.2
+Infrastructure,72494.0,1180,90,Adverse,High,High,0.0,29.9,Delayed,Minor (<15 days),2,66.0
+Mixed-Use,3391.0,155,10,Favorable,High,High,26.3,25.6,Planned,None,0,0.0
+Mixed-Use,9977.0,234,16,Favorable,Moderate,Low,58.7,58.2,In Progress,Minor (<15 days),1,17.4
+Mixed-Use,34044.0,656,81,Favorable,High,Moderate,50.5,20.3,Delayed,None,1,20.4
+Residential,78000.0,1032,179,Adverse,Low,High,9.7,19.0,Delayed,None,2,47.5
+Residential,11343.0,247,27,Favorable,High,High,88.5,92.5,In Progress,Major (15+ days),0,1.3
+Commercial,60926.0,1214,124,Favorable,High,High,79.1,79.4,In Progress,None,0,0.1
+Commercial,6344.0,151,12,Moderate,High,Moderate,44.1,40.6,In Progress,Minor (<15 days),0,2.2
+Mixed-Use,79388.0,970,186,Adverse,High,High,67.3,59.3,Delayed,Major (15+ days),1,27.5
+Infrastructure,72522.0,1146,112,Favorable,High,High,63.0,64.0,In Progress,None,0,0.0
+Commercial,76068.0,930,89,Moderate,High,Low,31.1,47.6,In Progress,None,1,40.5
+Infrastructure,65497.0,689,88,Favorable,High,High,86.6,93.5,In Progress,Major (15+ days),1,24.3
+Infrastructure,50277.0,658,92,Moderate,Low,Moderate,50.5,54.8,Planned,None,1,21.1
+Infrastructure,61882.0,775,94,Adverse,Moderate,Moderate,56.9,68.9,In Progress,None,1,40.3
+Residential,75312.0,1105,86,Adverse,High,High,21.7,20.3,In Progress,Minor (<15 days),0,0.0
+Mixed-Use,44927.0,637,57,Favorable,Low,Low,18.4,50.4,In Progress,Major (15+ days),2,77.3
+Residential,51144.0,908,113,Adverse,High,High,41.0,46.0,In Progress,Major (15+ days),1,36.2
+Residential,49783.0,914,61,Adverse,Moderate,Moderate,70.8,70.9,In Progress,Minor (<15 days),1,35.7
+Residential,22715.0,356,41,Favorable,Low,Moderate,33.5,32.0,Delayed,None,1,26.2
+Residential,36693.0,577,43,Favorable,Low,Moderate,75.4,82.7,In Progress,Minor (<15 days),1,27.9
+Mixed-Use,20530.0,376,26,Moderate,Moderate,Low,19.5,34.5,In Progress,Minor (<15 days),2,51.1
+Mixed-Use,25939.0,281,40,Moderate,High,Low,31.3,48.5,In Progress,None,1,43.4
+Residential,65726.0,724,119,Favorable,Low,Moderate,91.7,83.4,In Progress,None,0,2.3
+Commercial,49703.0,860,67,Favorable,High,High,88.3,84.0,Planned,None,0,0.0
+Industrial,74845.0,911,115,Adverse,High,Low,71.7,59.9,Delayed,None,1,27.1
+Infrastructure,66666.0,866,134,Moderate,Moderate,High,0.0,15.8,In Progress,None,1,24.0
+Industrial,44966.0,538,63,Moderate,Moderate,High,81.3,91.2,In Progress,Minor (<15 days),1,28.8
+Residential,25932.0,517,49,Moderate,High,Moderate,29.6,36.3,Delayed,Minor (<15 days),1,35.9
+Mixed-Use,53020.0,841,68,Moderate,High,High,34.9,29.1,In Progress,None,0,1.7
+Commercial,78550.0,878,145,Favorable,High,Moderate,46.0,42.3,Planned,None,0,0.5
+Residential,35364.0,558,68,Moderate,Moderate,Moderate,42.2,40.3,In Progress,Minor (<15 days),1,13.7
+Commercial,7065.0,126,13,Adverse,High,Moderate,0.0,23.7,Planned,Minor (<15 days),2,59.8
+Mixed-Use,54237.0,873,124,Favorable,Low,Moderate,47.4,52.0,Planned,Major (15+ days),1,31.3
+Industrial,50225.0,660,100,Adverse,High,High,34.3,49.7,Delayed,Minor (<15 days),1,42.8
+Industrial,28632.0,426,50,Favorable,High,Low,70.6,79.2,On Hold,None,1,19.8
+Commercial,32853.0,429,46,Favorable,High,Moderate,45.8,42.2,In Progress,None,0,0.0
+Commercial,51679.0,738,101,Moderate,Low,Moderate,71.2,77.8,Delayed,Major (15+ days),2,51.6
+Industrial,16161.0,244,25,Favorable,Moderate,High,70.3,75.3,In Progress,None,0,2.5
+Commercial,29473.0,585,35,Moderate,Low,Moderate,98.5,94.2,In Progress,None,1,14.9
+Commercial,65579.0,982,89,Favorable,High,Low,56.5,70.8,In Progress,None,1,38.1
+Commercial,68298.0,798,132,Favorable,High,Moderate,37.7,47.1,Planned,Major (15+ days),1,27.7
+Infrastructure,39513.0,678,74,Moderate,High,Moderate,80.3,77.5,Planned,None,0,2.9
+Commercial,64316.0,963,78,Moderate,Low,Moderate,22.5,25.3,In Progress,None,1,25.8
+Commercial,62541.0,728,106,Favorable,Low,High,91.1,89.5,In Progress,Minor (<15 days),0,3.9
+Residential,54308.0,866,120,Favorable,Moderate,Moderate,67.4,61.9,In Progress,Major (15+ days),1,9.6
+Mixed-Use,46148.0,672,75,Moderate,High,High,37.0,34.2,Planned,Minor (<15 days),0,0.0
+Residential,60360.0,771,127,Adverse,High,Low,35.9,43.3,On Hold,None,2,41.5
+Residential,12695.0,246,17,Moderate,High,Low,52.0,54.7,In Progress,Minor (<15 days),1,24.9
+Industrial,24247.0,294,37,Adverse,High,High,34.2,49.5,In Progress,None,1,21.3
+Commercial,34179.0,648,72,Moderate,High,High,96.8,94.3,In Progress,Major (15+ days),1,15.6
+Industrial,42521.0,412,84,Moderate,Moderate,Moderate,52.7,64.4,In Progress,None,1,23.3
+Commercial,2928.0,155,10,Adverse,Moderate,High,16.3,29.3,On Hold,Major (15+ days),2,61.2
+Residential,6495.0,228,10,Favorable,Low,Moderate,0.0,27.0,In Progress,None,1,48.8
+Residential,30278.0,520,63,Moderate,High,High,78.3,74.1,On Hold,Minor (<15 days),0,0.0
+Commercial,21641.0,294,48,Adverse,High,Moderate,24.4,19.2,In Progress,Minor (<15 days),0,3.1
+Industrial,37615.0,478,58,Adverse,High,High,78.8,92.0,Delayed,None,1,48.9
+Infrastructure,11672.0,262,24,Moderate,Low,High,7.9,17.4,Delayed,Minor (<15 days),2,32.1
+Infrastructure,5401.0,202,10,Favorable,High,Moderate,24.8,34.7,In Progress,Minor (<15 days),0,3.2
+Industrial,60753.0,968,79,Moderate,Moderate,High,32.3,33.1,In Progress,None,1,10.7
+Commercial,7527.0,208,12,Adverse,High,High,0.0,21.3,On Hold,None,1,38.8
+Mixed-Use,36880.0,523,73,Favorable,Moderate,Moderate,73.5,59.0,In Progress,Minor (<15 days),0,2.2
+Residential,83918.0,1099,177,Favorable,Moderate,High,24.7,25.6,Planned,None,0,0.0
+Infrastructure,49594.0,710,68,Favorable,Moderate,Moderate,14.3,17.9,Delayed,Minor (<15 days),1,29.8
+Industrial,67656.0,723,89,Favorable,High,High,78.9,76.7,In Progress,None,0,1.0
+Mixed-Use,11240.0,197,16,Favorable,High,Moderate,75.4,68.6,On Hold,Minor (<15 days),0,2.2
+Residential,27816.0,363,52,Moderate,Low,Low,24.9,49.3,In Progress,None,2,50.8
+Industrial,64932.0,804,78,Favorable,Moderate,Moderate,52.7,56.0,Planned,None,1,6.5
+Industrial,34042.0,600,41,Moderate,High,Low,55.3,57.9,On Hold,None,1,23.2
+Residential,16400.0,292,27,Adverse,Moderate,High,40.2,40.8,Delayed,None,1,25.0
+Residential,16997.0,350,25,Moderate,High,Low,57.9,51.9,In Progress,None,1,15.5
+Industrial,17186.0,361,26,Favorable,High,High,92.9,90.8,Planned,None,0,0.0
+Residential,27219.0,473,36,Favorable,High,Moderate,8.8,29.1,Delayed,Minor (<15 days),1,43.5
+Mixed-Use,16679.0,205,23,Favorable,High,High,34.0,38.1,On Hold,Minor (<15 days),0,0.6
+Infrastructure,40106.0,557,52,Favorable,High,High,73.7,68.1,Delayed,None,0,0.0
+Commercial,17809.0,366,30,Adverse,High,Moderate,22.5,45.4,In Progress,Major (15+ days),2,50.3
+Residential,31975.0,370,37,Moderate,High,Moderate,75.3,76.8,In Progress,None,0,0.0
+Industrial,58546.0,827,112,Moderate,Moderate,Low,0.0,21.7,In Progress,None,2,56.1
+Mixed-Use,58044.0,957,103,Adverse,High,High,48.7,58.5,In Progress,Major (15+ days),1,27.4
+Residential,63309.0,1220,103,Moderate,High,Moderate,40.4,45.2,On Hold,Minor (<15 days),1,27.1
+Residential,32114.0,579,40,Moderate,Moderate,High,9.1,18.2,On Hold,Minor (<15 days),1,45.9
+Industrial,66715.0,762,95,Favorable,High,Low,46.2,54.0,On Hold,None,1,30.2
+Residential,72078.0,747,152,Adverse,Low,High,57.1,75.0,Planned,None,1,36.2
+Infrastructure,19306.0,421,29,Adverse,Moderate,Low,15.2,18.2,Planned,Major (15+ days),2,44.2
+Industrial,5443.0,172,10,Favorable,High,High,51.5,47.1,On Hold,Minor (<15 days),0,0.4
+Residential,22538.0,440,40,Favorable,High,Moderate,79.0,94.9,On Hold,None,1,33.4
+Mixed-Use,68106.0,720,155,Favorable,High,Low,61.7,74.8,Planned,Major (15+ days),1,28.4
+Residential,23175.0,315,37,Adverse,Moderate,High,57.9,52.8,In Progress,Minor (<15 days),1,17.7
+Mixed-Use,40746.0,537,57,Moderate,Low,Moderate,71.9,64.0,In Progress,None,1,28.7
+Commercial,19014.0,305,25,Favorable,High,High,19.1,24.6,Delayed,None,0,3.3
+Mixed-Use,41284.0,558,88,Favorable,Moderate,Low,0.0,16.3,In Progress,Minor (<15 days),1,33.6
+Commercial,84965.0,959,99,Moderate,Moderate,High,51.9,43.1,In Progress,Minor (<15 days),1,9.6
+Mixed-Use,3523.0,93,10,Favorable,High,High,6.8,18.1,On Hold,None,0,2.6
+Mixed-Use,19447.0,257,41,Favorable,High,Moderate,91.0,81.8,In Progress,Minor (<15 days),0,0.0
+Infrastructure,30789.0,618,39,Moderate,Low,High,45.5,50.6,Delayed,None,2,43.9
+Mixed-Use,34272.0,456,46,Favorable,High,Moderate,49.8,87.2,On Hold,None,1,51.0
+Residential,80839.0,1371,163,Moderate,Moderate,Low,59.6,74.5,In Progress,None,1,38.9
+Residential,45827.0,690,62,Favorable,High,High,69.2,60.7,On Hold,None,0,1.8
+Commercial,84721.0,833,169,Adverse,High,Moderate,45.7,66.2,Planned,Minor (<15 days),1,40.0
+Industrial,78642.0,1061,96,Adverse,High,High,20.1,24.0,In Progress,None,0,2.3
+Industrial,35995.0,504,84,Adverse,Moderate,High,11.0,17.9,On Hold,None,1,22.2
+Residential,64534.0,905,105,Favorable,Moderate,Moderate,83.0,85.5,In Progress,Major (15+ days),1,22.7
+Industrial,16200.0,305,33,Adverse,Low,Low,78.8,87.2,In Progress,Major (15+ days),2,53.6
+Infrastructure,21874.0,238,41,Favorable,High,Moderate,43.5,34.9,Delayed,None,1,11.3
+Mixed-Use,18004.0,356,36,Moderate,High,High,35.1,36.5,In Progress,None,0,0.5
+Residential,31121.0,514,36,Favorable,High,High,95.5,76.5,In Progress,Major (15+ days),1,10.8
+Industrial,37788.0,572,44,Adverse,Moderate,High,69.6,85.7,In Progress,None,1,33.0
+Commercial,47908.0,567,63,Favorable,Low,High,51.2,65.3,In Progress,None,1,27.3
+Residential,82079.0,892,110,Favorable,Moderate,Moderate,38.9,39.3,In Progress,Major (15+ days),1,31.8
+Commercial,50036.0,569,81,Favorable,Moderate,Moderate,51.7,68.3,In Progress,None,1,28.9

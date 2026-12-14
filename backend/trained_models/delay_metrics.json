@@ -1,0 +1,35 @@
+{
+  "task": "delay_risk_classification",
+  "dataset_rows": 1600,
+  "train_rows": 1280,
+  "test_rows": 320,
+  "primary_classifier": "Logistic Regression",
+  "metrics": {
+    "Logistic Regression": {
+      "Accuracy": 0.8187,
+      "Precision": 0.8205,
+      "Recall": 0.8187,
+      "F1_Score": 0.8173,
+      "ROC_AUC": 0.9311
+    },
+    "Random Forest Classifier": {
+      "Accuracy": 0.6344,
+      "Precision": 0.6423,
+      "Recall": 0.6344,
+      "F1_Score": 0.6181,
+      "ROC_AUC": 0.7897
+    },
+    "XGBoost Classifier": {
+      "Accuracy": 0.75,
+      "Precision": 0.756,
+      "Recall": 0.75,
+      "F1_Score": 0.745,
+      "ROC_AUC": 0.8705
+    }
+  },
+  "delay_duration_regressor": {
+    "model": "XGBoost Regressor (Separate Duration Task)",
+    "MAE_days": 7.34,
+    "RMSE_days": 9.07
+  }
+}
