@@ -25,6 +25,10 @@ frontend/.env
 *.joblib
 *.log
 
+# Vercel local project link
+.vercel
+**/.vercel
+
 # OS & Editor
 .DS_Store
 Thumbs.db
