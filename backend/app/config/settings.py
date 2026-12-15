@@ -20,7 +20,8 @@ def build_mysql_uri() -> str:
     user = os.getenv('MYSQL_USER', 'root')
     password = os.getenv('MYSQL_PASSWORD', '')
     host = os.getenv('MYSQL_HOST', 'localhost')
-    port = os.getenv('MYSQL_PORT', '3306')
+    raw_port = (os.getenv('MYSQL_PORT') or '3306').strip()
+    port = raw_port if raw_port.isdigit() else '3306'
     database = os.getenv('MYSQL_DB', 'construction_ai_db')
 
     auth = f"{quote_plus(user)}:{quote_plus(password)}" if password else quote_plus(user)
