@@ -151,7 +151,9 @@ export default function ContactSection({ prefilledEnquiry }) {
 
     if (!validateAllFields()) return;
 
-    const apiBase = import.meta.env.VITE_API_BASE_URL || '/api';
+    const isVercelHosted =
+      typeof window !== 'undefined' && window.location.hostname.endsWith('.vercel.app');
+    const apiBase = isVercelHosted ? '/api' : import.meta.env.VITE_API_BASE_URL || '/api';
     setIsSubmitting(true);
 
     try {
