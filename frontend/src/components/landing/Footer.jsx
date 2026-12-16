@@ -78,7 +78,7 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs text-stone-400 sm:flex-row sm:items-center">
           <span>
-            SB Builders AI &mdash; Construction Cost Estimation &amp; Delay Risk Platform
+            Vivega Builders &mdash; Construction Cost Estimation &amp; Delay Risk Platform
           </span>
           <span className="font-mono text-stone-400">Stage 1: Builders Landing Architecture</span>
         </div>

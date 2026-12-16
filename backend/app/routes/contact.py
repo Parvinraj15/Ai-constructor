@@ -107,7 +107,7 @@ def submit_contact():
 
     try:
         admin_msg = Message(
-            subject=f'[SB Builders AI Enquiry] {subject}',
+            subject=f'[Vivega Builders Enquiry] {subject}',
             sender=sender,
             recipients=[receiver],
             reply_to=email,
@@ -123,14 +123,14 @@ def submit_contact():
 
         if os.getenv('SEND_CONTACT_CONFIRMATION', 'True').lower() == 'true':
             visitor_msg = Message(
-                subject='SB Builders AI — We Received Your Construction Enquiry',
+                subject='Vivega Builders — We Received Your Construction Enquiry',
                 sender=sender,
                 recipients=[email],
                 body=(
                     f'Hello {name},\n\n'
-                    'Thank you for contacting SB Builders AI. We received your project enquiry:\n'
+                    'Thank you for contacting Vivega Builders. We received your project enquiry:\n'
                     f'Subject: {subject}\n\n'
-                    'Best regards,\nSB Builders AI Team'
+                    'Best regards,\nVivega Builders Team'
                 ),
             )
             mail.send(visitor_msg)

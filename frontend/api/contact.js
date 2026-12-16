@@ -85,7 +85,7 @@ export default async function handler(req, res) {
       from: sender,
       to: receiver,
       replyTo: email,
-      subject: `[SB Builders AI Enquiry] ${subject}`,
+      subject: `[Vivega Builders Enquiry] ${subject}`,
       text: [
         `Name: ${name}`,
         `Email: ${email}`,
@@ -101,15 +101,15 @@ export default async function handler(req, res) {
       await transporter.sendMail({
         from: sender,
         to: email,
-        subject: 'SB Builders AI — We Received Your Construction Enquiry',
+        subject: 'Vivega Builders — We Received Your Construction Enquiry',
         text: [
           `Hello ${name},`,
           '',
-          'Thank you for contacting SB Builders AI. We received your project enquiry:',
+          'Thank you for contacting Vivega Builders. We received your project enquiry:',
           `Subject: ${subject}`,
           '',
           'Best regards,',
-          'SB Builders AI Team',
+          'Vivega Builders Team',
         ].join('\n'),
       });
     }

@@ -67,11 +67,11 @@ export default function AuthPage({ initialMode = 'login' }) {
     });
 
     const titleMap = {
-      login: 'Login | SB Builders AI',
-      register: 'Get Started | SB Builders AI',
-      forgot: 'Reset Password | SB Builders AI',
+      login: 'Login | Vivega Builders',
+      register: 'Get Started | Vivega Builders',
+      forgot: 'Reset Password | Vivega Builders',
     };
-    document.title = titleMap[initialMode] || 'Account | SB Builders AI';
+    document.title = titleMap[initialMode] || 'Account | Vivega Builders';
     window.scrollTo({ top: 0, behavior: 'auto' });
   }, [initialMode]);
 
@@ -302,7 +302,7 @@ export default function AuthPage({ initialMode = 'login' }) {
 
         <h1 id="auth-heading" className="mt-6 font-display text-2xl font-extrabold text-navy">
           {mode === 'login'
-            ? 'Sign In to SB Builders AI'
+            ? 'Sign In to Vivega Builders'
             : mode === 'register'
               ? 'Create Your Project Account'
               : 'Reset Account Password'}

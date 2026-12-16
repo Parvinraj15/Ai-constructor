@@ -213,7 +213,7 @@ export default function ContactSection({ prefilledEnquiry }) {
     if (!validateAllFields()) return;
 
     const formattedMessage = [
-      '*SB Builders AI — Project Enquiry*',
+      '*Vivega Builders — Project Enquiry*',
       `Name: ${values.name.trim()}`,
       `Email: ${values.email.trim()}`,
       `Phone: ${values.phone.trim()}`,
@@ -270,7 +270,7 @@ export default function ContactSection({ prefilledEnquiry }) {
                 {whatsappDigits && (
                   <a
                     href={`https://wa.me/${whatsappDigits}?text=${encodeURIComponent(
-                      'Hello SB Builders AI, I would like to enquire about a construction project.'
+                      'Hello Vivega Builders, I would like to enquire about a construction project.'
                     )}`}
                     target="_blank"
                     rel="noopener noreferrer"

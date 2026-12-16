@@ -66,11 +66,11 @@ def download_project_report(project_id: int):
     )
 
     buffer = BytesIO()
-    doc = SimpleDocTemplate(buffer, pagesize=letter, title=f'SB Builders Report - {project.project_name}')
+    doc = SimpleDocTemplate(buffer, pagesize=letter, title=f'Vivega Builders Report - {project.project_name}')
     styles = getSampleStyleSheet()
     elements = []
 
-    elements.append(Paragraph('SB Builders AI — Project Cost &amp; Delay Risk Report', styles['Title']))
+    elements.append(Paragraph('Vivega Builders — Project Cost &amp; Delay Risk Report', styles['Title']))
     elements.append(Spacer(1, 8))
     elements.append(Paragraph(f'<b>Project:</b> {project.project_name}', styles['Heading2']))
     elements.append(Spacer(1, 6))

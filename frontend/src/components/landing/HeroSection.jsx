@@ -107,7 +107,7 @@ export default function HeroSection() {
             className="mb-5 inline-flex items-center gap-2 rounded-full border border-orange/40 bg-navy-dark/75 px-4 py-1.5 text-xs font-semibold tracking-wide text-orange backdrop-blur-md uppercase sm:text-sm"
           >
             <ShieldCheck className="h-4 w-4 shrink-0" aria-hidden="true" />
-            <span>SB Builders AI &mdash; Cost Estimation &amp; Delay Risk Platform</span>
+            <span>Vivega Builders &mdash; Cost Estimation &amp; Delay Risk Platform</span>
           </motion.div>
 
           <motion.h1

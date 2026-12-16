@@ -45,7 +45,7 @@ export default function DashboardLayout() {
     : activeNav?.label || 'Dashboard';
 
   useEffect(() => {
-    document.title = `${pageTitle} | SB Builders AI`;
+    document.title = `${pageTitle} | Vivega Builders`;
     setMobileDrawerOpen(false);
   }, [location.pathname, pageTitle]);
 
@@ -176,7 +176,7 @@ export default function DashboardLayout() {
                   {pageTitle}
                 </h1>
                 <p className="text-xs text-ink-muted">
-                  SB Builders AI &mdash; Construction Intelligence Workspace
+                  Vivega Builders &mdash; Construction Intelligence Workspace
                 </p>
               </div>
             </div>

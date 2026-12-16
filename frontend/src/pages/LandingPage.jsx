@@ -15,7 +15,7 @@ export default function LandingPage({ selectedFeature, onSelectFeature }) {
   const [prefilledEnquiry, setPrefilledEnquiry] = useState(null);
 
   useEffect(() => {
-    document.title = 'SB Builders AI | Construction Cost Estimation & Delay Risk Platform';
+    document.title = 'Vivega Builders | Construction Cost Estimation & Delay Risk Platform';
     unlockBodyScroll();
     if (location.hash) {
       const targetId = location.hash.slice(1);

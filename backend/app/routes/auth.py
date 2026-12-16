@@ -157,7 +157,7 @@ def forgot_password():
 
         reset_url = f"{current_app.config['FRONTEND_URL'].rstrip('/')}/reset-password?token={raw_token}"
         msg = Message(
-            subject='SB Builders AI — Password Reset Request',
+            subject='Vivega Builders — Password Reset Request',
             recipients=[user.email],
             body=(
                 f"Hello {user.full_name},\n\n"

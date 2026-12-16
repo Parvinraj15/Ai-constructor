@@ -1,5 +1,5 @@
 /**
- * Custom SB Architectural Monogram Emblem for SB Builders AI
+ * Custom VB Architectural Monogram Emblem for Vivega Builders
  */
 export default function BrandLogo({ compact = false }) {
   return (
@@ -33,14 +33,14 @@ export default function BrandLogo({ compact = false }) {
             fontSize="18"
             letterSpacing="0.5"
           >
-            S<tspan fill="#E59A1A">B</tspan>
+            V<tspan fill="#E59A1A">B</tspan>
           </text>
         </svg>
       </span>
 
       <span className="flex flex-col leading-none">
         <span className="font-display text-lg font-extrabold tracking-wide text-white uppercase">
-          SB <span className="text-orange">Builders AI</span>
+          Vivega <span className="text-orange">Builders</span>
         </span>
         {!compact && (
           <span className="mt-0.5 text-[0.65rem] font-semibold tracking-widest text-stone-300 uppercase">
